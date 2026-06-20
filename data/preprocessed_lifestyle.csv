@@ -1,0 +1,2000 @@
+Participant_ID,Age,Gender,BMI,Lifestyle,Family_History_CRC,Pre_existing_Conditions,Carbohydrates,Proteins,Fats,Vitamin_A,Vitamin_C,Iron,CRC_Risk,Gender_enc,FamilyHistory_enc,Lifestyle_enc,PreExisting_enc
+1,63,Female,21.6,Sedentary,Yes,Diabetes,245,98,41,4176,97,15.3,0,0,1,2,0
+2,76,Male,31.4,Smoker,No,Obesity,398,56,61,3400,38,9.5,1,1,0,3,3
+3,53,Female,24.3,Moderate Exercise,No,None,375,79,59,5104,51,14.4,0,0,0,1,2
+4,39,Male,19.5,Sedentary,Yes,None,325,98,64,6050,47,7.3,0,1,1,2,2
+5,67,Male,34.5,Moderate Exercise,No,Obesity,169,65,54,5233,105,12.0,0,1,0,1,3
+6,32,Male,33.1,Moderate Exercise,No,Diabetes,188,100,99,5445,72,12.6,0,1,0,1,0
+7,45,Male,33.8,Smoker,Yes,Hypertension,209,91,88,7700,68,13.8,0,1,1,3,1
+8,63,Female,34.9,Active,No,Diabetes,215,66,68,5835,102,12.7,0,0,0,0,0
+9,43,Female,21.4,Smoker,Yes,Hypertension,214,112,47,8906,35,12.4,0,0,1,3,1
+10,47,Female,25.0,Active,Yes,Obesity,328,94,76,8559,112,10.0,0,0,1,0,3
+11,35,Male,31.0,Active,Yes,Obesity,273,56,88,5513,77,6.1,0,1,1,0,3
+12,35,Female,30.0,Smoker,Yes,None,313,76,91,4773,36,6.3,1,0,1,3,2
+13,48,Male,21.0,Smoker,No,Hypertension,301,59,72,8649,109,11.5,1,1,0,3,1
+14,77,Female,32.0,Active,Yes,Diabetes,395,83,61,4096,98,10.3,1,0,1,0,0
+15,60,Male,22.2,Smoker,Yes,Obesity,304,85,89,3928,45,12.7,0,1,1,3,3
+16,64,Male,22.2,Active,No,Diabetes,279,74,86,4951,30,9.6,0,1,0,0,0
+17,48,Male,27.4,Moderate Exercise,Yes,None,308,55,44,4973,66,15.3,0,1,1,1,2
+18,27,Female,28.3,Smoker,Yes,Hypertension,206,73,78,4554,112,18.0,1,0,1,3,1
+19,46,Female,28.1,Moderate Exercise,Yes,Hypertension,227,67,57,5778,66,9.5,0,0,1,1,1
+20,77,Female,20.0,Sedentary,Yes,Obesity,343,55,77,7421,110,7.9,0,0,1,2,3
+21,26,Female,33.0,Moderate Exercise,No,Hypertension,178,78,93,3994,93,6.7,0,0,0,1,1
+22,48,Male,22.9,Moderate Exercise,Yes,Obesity,164,74,92,3612,119,14.2,0,1,1,1,3
+23,68,Female,20.6,Active,No,None,161,104,76,5593,115,11.7,0,0,0,0,2
+24,54,Female,33.2,Moderate Exercise,No,Hypertension,250,95,69,3595,91,7.8,0,0,0,1,1
+25,62,Male,34.3,Smoker,Yes,Obesity,305,73,90,8016,101,14.8,1,1,1,3,3
+26,26,Male,32.7,Active,Yes,Diabetes,233,75,70,3841,90,7.2,0,1,1,0,0
+27,45,Male,31.9,Sedentary,Yes,Obesity,274,77,49,8321,62,13.3,0,1,1,2,3
+28,57,Female,29.3,Smoker,Yes,Hypertension,252,52,54,7439,95,12.9,1,0,1,3,1
+29,36,Male,27.6,Sedentary,No,None,173,87,81,8972,59,16.0,0,1,0,2,2
+30,46,Male,19.9,Moderate Exercise,No,Hypertension,298,110,98,3858,49,5.8,0,1,0,1,1
+31,68,Male,25.2,Smoker,No,Hypertension,287,100,87,8519,89,18.3,0,1,0,3,1
+32,49,Female,24.6,Smoker,Yes,Obesity,259,97,83,3444,111,15.5,0,0,1,3,3
+33,73,Male,22.8,Sedentary,No,Diabetes,227,70,57,4788,103,8.2,0,1,0,2,0
+34,51,Female,30.4,Smoker,Yes,Hypertension,250,103,62,7317,53,7.8,1,0,1,3,1
+35,66,Female,26.7,Smoker,Yes,Diabetes,295,105,72,6454,33,11.5,0,0,1,3,0
+36,52,Male,19.8,Smoker,Yes,Obesity,365,108,55,6952,66,17.3,0,1,1,3,3
+37,40,Male,22.1,Moderate Exercise,Yes,Diabetes,291,100,93,7687,33,17.6,0,1,1,1,0
+38,39,Female,29.8,Sedentary,Yes,Obesity,311,69,77,4030,106,12.8,0,0,1,2,3
+39,71,Male,19.8,Smoker,No,None,277,108,74,4295,118,17.9,0,1,0,3,2
+40,75,Male,32.5,Active,No,Diabetes,207,58,73,8113,106,5.1,0,1,0,0,0
+41,68,Female,26.7,Active,Yes,Diabetes,225,50,67,5063,47,5.5,0,0,1,0,0
+42,79,Female,26.4,Active,No,None,299,78,41,4447,117,18.7,0,0,0,0,2
+43,76,Male,28.3,Active,Yes,Diabetes,397,112,69,5045,95,16.6,0,1,1,0,0
+44,27,Female,32.1,Moderate Exercise,Yes,None,347,105,52,7619,77,11.8,0,0,1,1,2
+45,61,Male,24.2,Smoker,Yes,Hypertension,185,117,80,5850,62,16.3,1,1,1,3,1
+46,75,Male,29.7,Sedentary,No,Obesity,322,84,55,6824,87,19.3,0,1,0,2,3
+47,31,Male,27.8,Smoker,Yes,None,313,52,98,5068,112,16.6,1,1,1,3,2
+48,45,Female,22.9,Moderate Exercise,Yes,Diabetes,171,56,44,6761,102,17.6,0,0,1,1,0
+49,33,Male,33.0,Active,No,None,355,76,94,5275,57,16.4,0,1,0,0,2
+50,63,Male,31.7,Moderate Exercise,No,Diabetes,276,50,67,4808,64,7.5,0,1,0,1,0
+51,42,Male,29.4,Smoker,No,Hypertension,229,93,92,4311,39,17.5,1,1,0,3,1
+52,28,Female,32.5,Sedentary,Yes,None,338,90,78,7055,94,7.9,0,0,1,2,2
+53,49,Female,32.8,Moderate Exercise,Yes,Hypertension,249,91,84,8402,71,18.4,0,0,1,1,1
+54,38,Female,30.2,Sedentary,No,Obesity,333,82,59,5451,114,11.9,0,0,0,2,3
+55,74,Female,32.3,Moderate Exercise,Yes,Diabetes,366,99,63,4089,38,15.2,1,0,1,1,0
+56,33,Female,30.0,Sedentary,No,Diabetes,245,112,66,4672,89,12.5,0,0,0,2,0
+57,50,Male,29.7,Sedentary,No,Hypertension,310,86,69,6675,44,6.4,0,1,0,2,1
+58,77,Female,28.7,Active,Yes,Obesity,322,108,97,7532,86,9.4,0,0,1,0,3
+59,26,Female,30.9,Sedentary,Yes,None,313,97,84,7924,98,19.8,0,0,1,2,2
+60,44,Female,21.1,Active,No,None,297,54,66,7354,51,19.4,0,0,0,0,2
+61,52,Male,33.0,Smoker,No,Diabetes,167,97,65,5003,93,9.8,1,1,0,3,0
+62,71,Female,32.9,Smoker,No,Hypertension,187,52,46,7198,70,19.9,1,0,0,3,1
+63,31,Female,19.0,Active,No,Hypertension,344,96,81,8088,116,17.7,0,0,0,0,1
+64,68,Male,32.1,Active,Yes,None,300,111,86,7864,100,14.2,1,1,1,0,2
+65,32,Female,20.6,Moderate Exercise,No,Obesity,373,63,92,4124,85,5.6,0,0,0,1,3
+66,71,Male,24.0,Moderate Exercise,No,Obesity,258,112,98,4221,52,18.5,0,1,0,1,3
+67,59,Male,30.8,Moderate Exercise,No,None,272,110,77,5860,54,13.4,0,1,0,1,2
+68,38,Male,21.2,Smoker,Yes,None,293,80,44,5273,35,18.0,0,1,1,3,2
+69,41,Male,32.0,Moderate Exercise,Yes,Hypertension,336,66,62,5990,63,17.5,0,1,1,1,1
+70,60,Male,32.2,Sedentary,No,Obesity,346,73,67,5510,92,17.5,0,1,0,2,3
+71,74,Female,26.9,Sedentary,Yes,None,345,72,73,3236,38,15.5,0,0,1,2,2
+72,64,Male,18.6,Moderate Exercise,Yes,None,298,99,92,4144,89,9.4,0,1,1,1,2
+73,28,Male,23.2,Sedentary,Yes,Diabetes,253,119,54,6253,78,10.0,0,1,1,2,0
+74,26,Female,28.7,Smoker,No,None,392,76,71,6782,80,9.6,0,0,0,3,2
+75,30,Male,34.7,Sedentary,No,None,355,64,65,3766,89,5.3,0,1,0,2,2
+76,78,Female,28.9,Smoker,Yes,Obesity,380,99,87,5681,99,13.7,1,0,1,3,3
+77,66,Female,22.8,Active,No,Hypertension,372,85,70,8086,66,15.5,0,0,0,0,1
+78,28,Female,29.0,Active,No,Obesity,355,57,58,5665,60,17.8,0,0,0,0,3
+79,78,Male,27.4,Active,Yes,Hypertension,347,52,48,4759,70,7.1,0,1,1,0,1
+80,53,Male,31.4,Active,Yes,Diabetes,289,111,68,6491,91,13.2,1,1,1,0,0
+81,42,Male,20.3,Sedentary,No,None,293,96,93,5815,87,5.1,0,1,0,2,2
+82,50,Female,31.1,Moderate Exercise,Yes,Diabetes,230,110,97,6513,43,6.4,0,0,1,1,0
+83,68,Male,27.4,Sedentary,No,Hypertension,386,81,90,3495,65,5.8,0,1,0,2,1
+84,58,Male,34.4,Smoker,No,Obesity,236,62,78,8143,65,15.9,0,1,0,3,3
+85,34,Male,24.1,Sedentary,Yes,Obesity,291,50,43,6180,108,6.2,0,1,1,2,3
+86,60,Female,28.9,Sedentary,No,Diabetes,210,83,42,8822,37,15.7,0,0,0,2,0
+87,38,Female,33.9,Smoker,No,Hypertension,348,111,95,6930,55,8.7,0,0,0,3,1
+88,55,Male,20.2,Active,Yes,Diabetes,195,80,68,5072,65,18.2,0,1,1,0,0
+89,72,Male,34.0,Active,Yes,Diabetes,181,113,91,3337,77,17.2,1,1,1,0,0
+90,39,Male,29.9,Active,Yes,None,164,74,50,6949,114,19.4,0,1,1,0,2
+91,32,Male,19.6,Moderate Exercise,No,Diabetes,193,87,72,6108,57,18.3,0,1,0,1,0
+92,38,Female,23.5,Smoker,Yes,None,294,63,77,4817,97,19.0,0,0,1,3,2
+93,47,Female,30.2,Smoker,Yes,None,318,57,97,3136,91,17.9,1,0,1,3,2
+94,64,Female,19.6,Sedentary,Yes,Obesity,203,103,50,5555,109,15.4,0,0,1,2,3
+95,45,Female,28.1,Moderate Exercise,Yes,None,388,51,66,7415,115,7.6,0,0,1,1,2
+96,40,Male,24.2,Active,No,None,193,105,72,8959,105,9.1,0,1,0,0,2
+97,69,Male,28.7,Moderate Exercise,No,Obesity,247,110,60,3915,109,8.2,0,1,0,1,3
+98,42,Male,19.3,Smoker,Yes,Diabetes,154,71,78,8301,80,14.1,0,1,1,3,0
+99,71,Female,32.9,Smoker,No,Hypertension,258,84,70,8993,71,12.6,1,0,0,3,1
+100,77,Male,34.6,Sedentary,Yes,Hypertension,176,65,77,6538,58,18.0,1,1,1,2,1
+101,48,Female,34.5,Sedentary,Yes,Hypertension,265,99,85,8021,111,19.3,0,0,1,2,1
+102,50,Female,30.9,Smoker,No,Diabetes,236,92,41,5100,39,11.1,0,0,0,3,0
+103,49,Male,20.6,Active,No,None,253,66,66,5907,68,12.6,0,1,0,0,2
+104,69,Male,31.0,Active,Yes,Hypertension,272,107,75,5914,111,19.6,1,1,1,0,1
+105,65,Male,18.9,Moderate Exercise,Yes,Diabetes,355,51,50,8354,30,9.1,0,1,1,1,0
+106,53,Female,18.9,Smoker,No,None,228,53,86,4982,68,16.9,0,0,0,3,2
+107,39,Male,23.8,Smoker,Yes,Obesity,192,88,57,6870,50,8.4,0,1,1,3,3
+108,69,Female,26.6,Active,No,Hypertension,246,55,98,7528,94,15.2,0,0,0,0,1
+109,25,Male,31.2,Active,Yes,None,394,118,40,6567,44,8.8,0,1,1,0,2
+110,49,Female,29.8,Smoker,Yes,Hypertension,180,118,74,3998,33,18.3,1,0,1,3,1
+111,31,Female,25.9,Sedentary,No,Hypertension,248,69,74,5147,89,13.4,0,0,0,2,1
+112,33,Male,23.0,Smoker,No,Hypertension,166,113,70,8085,90,7.8,0,1,0,3,1
+113,48,Female,35.0,Smoker,No,None,369,65,67,7694,49,8.4,1,0,0,3,2
+114,25,Female,25.5,Active,No,Diabetes,232,100,78,3395,39,12.4,0,0,0,0,0
+115,68,Male,25.9,Active,No,None,259,86,40,6598,116,19.4,0,1,0,0,2
+116,32,Female,21.2,Sedentary,No,Hypertension,331,118,64,7510,63,16.5,0,0,0,2,1
+117,48,Male,31.6,Sedentary,No,None,339,91,82,3938,77,12.3,0,1,0,2,2
+118,35,Female,29.9,Moderate Exercise,Yes,Obesity,364,106,77,4636,62,10.1,0,0,1,1,3
+119,75,Male,22.1,Smoker,Yes,Diabetes,181,115,59,5724,90,13.2,0,1,1,3,0
+120,41,Male,19.9,Active,Yes,None,317,58,42,5510,39,16.2,0,1,1,0,2
+121,32,Female,29.7,Sedentary,No,Obesity,290,113,90,7636,83,16.8,0,0,0,2,3
+122,59,Female,29.3,Moderate Exercise,No,Diabetes,361,71,41,4649,113,9.9,0,0,0,1,0
+123,59,Female,23.0,Moderate Exercise,No,Obesity,184,83,57,6690,94,15.8,0,0,0,1,3
+124,57,Female,34.2,Active,Yes,Diabetes,282,104,83,6435,106,14.9,1,0,1,0,0
+125,29,Female,21.0,Active,No,None,350,78,49,6201,30,19.4,0,0,0,0,2
+126,66,Male,25.6,Moderate Exercise,No,Obesity,178,87,44,7179,34,19.0,0,1,0,1,3
+127,63,Female,34.1,Sedentary,Yes,Hypertension,219,67,48,7366,109,16.8,1,0,1,2,1
+128,65,Male,25.4,Moderate Exercise,No,Obesity,302,114,41,5291,44,15.9,0,1,0,1,3
+129,52,Male,29.0,Smoker,Yes,Diabetes,244,50,73,7483,57,9.1,0,1,1,3,0
+130,31,Female,25.1,Smoker,Yes,None,171,53,99,3213,52,17.7,0,0,1,3,2
+131,33,Male,23.0,Active,No,Diabetes,343,53,77,6237,46,11.4,0,1,0,0,0
+132,32,Male,34.7,Sedentary,No,Obesity,322,76,70,6862,42,9.1,0,1,0,2,3
+133,36,Male,25.3,Sedentary,No,Obesity,218,92,49,3058,43,10.8,0,1,0,2,3
+134,58,Male,33.3,Smoker,Yes,Hypertension,368,108,89,8721,40,17.5,1,1,1,3,1
+135,57,Female,22.3,Moderate Exercise,Yes,None,238,81,51,5930,57,7.2,0,0,1,1,2
+136,72,Male,22.0,Active,Yes,None,221,82,75,7938,71,11.8,0,1,1,0,2
+137,79,Female,19.0,Moderate Exercise,No,Obesity,396,77,93,5971,90,12.4,0,0,0,1,3
+138,47,Female,29.3,Moderate Exercise,No,None,278,104,60,4527,93,5.5,0,0,0,1,2
+139,48,Male,24.6,Moderate Exercise,No,Hypertension,361,109,88,8825,60,7.9,0,1,0,1,1
+140,61,Female,32.8,Sedentary,No,Diabetes,321,119,86,3122,110,17.4,0,0,0,2,0
+141,59,Female,26.3,Smoker,Yes,None,236,111,45,6719,102,17.5,0,0,1,3,2
+142,68,Female,34.5,Sedentary,Yes,Obesity,245,83,87,4436,39,9.4,1,0,1,2,3
+143,64,Male,21.6,Smoker,Yes,Diabetes,224,105,88,4162,37,18.1,0,1,1,3,0
+144,46,Female,32.8,Active,Yes,Diabetes,316,62,42,6300,50,16.6,0,0,1,0,0
+145,51,Female,31.3,Active,No,Hypertension,388,105,49,6345,106,11.3,0,0,0,0,1
+146,59,Female,31.2,Moderate Exercise,No,Obesity,203,67,44,5486,88,16.2,0,0,0,1,3
+147,25,Male,32.4,Smoker,No,None,237,103,85,3561,79,19.4,0,1,0,3,2
+148,59,Female,31.1,Smoker,Yes,Obesity,352,92,65,6981,98,11.9,1,0,1,3,3
+149,61,Male,28.8,Smoker,Yes,Diabetes,306,88,60,4737,99,8.6,1,1,1,3,0
+150,71,Male,20.7,Moderate Exercise,No,Obesity,203,110,84,3904,59,19.1,0,1,0,1,3
+151,38,Male,19.0,Moderate Exercise,No,None,367,91,65,6554,46,14.1,0,1,0,1,2
+152,27,Male,33.7,Active,Yes,None,165,67,77,7490,104,6.6,0,1,1,0,2
+153,25,Male,28.7,Sedentary,No,Hypertension,248,72,83,4726,49,13.6,0,1,0,2,1
+154,29,Male,31.6,Smoker,Yes,None,169,103,65,5923,77,12.5,0,1,1,3,2
+155,50,Female,26.4,Smoker,Yes,None,195,79,47,6531,102,17.8,0,0,1,3,2
+156,79,Male,20.4,Sedentary,Yes,Obesity,344,107,44,6906,31,13.0,0,1,1,2,3
+157,38,Female,20.6,Smoker,No,Obesity,342,117,54,8812,66,8.8,1,0,0,3,3
+158,63,Female,29.8,Moderate Exercise,No,Diabetes,276,116,98,3934,30,15.1,0,0,0,1,0
+159,51,Male,25.6,Moderate Exercise,Yes,Hypertension,207,67,55,8197,33,13.1,0,1,1,1,1
+160,33,Female,21.8,Smoker,No,Obesity,330,56,40,8531,83,8.5,0,0,0,3,3
+161,39,Female,26.6,Moderate Exercise,Yes,None,260,89,55,3074,54,13.6,0,0,1,1,2
+162,39,Female,19.6,Moderate Exercise,Yes,Diabetes,278,119,76,3294,32,17.3,0,0,1,1,0
+163,50,Female,28.1,Smoker,Yes,Obesity,230,114,42,3020,38,5.4,0,0,1,3,3
+164,66,Male,22.9,Active,Yes,Hypertension,343,117,91,6242,115,14.5,0,1,1,0,1
+165,37,Female,31.7,Sedentary,No,Hypertension,306,98,86,4038,116,10.2,0,0,0,2,1
+166,75,Male,23.6,Moderate Exercise,Yes,Diabetes,233,101,70,8330,105,9.4,0,1,1,1,0
+167,56,Female,26.0,Active,Yes,Diabetes,219,78,52,7655,103,10.9,0,0,1,0,0
+168,63,Female,18.7,Moderate Exercise,No,Diabetes,157,70,95,4109,63,10.1,0,0,0,1,0
+169,73,Male,19.7,Moderate Exercise,Yes,Diabetes,178,58,55,8268,72,17.5,0,1,1,1,0
+170,76,Female,25.0,Sedentary,Yes,Diabetes,261,96,94,6771,103,9.1,0,0,1,2,0
+171,56,Female,26.4,Moderate Exercise,No,None,328,91,82,3371,51,16.0,0,0,0,1,2
+172,28,Female,28.4,Sedentary,No,None,310,100,60,7913,99,6.4,0,0,0,2,2
+173,54,Male,23.3,Sedentary,No,Obesity,280,105,41,4174,31,19.3,0,1,0,2,3
+174,61,Female,30.0,Sedentary,Yes,Hypertension,337,100,93,4164,95,14.3,0,0,1,2,1
+175,47,Male,32.7,Active,No,None,312,119,66,4092,61,15.6,0,1,0,0,2
+176,63,Female,31.4,Smoker,No,None,346,69,77,4283,45,9.5,0,0,0,3,2
+177,69,Male,19.2,Active,Yes,None,368,76,65,5011,105,11.2,0,1,1,0,2
+178,39,Male,26.4,Smoker,Yes,Obesity,257,87,97,3845,30,8.4,0,1,1,3,3
+179,67,Female,20.2,Smoker,Yes,Diabetes,353,114,98,4991,101,19.0,0,0,1,3,0
+180,53,Female,22.5,Sedentary,Yes,Obesity,361,103,77,3520,77,12.3,0,0,1,2,3
+181,60,Male,34.8,Moderate Exercise,Yes,Hypertension,258,73,85,7466,79,14.5,1,1,1,1,1
+182,37,Male,20.9,Sedentary,No,Hypertension,169,96,64,8538,42,16.0,0,1,0,2,1
+183,56,Female,26.7,Moderate Exercise,No,Hypertension,222,112,50,7196,44,10.6,0,0,0,1,1
+184,31,Male,28.7,Smoker,No,Hypertension,316,106,47,7756,82,15.8,1,1,0,3,1
+185,75,Female,30.1,Sedentary,Yes,None,153,104,47,8777,73,15.1,1,0,1,2,2
+186,46,Female,27.7,Moderate Exercise,Yes,None,392,109,72,3242,37,15.6,0,0,1,1,2
+187,52,Female,18.7,Active,Yes,Obesity,395,111,92,5800,103,12.3,0,0,1,0,3
+188,26,Female,23.9,Moderate Exercise,No,Diabetes,168,79,46,7607,75,10.7,0,0,0,1,0
+189,66,Male,27.0,Sedentary,No,Hypertension,251,71,77,5896,98,8.3,0,1,0,2,1
+190,69,Female,19.9,Active,Yes,Obesity,368,78,60,5602,48,17.4,0,0,1,0,3
+191,77,Male,24.3,Moderate Exercise,No,None,322,90,47,5273,67,14.1,0,1,0,1,2
+192,30,Female,19.0,Moderate Exercise,Yes,None,320,91,90,4541,40,11.7,0,0,1,1,2
+193,52,Male,19.8,Moderate Exercise,No,Diabetes,290,114,93,5765,72,19.2,0,1,0,1,0
+194,52,Female,25.0,Moderate Exercise,No,Diabetes,290,80,60,5114,49,5.7,0,0,0,1,0
+195,68,Male,20.7,Moderate Exercise,No,Diabetes,337,79,95,7491,49,17.8,0,1,0,1,0
+196,68,Male,27.9,Active,Yes,Obesity,334,67,59,7707,50,20.0,0,1,1,0,3
+197,44,Female,29.9,Smoker,No,None,235,66,47,6083,111,18.3,0,0,0,3,2
+198,54,Female,31.7,Active,No,None,369,87,97,8356,86,17.2,0,0,0,0,2
+199,35,Female,21.8,Active,Yes,Diabetes,201,63,85,4857,79,10.6,0,0,1,0,0
+200,79,Female,21.3,Active,No,Hypertension,260,105,70,3769,103,8.5,0,0,0,0,1
+201,52,Male,20.2,Smoker,Yes,Diabetes,330,71,89,4422,55,16.0,0,1,1,3,0
+202,49,Female,29.0,Sedentary,Yes,Obesity,258,116,96,3406,59,9.6,0,0,1,2,3
+203,63,Male,30.2,Smoker,Yes,Diabetes,235,105,68,5972,102,7.6,1,1,1,3,0
+204,57,Male,19.0,Active,Yes,Diabetes,192,68,87,4872,60,16.8,0,1,1,0,0
+205,25,Female,33.9,Moderate Exercise,Yes,Obesity,360,106,48,8599,71,9.7,0,0,1,1,3
+206,51,Male,19.4,Moderate Exercise,No,Diabetes,349,93,54,5694,97,18.7,0,1,0,1,0
+207,76,Male,27.4,Active,Yes,None,393,84,69,5269,90,17.6,0,1,1,0,2
+208,37,Male,30.2,Moderate Exercise,Yes,Hypertension,349,50,65,8275,90,17.7,0,1,1,1,1
+209,65,Male,32.9,Active,Yes,Diabetes,191,101,49,7749,99,16.6,1,1,1,0,0
+210,27,Female,30.3,Moderate Exercise,Yes,Obesity,239,119,68,4181,107,18.2,0,0,1,1,3
+211,63,Female,31.7,Smoker,No,Hypertension,389,86,93,8072,97,17.1,0,0,0,3,1
+212,30,Female,24.1,Sedentary,Yes,Obesity,264,114,55,4439,119,14.0,0,0,1,2,3
+213,32,Female,31.9,Sedentary,No,Hypertension,175,100,75,6053,46,9.4,0,0,0,2,1
+214,51,Male,19.8,Smoker,Yes,Hypertension,300,50,59,8463,48,18.3,1,1,1,3,1
+215,33,Male,33.3,Smoker,No,Diabetes,192,70,84,6333,80,17.6,0,1,0,3,0
+216,61,Female,27.5,Active,Yes,None,226,102,93,5897,99,12.1,0,0,1,0,2
+217,57,Female,32.0,Active,Yes,Diabetes,305,65,76,5903,92,5.6,1,0,1,0,0
+218,75,Female,26.0,Active,No,Obesity,286,110,61,3228,104,14.6,0,0,0,0,3
+219,66,Male,29.1,Moderate Exercise,Yes,Obesity,169,103,46,6959,109,5.8,0,1,1,1,3
+220,68,Female,27.2,Active,No,Hypertension,333,89,62,4893,59,18.9,0,0,0,0,1
+221,48,Female,30.6,Smoker,Yes,Hypertension,360,75,80,4313,54,19.4,1,0,1,3,1
+222,39,Female,19.8,Sedentary,No,None,389,114,79,4070,104,7.8,0,0,0,2,2
+223,78,Male,19.5,Moderate Exercise,Yes,Diabetes,188,113,68,3974,100,15.1,0,1,1,1,0
+224,56,Male,22.6,Active,Yes,Obesity,328,92,55,4738,55,6.4,0,1,1,0,3
+225,56,Male,21.1,Moderate Exercise,No,Hypertension,161,66,77,6285,85,15.9,0,1,0,1,1
+226,48,Male,32.9,Moderate Exercise,Yes,None,356,108,67,3757,51,10.2,0,1,1,1,2
+227,65,Male,22.1,Active,Yes,Obesity,372,72,87,6095,118,15.2,0,1,1,0,3
+228,76,Male,34.6,Moderate Exercise,Yes,Hypertension,332,56,77,3320,48,10.6,1,1,1,1,1
+229,73,Male,24.1,Sedentary,Yes,Obesity,355,93,70,5321,60,7.2,0,1,1,2,3
+230,73,Male,21.5,Smoker,Yes,None,160,102,53,3555,55,11.1,1,1,1,3,2
+231,76,Female,31.5,Smoker,Yes,None,303,83,92,7939,71,6.7,1,0,1,3,2
+232,36,Female,29.4,Sedentary,No,Obesity,191,95,72,8432,70,13.7,0,0,0,2,3
+233,63,Male,26.7,Moderate Exercise,No,Diabetes,304,117,96,4386,52,5.6,0,1,0,1,0
+234,26,Male,27.7,Active,No,Obesity,160,65,48,7763,76,12.9,0,1,0,0,3
+235,27,Female,30.4,Moderate Exercise,Yes,Hypertension,187,68,96,6047,42,18.3,0,0,1,1,1
+236,73,Male,22.3,Sedentary,No,Diabetes,247,51,66,5427,118,17.6,0,1,0,2,0
+237,61,Male,34.9,Moderate Exercise,Yes,Hypertension,320,59,63,5004,95,18.2,1,1,1,1,1
+238,73,Male,34.6,Smoker,Yes,Obesity,168,99,52,4930,95,18.8,1,1,1,3,3
+239,41,Female,29.2,Moderate Exercise,Yes,Diabetes,341,61,65,7841,45,6.6,0,0,1,1,0
+240,73,Female,21.8,Sedentary,Yes,Hypertension,283,119,68,7770,102,6.9,0,0,1,2,1
+241,26,Female,29.7,Smoker,No,Obesity,323,71,90,5163,57,13.4,1,0,0,3,3
+242,26,Female,19.7,Moderate Exercise,Yes,Obesity,265,81,88,8161,106,18.4,0,0,1,1,3
+243,52,Female,19.0,Moderate Exercise,No,Diabetes,379,50,82,6867,64,19.6,0,0,0,1,0
+244,78,Male,22.8,Smoker,Yes,Obesity,262,103,67,5426,70,5.7,1,1,1,3,3
+245,47,Female,26.1,Active,No,None,319,107,67,6793,106,10.3,0,0,0,0,2
+246,61,Male,32.8,Smoker,No,Hypertension,369,119,47,5513,60,8.2,0,1,0,3,1
+247,56,Male,30.5,Active,No,Hypertension,214,67,62,6803,114,16.3,0,1,0,0,1
+248,57,Female,30.8,Sedentary,No,Obesity,248,55,68,5327,61,14.6,0,0,0,2,3
+249,25,Female,25.5,Sedentary,No,Obesity,381,94,44,3617,83,6.8,0,0,0,2,3
+250,43,Male,24.2,Smoker,No,None,221,72,81,5165,101,12.3,1,1,0,3,2
+251,26,Male,24.6,Smoker,Yes,Diabetes,336,72,46,6308,88,15.3,0,1,1,3,0
+252,77,Male,34.8,Sedentary,No,Obesity,201,75,81,3992,70,16.7,0,1,0,2,3
+253,68,Female,19.2,Active,Yes,Obesity,267,56,75,8424,95,5.3,0,0,1,0,3
+254,50,Female,32.8,Sedentary,No,Obesity,324,93,80,4377,83,18.4,0,0,0,2,3
+255,56,Female,28.0,Smoker,Yes,Obesity,269,76,66,7381,69,13.5,1,0,1,3,3
+256,30,Female,25.7,Sedentary,No,Hypertension,156,75,97,6174,57,17.2,0,0,0,2,1
+257,56,Female,30.5,Smoker,No,Obesity,160,85,85,7782,66,17.1,0,0,0,3,3
+258,79,Male,26.5,Smoker,Yes,Hypertension,252,104,41,4305,94,7.8,1,1,1,3,1
+259,28,Female,32.9,Sedentary,No,Obesity,210,113,64,8560,103,6.7,0,0,0,2,3
+260,79,Male,33.4,Active,No,Diabetes,217,106,48,7833,84,15.8,0,1,0,0,0
+261,35,Male,25.5,Moderate Exercise,No,None,302,118,92,6078,33,7.3,0,1,0,1,2
+262,41,Male,23.1,Sedentary,Yes,Diabetes,289,110,66,5686,39,17.7,0,1,1,2,0
+263,62,Female,28.3,Moderate Exercise,No,Obesity,303,51,40,5983,76,15.9,0,0,0,1,3
+264,48,Female,33.6,Sedentary,Yes,Obesity,251,104,62,8990,104,17.6,0,0,1,2,3
+265,29,Female,22.0,Moderate Exercise,No,Obesity,259,87,49,5523,43,9.5,0,0,0,1,3
+266,76,Male,28.8,Active,No,Diabetes,289,78,81,6582,67,9.7,0,1,0,0,0
+267,58,Male,28.9,Active,Yes,Obesity,320,75,91,4485,41,15.1,0,1,1,0,3
+268,30,Male,30.6,Sedentary,No,Diabetes,200,84,64,5100,74,5.5,0,1,0,2,0
+269,46,Male,20.7,Smoker,No,Hypertension,266,116,93,7581,46,15.9,0,1,0,3,1
+270,35,Male,30.3,Moderate Exercise,Yes,None,314,78,42,6715,109,17.5,0,1,1,1,2
+271,72,Male,33.5,Smoker,No,None,195,83,45,8609,64,11.2,0,1,0,3,2
+272,40,Female,21.5,Smoker,Yes,Diabetes,202,90,97,5001,95,16.5,1,0,1,3,0
+273,57,Female,22.4,Smoker,Yes,Hypertension,237,90,45,4387,104,7.6,0,0,1,3,1
+274,33,Female,34.5,Active,Yes,Diabetes,357,72,92,6183,70,9.8,0,0,1,0,0
+275,30,Female,21.5,Sedentary,No,Hypertension,270,52,41,4030,96,19.6,0,0,0,2,1
+276,40,Male,32.6,Sedentary,Yes,Obesity,162,107,97,4765,58,19.8,0,1,1,2,3
+277,53,Male,26.6,Active,Yes,Hypertension,238,81,97,7763,47,12.7,0,1,1,0,1
+278,27,Female,22.6,Active,No,Hypertension,274,80,57,4220,49,19.0,0,0,0,0,1
+279,44,Male,32.9,Sedentary,Yes,Hypertension,267,92,62,7930,43,12.8,0,1,1,2,1
+280,60,Female,25.8,Smoker,No,None,203,56,41,7971,63,9.4,0,0,0,3,2
+281,43,Female,27.0,Moderate Exercise,No,Hypertension,334,50,51,6806,78,9.0,0,0,0,1,1
+282,50,Female,24.4,Moderate Exercise,No,Obesity,265,110,61,5414,83,18.9,0,0,0,1,3
+283,27,Male,28.3,Moderate Exercise,No,Obesity,267,63,76,8097,60,7.6,0,1,0,1,3
+284,43,Female,21.2,Smoker,Yes,Obesity,153,101,59,7345,87,13.7,0,0,1,3,3
+285,44,Female,25.0,Sedentary,Yes,Hypertension,224,55,78,4618,71,13.3,0,0,1,2,1
+286,56,Female,34.5,Active,Yes,Diabetes,373,59,63,4263,87,16.1,1,0,1,0,0
+287,31,Male,22.8,Sedentary,Yes,Diabetes,198,79,87,3871,111,12.5,0,1,1,2,0
+288,76,Male,29.3,Smoker,Yes,Obesity,156,70,59,3834,59,9.1,1,1,1,3,3
+289,65,Female,23.9,Active,No,None,259,109,40,5822,54,7.5,0,0,0,0,2
+290,57,Male,31.3,Smoker,Yes,Diabetes,271,112,40,3918,92,14.3,1,1,1,3,0
+291,64,Male,20.7,Moderate Exercise,Yes,Hypertension,160,91,56,4724,48,15.8,0,1,1,1,1
+292,63,Male,34.5,Moderate Exercise,Yes,Diabetes,241,100,98,5413,101,13.5,1,1,1,1,0
+293,42,Male,26.0,Smoker,No,Obesity,331,113,40,4313,37,16.1,0,1,0,3,3
+294,64,Male,22.4,Active,No,None,382,105,92,8993,32,7.1,0,1,0,0,2
+295,25,Male,19.7,Active,Yes,Diabetes,364,90,91,7498,96,18.2,0,1,1,0,0
+296,35,Male,21.3,Sedentary,No,Diabetes,322,81,84,5105,115,13.7,0,1,0,2,0
+297,52,Male,27.1,Moderate Exercise,Yes,Obesity,172,64,69,5568,110,6.9,0,1,1,1,3
+298,49,Male,24.1,Sedentary,Yes,None,391,111,80,8423,46,11.9,0,1,1,2,2
+299,74,Male,32.2,Sedentary,No,None,177,76,86,4138,43,17.7,0,1,0,2,2
+300,47,Female,25.6,Smoker,No,Obesity,384,77,42,3209,38,18.5,0,0,0,3,3
+301,55,Female,22.6,Smoker,Yes,Hypertension,260,113,85,4064,91,9.0,0,0,1,3,1
+302,54,Male,28.7,Sedentary,Yes,Diabetes,206,108,94,7911,50,15.7,0,1,1,2,0
+303,66,Female,30.2,Moderate Exercise,No,Hypertension,175,107,50,5220,105,6.5,0,0,0,1,1
+304,59,Female,21.3,Smoker,Yes,Diabetes,302,51,63,3233,66,5.5,0,0,1,3,0
+305,31,Male,21.3,Sedentary,No,Diabetes,203,85,61,3792,40,13.4,0,1,0,2,0
+306,40,Male,19.1,Sedentary,Yes,Hypertension,178,62,83,8709,49,15.4,0,1,1,2,1
+307,50,Male,30.7,Sedentary,No,Obesity,360,64,84,6110,64,16.9,0,1,0,2,3
+308,72,Female,29.5,Sedentary,Yes,Obesity,246,109,65,5166,82,10.1,0,0,1,2,3
+309,76,Female,26.3,Sedentary,Yes,Diabetes,313,71,52,3334,76,5.1,0,0,1,2,0
+310,73,Male,32.4,Sedentary,No,Obesity,163,112,40,4359,104,12.2,0,1,0,2,3
+311,26,Male,31.8,Smoker,Yes,Diabetes,227,74,63,8735,81,5.2,1,1,1,3,0
+312,25,Male,28.2,Moderate Exercise,Yes,Obesity,184,97,49,8193,37,6.4,0,1,1,1,3
+313,72,Female,32.8,Sedentary,No,Diabetes,179,92,74,4214,33,9.9,0,0,0,2,0
+314,36,Female,21.9,Active,Yes,Obesity,241,87,63,7419,56,11.6,0,0,1,0,3
+315,29,Female,20.3,Smoker,Yes,None,166,90,67,8886,73,9.2,1,0,1,3,2
+316,61,Female,23.0,Smoker,Yes,Hypertension,344,94,75,3283,69,13.7,0,0,1,3,1
+317,56,Male,19.4,Sedentary,No,None,357,89,55,3212,76,5.8,0,1,0,2,2
+318,79,Male,27.3,Smoker,No,Hypertension,387,66,79,4658,73,7.2,0,1,0,3,1
+319,33,Male,34.0,Sedentary,No,Hypertension,307,106,55,7078,77,15.4,0,1,0,2,1
+320,65,Male,19.1,Moderate Exercise,Yes,Diabetes,393,51,98,8837,114,7.1,0,1,1,1,0
+321,59,Female,20.5,Moderate Exercise,Yes,Hypertension,242,111,56,8024,81,14.6,0,0,1,1,1
+322,43,Female,26.0,Smoker,Yes,None,322,58,90,7847,113,5.8,1,0,1,3,2
+323,72,Male,33.9,Smoker,Yes,None,228,117,93,4417,97,11.1,1,1,1,3,2
+324,40,Male,23.7,Active,No,Obesity,259,66,54,5386,40,7.7,0,1,0,0,3
+325,27,Female,26.9,Smoker,Yes,None,397,99,55,8917,106,6.6,0,0,1,3,2
+326,44,Male,19.2,Active,Yes,Obesity,366,89,54,8141,102,13.5,0,1,1,0,3
+327,48,Female,20.9,Moderate Exercise,Yes,Hypertension,328,107,96,4794,33,18.9,0,0,1,1,1
+328,78,Male,34.8,Moderate Exercise,No,None,251,70,73,8988,105,5.8,0,1,0,1,2
+329,57,Male,34.4,Sedentary,Yes,Hypertension,255,67,50,3104,102,11.3,1,1,1,2,1
+330,48,Male,18.6,Moderate Exercise,Yes,None,196,104,40,8585,106,15.6,0,1,1,1,2
+331,76,Male,34.2,Active,Yes,None,330,78,54,8578,77,11.9,1,1,1,0,2
+332,35,Male,29.0,Smoker,Yes,Obesity,213,73,65,8551,55,17.1,0,1,1,3,3
+333,73,Male,32.8,Sedentary,Yes,Hypertension,395,66,90,7865,106,7.7,1,1,1,2,1
+334,32,Male,26.0,Active,No,None,393,67,43,6893,68,19.4,0,1,0,0,2
+335,60,Female,27.0,Smoker,Yes,Diabetes,399,91,82,6845,87,10.8,0,0,1,3,0
+336,62,Female,26.6,Sedentary,Yes,Hypertension,315,94,44,6690,48,10.1,0,0,1,2,1
+337,64,Female,29.5,Moderate Exercise,Yes,Hypertension,213,66,74,6292,117,18.1,0,0,1,1,1
+338,44,Female,20.8,Active,Yes,Hypertension,236,63,52,3378,112,13.5,0,0,1,0,1
+339,59,Female,19.0,Smoker,Yes,Obesity,366,98,49,6293,106,12.7,0,0,1,3,3
+340,72,Male,23.6,Sedentary,Yes,Diabetes,383,78,50,6329,106,15.9,0,1,1,2,0
+341,49,Male,30.1,Sedentary,Yes,Hypertension,156,53,57,7808,87,13.7,0,1,1,2,1
+342,59,Female,21.8,Moderate Exercise,Yes,None,171,69,73,6438,57,7.4,0,0,1,1,2
+343,49,Male,29.6,Smoker,Yes,None,230,96,78,8468,95,15.1,0,1,1,3,2
+344,53,Female,34.5,Moderate Exercise,Yes,Obesity,359,58,80,3224,39,7.0,1,0,1,1,3
+345,42,Female,20.0,Moderate Exercise,No,None,390,76,81,8833,115,17.1,0,0,0,1,2
+346,70,Male,29.6,Smoker,No,Hypertension,318,64,89,3737,106,19.8,0,1,0,3,1
+347,42,Male,25.8,Smoker,No,None,223,68,62,3235,87,10.7,0,1,0,3,2
+348,26,Male,32.8,Smoker,No,Hypertension,287,101,46,7278,102,11.7,0,1,0,3,1
+349,78,Female,21.4,Active,Yes,None,334,75,98,3711,43,5.7,0,0,1,0,2
+350,59,Male,29.9,Smoker,No,Diabetes,284,75,78,8988,113,5.2,1,1,0,3,0
+351,40,Female,32.3,Sedentary,No,Obesity,389,75,42,4888,44,18.8,0,0,0,2,3
+352,65,Female,34.1,Moderate Exercise,Yes,Obesity,274,95,51,7718,62,6.9,1,0,1,1,3
+353,60,Female,29.8,Active,No,Diabetes,199,98,46,4259,46,11.7,0,0,0,0,0
+354,57,Male,26.7,Smoker,No,Diabetes,379,102,88,8246,53,17.2,0,1,0,3,0
+355,28,Male,28.7,Active,Yes,Obesity,368,52,65,3748,59,18.3,0,1,1,0,3
+356,57,Female,32.8,Smoker,Yes,Diabetes,201,115,72,6986,91,12.8,1,0,1,3,0
+357,38,Male,27.9,Active,Yes,Hypertension,310,91,76,6551,42,13.5,0,1,1,0,1
+358,45,Male,19.0,Moderate Exercise,No,None,150,68,87,3509,91,15.0,0,1,0,1,2
+359,72,Male,33.9,Moderate Exercise,No,Obesity,385,66,54,8671,76,19.4,0,1,0,1,3
+360,44,Female,29.9,Sedentary,Yes,Diabetes,330,82,41,4823,45,14.0,0,0,1,2,0
+361,32,Female,29.7,Sedentary,Yes,Hypertension,337,98,80,7880,95,13.4,0,0,1,2,1
+362,31,Male,22.1,Smoker,No,Obesity,311,105,46,5941,110,5.2,1,1,0,3,3
+363,27,Female,29.4,Moderate Exercise,Yes,Diabetes,153,112,71,7232,72,6.2,0,0,1,1,0
+364,41,Male,25.0,Active,No,Obesity,294,52,43,5134,37,13.7,0,1,0,0,3
+365,57,Male,29.2,Active,Yes,Diabetes,281,98,59,4777,32,19.0,0,1,1,0,0
+366,72,Male,20.3,Active,Yes,Obesity,320,104,89,4222,41,18.0,0,1,1,0,3
+367,36,Male,29.4,Sedentary,No,Hypertension,395,75,92,8429,113,19.7,0,1,0,2,1
+368,75,Female,35.0,Active,Yes,Hypertension,367,101,75,6667,45,12.9,1,0,1,0,1
+369,46,Female,19.3,Sedentary,Yes,None,153,56,71,4777,107,16.8,0,0,1,2,2
+370,79,Female,34.6,Sedentary,Yes,Obesity,150,95,67,4304,109,17.6,1,0,1,2,3
+371,46,Male,25.2,Smoker,No,None,220,95,52,7859,88,14.7,0,1,0,3,2
+372,70,Male,32.9,Active,Yes,Obesity,371,65,40,3701,78,10.1,1,1,1,0,3
+373,54,Male,31.4,Active,Yes,Diabetes,327,73,99,5989,92,12.0,1,1,1,0,0
+374,62,Female,27.9,Moderate Exercise,Yes,Diabetes,350,110,95,3151,91,17.9,0,0,1,1,0
+375,62,Male,30.7,Smoker,Yes,None,338,103,74,4325,78,9.5,1,1,1,3,2
+376,69,Female,33.0,Moderate Exercise,Yes,Obesity,184,111,87,4301,80,18.9,1,0,1,1,3
+377,75,Female,25.2,Smoker,Yes,None,157,50,69,6722,62,8.4,1,0,1,3,2
+378,78,Female,23.9,Active,No,Hypertension,301,98,93,4711,59,16.2,0,0,0,0,1
+379,32,Female,29.5,Sedentary,No,None,360,74,75,8127,88,14.5,0,0,0,2,2
+380,51,Female,31.8,Sedentary,Yes,None,185,59,96,3806,105,16.2,1,0,1,2,2
+381,51,Female,31.1,Sedentary,No,Diabetes,327,65,94,7330,44,11.6,0,0,0,2,0
+382,58,Male,31.7,Sedentary,No,None,393,107,64,5722,111,19.0,0,1,0,2,2
+383,45,Male,25.7,Sedentary,Yes,Obesity,272,78,55,7656,52,14.5,0,1,1,2,3
+384,54,Female,32.0,Moderate Exercise,No,Diabetes,192,55,97,4325,107,9.3,0,0,0,1,0
+385,57,Female,20.5,Smoker,No,None,176,65,58,7133,74,14.6,1,0,0,3,2
+386,52,Male,27.5,Active,No,Hypertension,181,69,40,4159,91,9.3,0,1,0,0,1
+387,71,Female,18.6,Moderate Exercise,No,None,227,92,44,5869,108,9.4,0,0,0,1,2
+388,57,Female,23.9,Smoker,No,None,270,75,90,7516,100,11.0,1,0,0,3,2
+389,29,Male,24.5,Sedentary,No,None,295,82,61,4242,44,17.8,0,1,0,2,2
+390,72,Female,25.0,Smoker,No,Diabetes,305,75,63,3347,75,12.5,1,0,0,3,0
+391,43,Female,30.0,Smoker,No,Obesity,306,94,82,4831,93,15.2,0,0,0,3,3
+392,28,Female,24.9,Sedentary,Yes,Hypertension,165,112,84,4569,75,10.9,0,0,1,2,1
+393,59,Male,25.9,Sedentary,Yes,None,248,116,91,6935,85,9.0,0,1,1,2,2
+394,73,Male,22.4,Sedentary,No,Obesity,196,101,76,4918,73,19.3,0,1,0,2,3
+395,41,Male,24.7,Active,No,Obesity,336,117,92,6232,104,14.1,0,1,0,0,3
+396,68,Female,22.2,Sedentary,Yes,Diabetes,180,75,75,6758,58,19.0,0,0,1,2,0
+397,52,Female,19.7,Active,No,Hypertension,153,51,75,8997,91,8.1,0,0,0,0,1
+398,54,Male,28.5,Sedentary,No,Diabetes,314,63,43,5355,118,7.2,0,1,0,2,0
+399,53,Female,29.5,Active,Yes,Obesity,166,79,75,4397,81,17.8,0,0,1,0,3
+400,70,Female,28.7,Smoker,Yes,Obesity,188,98,91,5780,83,15.2,0,0,1,3,3
+401,77,Female,26.1,Moderate Exercise,Yes,Obesity,197,61,92,4824,117,7.8,0,0,1,1,3
+402,30,Female,24.8,Smoker,No,Diabetes,323,93,57,5491,86,9.0,0,0,0,3,0
+403,59,Female,32.7,Smoker,No,Hypertension,367,82,89,7060,112,17.0,0,0,0,3,1
+404,65,Male,27.1,Sedentary,Yes,None,325,62,55,8324,95,11.8,0,1,1,2,2
+405,61,Female,26.4,Active,Yes,Diabetes,188,75,80,3404,51,15.1,0,0,1,0,0
+406,48,Male,18.9,Moderate Exercise,No,Obesity,382,70,57,4721,49,9.8,0,1,0,1,3
+407,53,Female,24.1,Sedentary,Yes,Diabetes,281,77,61,8316,62,10.7,0,0,1,2,0
+408,73,Male,24.8,Sedentary,No,Obesity,179,97,41,5825,101,19.9,0,1,0,2,3
+409,70,Female,25.1,Sedentary,No,None,307,89,60,6845,54,8.7,0,0,0,2,2
+410,77,Male,28.1,Smoker,Yes,None,171,115,75,7210,75,12.6,0,1,1,3,2
+411,55,Female,27.3,Active,Yes,Hypertension,352,72,83,6192,102,17.7,0,0,1,0,1
+412,59,Male,28.5,Active,No,Obesity,215,97,78,8772,86,8.6,0,1,0,0,3
+413,57,Female,31.1,Moderate Exercise,Yes,Hypertension,257,51,86,3064,116,11.2,1,0,1,1,1
+414,76,Male,31.9,Active,Yes,Hypertension,161,69,78,4299,34,14.2,1,1,1,0,1
+415,45,Female,30.3,Active,Yes,None,371,108,68,7920,84,12.2,0,0,1,0,2
+416,56,Male,34.3,Sedentary,Yes,Diabetes,185,95,93,4415,90,11.9,1,1,1,2,0
+417,47,Male,18.8,Sedentary,No,Diabetes,167,52,65,6593,118,10.4,0,1,0,2,0
+418,57,Female,21.7,Smoker,No,Hypertension,239,104,60,3968,37,13.8,1,0,0,3,1
+419,27,Female,18.6,Sedentary,No,None,330,61,56,3368,45,14.4,0,0,0,2,2
+420,42,Male,29.2,Sedentary,No,Obesity,348,89,55,3232,77,14.8,0,1,0,2,3
+421,49,Female,33.3,Sedentary,Yes,Diabetes,150,115,99,5242,90,6.1,0,0,1,2,0
+422,66,Male,22.5,Sedentary,Yes,Hypertension,276,65,70,8002,44,14.5,0,1,1,2,1
+423,55,Male,33.8,Smoker,No,Diabetes,335,83,90,6083,94,19.3,0,1,0,3,0
+424,78,Male,19.5,Sedentary,No,Diabetes,239,93,48,3920,51,13.1,0,1,0,2,0
+425,27,Female,33.9,Moderate Exercise,Yes,Obesity,236,55,70,3688,32,15.7,0,0,1,1,3
+426,64,Male,24.3,Moderate Exercise,No,None,239,113,53,7272,83,13.4,0,1,0,1,2
+427,70,Male,20.2,Moderate Exercise,No,Obesity,386,71,88,8130,43,17.8,0,1,0,1,3
+428,48,Female,26.5,Moderate Exercise,Yes,None,283,67,76,4469,65,18.9,0,0,1,1,2
+429,74,Female,22.7,Sedentary,No,Diabetes,219,61,41,7725,111,7.8,0,0,0,2,0
+430,56,Female,23.2,Moderate Exercise,Yes,Hypertension,193,101,91,7259,111,11.6,0,0,1,1,1
+431,71,Female,23.6,Sedentary,Yes,Obesity,349,100,87,6622,96,10.9,0,0,1,2,3
+432,46,Male,31.7,Smoker,No,None,301,97,85,5100,39,11.1,0,1,0,3,2
+433,47,Male,27.4,Moderate Exercise,Yes,Diabetes,235,68,53,5265,78,6.9,0,1,1,1,0
+434,26,Male,23.6,Active,No,None,168,55,98,6789,94,17.2,0,1,0,0,2
+435,51,Male,28.6,Moderate Exercise,Yes,None,250,76,72,3823,86,5.5,0,1,1,1,2
+436,66,Female,30.3,Moderate Exercise,No,None,295,102,74,6431,56,12.9,0,0,0,1,2
+437,26,Male,23.0,Sedentary,No,Diabetes,244,97,97,7151,104,14.9,0,1,0,2,0
+438,50,Male,25.3,Moderate Exercise,No,Hypertension,250,56,78,7213,34,8.1,0,1,0,1,1
+439,41,Female,20.5,Active,Yes,Hypertension,179,108,97,3797,100,18.6,0,0,1,0,1
+440,64,Male,21.5,Sedentary,Yes,Hypertension,398,118,86,3779,112,17.6,0,1,1,2,1
+441,57,Male,29.7,Sedentary,No,None,319,60,90,5850,86,12.1,0,1,0,2,2
+442,33,Male,21.5,Smoker,Yes,Diabetes,182,64,59,5892,44,11.2,1,1,1,3,0
+443,67,Male,27.2,Smoker,No,None,351,113,41,8534,105,8.5,0,1,0,3,2
+444,78,Male,30.2,Moderate Exercise,No,Hypertension,378,52,90,4893,59,15.9,0,1,0,1,1
+445,72,Male,20.3,Smoker,Yes,Hypertension,161,118,80,6306,49,7.0,0,1,1,3,1
+446,63,Female,27.9,Smoker,No,Diabetes,267,72,58,5902,66,15.2,1,0,0,3,0
+447,53,Female,22.7,Smoker,Yes,None,243,102,98,7803,32,17.6,0,0,1,3,2
+448,66,Male,34.4,Sedentary,No,Obesity,304,86,76,8199,102,8.4,0,1,0,2,3
+449,79,Male,26.5,Sedentary,Yes,Obesity,316,58,57,6718,70,18.0,0,1,1,2,3
+450,50,Female,31.8,Sedentary,No,Hypertension,286,64,55,3021,68,5.5,0,0,0,2,1
+451,59,Male,27.6,Smoker,No,Diabetes,395,52,43,4500,55,18.7,0,1,0,3,0
+452,74,Male,19.2,Sedentary,Yes,None,298,119,51,3842,31,6.8,0,1,1,2,2
+453,49,Male,28.9,Smoker,No,None,225,66,68,4760,52,14.7,1,1,0,3,2
+454,48,Female,34.2,Sedentary,No,Hypertension,396,75,46,6641,52,8.8,0,0,0,2,1
+455,37,Male,28.4,Sedentary,Yes,Hypertension,178,70,53,8212,114,17.5,0,1,1,2,1
+456,31,Female,32.0,Active,No,None,310,70,94,3191,45,12.7,0,0,0,0,2
+457,60,Male,33.1,Moderate Exercise,Yes,None,384,60,51,8114,38,7.0,1,1,1,1,2
+458,69,Female,22.3,Smoker,No,Hypertension,339,87,74,8222,42,13.6,1,0,0,3,1
+459,44,Female,22.0,Active,Yes,None,266,84,44,3395,57,11.1,0,0,1,0,2
+460,25,Male,28.6,Sedentary,No,Obesity,164,63,56,8114,56,14.9,0,1,0,2,3
+461,32,Female,25.3,Smoker,No,Hypertension,151,63,97,7662,80,18.2,1,0,0,3,1
+462,70,Male,32.4,Sedentary,No,None,329,59,81,7326,93,11.1,0,1,0,2,2
+463,40,Female,33.4,Moderate Exercise,Yes,Hypertension,380,61,71,3873,81,9.3,0,0,1,1,1
+464,38,Male,24.3,Active,Yes,Diabetes,266,87,49,5621,110,5.2,0,1,1,0,0
+465,36,Male,22.4,Moderate Exercise,Yes,Hypertension,321,83,82,7335,67,13.6,0,1,1,1,1
+466,75,Female,31.4,Active,Yes,Hypertension,331,90,56,3089,94,11.0,1,0,1,0,1
+467,47,Male,23.0,Sedentary,No,Diabetes,167,59,44,5279,47,10.6,0,1,0,2,0
+468,39,Male,32.1,Moderate Exercise,No,Obesity,152,66,84,3456,92,7.7,0,1,0,1,3
+469,52,Female,25.5,Moderate Exercise,Yes,None,284,66,81,5280,80,11.5,0,0,1,1,2
+470,58,Male,29.5,Sedentary,Yes,Diabetes,320,116,48,7449,38,19.8,0,1,1,2,0
+471,26,Male,20.1,Moderate Exercise,Yes,Hypertension,359,111,88,4004,42,9.5,0,1,1,1,1
+472,56,Female,28.8,Smoker,No,None,385,50,72,8452,69,14.0,0,0,0,3,2
+473,47,Female,26.0,Active,Yes,Diabetes,315,61,75,7534,84,16.6,0,0,1,0,0
+474,46,Male,28.2,Active,Yes,None,314,53,75,8494,108,16.2,0,1,1,0,2
+475,75,Male,21.3,Active,No,None,335,91,57,3344,72,9.9,0,1,0,0,2
+476,49,Female,30.7,Smoker,No,Diabetes,310,62,48,5711,73,14.2,1,0,0,3,0
+477,46,Female,32.7,Active,Yes,None,257,53,96,7752,97,18.1,0,0,1,0,2
+478,46,Male,22.1,Sedentary,No,Obesity,336,118,68,5462,62,5.2,0,1,0,2,3
+479,73,Female,20.1,Moderate Exercise,Yes,Diabetes,244,68,89,4116,53,11.5,0,0,1,1,0
+480,76,Male,18.9,Smoker,No,Obesity,271,51,53,3625,65,8.4,0,1,0,3,3
+481,66,Male,29.1,Active,Yes,Hypertension,160,61,64,7379,39,10.8,0,1,1,0,1
+482,30,Male,28.5,Sedentary,Yes,None,217,55,54,4979,49,11.2,0,1,1,2,2
+483,39,Male,27.5,Moderate Exercise,Yes,Hypertension,272,57,45,6994,104,16.2,0,1,1,1,1
+484,78,Male,22.3,Moderate Exercise,Yes,Hypertension,359,100,95,4678,41,6.4,0,1,1,1,1
+485,67,Female,24.9,Smoker,No,None,345,60,81,3222,91,12.7,0,0,0,3,2
+486,61,Female,28.3,Smoker,No,Diabetes,262,112,68,3743,47,13.5,0,0,0,3,0
+487,57,Female,26.7,Smoker,No,None,247,106,54,3462,92,12.4,0,0,0,3,2
+488,32,Female,34.8,Sedentary,No,Hypertension,242,61,68,4568,113,16.0,0,0,0,2,1
+489,77,Male,20.8,Sedentary,Yes,Hypertension,365,51,43,6347,54,10.8,0,1,1,2,1
+490,68,Male,30.0,Smoker,Yes,Diabetes,171,57,57,8801,41,19.2,0,1,1,3,0
+491,68,Male,25.2,Active,No,None,343,60,89,8259,50,12.2,0,1,0,0,2
+492,29,Male,25.6,Moderate Exercise,No,Hypertension,321,102,96,4736,54,13.6,0,1,0,1,1
+493,63,Female,30.3,Moderate Exercise,No,Obesity,276,59,88,8142,40,17.4,0,0,0,1,3
+494,28,Male,29.9,Sedentary,No,Hypertension,283,57,83,7039,93,9.1,0,1,0,2,1
+495,30,Male,34.9,Moderate Exercise,No,Hypertension,319,85,78,6951,102,6.1,0,1,0,1,1
+496,69,Female,20.6,Active,Yes,Diabetes,174,63,55,3664,79,15.6,0,0,1,0,0
+497,56,Female,20.2,Moderate Exercise,Yes,Obesity,396,103,50,4356,91,12.2,0,0,1,1,3
+498,76,Female,30.5,Sedentary,Yes,Hypertension,334,70,53,4014,118,18.4,1,0,1,2,1
+499,54,Female,28.0,Sedentary,No,Hypertension,234,99,42,5132,78,19.7,0,0,0,2,1
+500,71,Male,23.0,Active,No,Obesity,204,88,90,5668,43,11.0,0,1,0,0,3
+501,59,Male,19.8,Active,No,None,293,69,89,4054,30,11.2,0,1,0,0,2
+502,79,Female,19.9,Moderate Exercise,No,None,244,56,81,4764,110,11.1,0,0,0,1,2
+503,64,Male,33.3,Moderate Exercise,Yes,Hypertension,291,58,77,7458,54,9.9,1,1,1,1,1
+504,76,Male,21.7,Sedentary,Yes,Hypertension,316,50,84,5869,88,16.7,0,1,1,2,1
+505,40,Male,23.8,Active,No,None,305,75,81,4412,101,16.4,0,1,0,0,2
+506,37,Female,22.2,Active,Yes,Diabetes,373,87,57,3667,98,12.2,0,0,1,0,0
+507,74,Male,24.4,Active,Yes,Obesity,369,87,97,6370,34,5.7,0,1,1,0,3
+508,66,Female,19.6,Moderate Exercise,No,Obesity,328,110,59,8976,48,9.6,0,0,0,1,3
+509,54,Male,27.1,Active,No,Diabetes,268,93,97,4394,52,9.4,0,1,0,0,0
+510,43,Male,19.6,Sedentary,No,Diabetes,326,93,87,3098,38,17.2,0,1,0,2,0
+511,41,Male,31.7,Sedentary,No,Diabetes,158,111,64,7070,79,6.3,0,1,0,2,0
+512,43,Female,22.4,Moderate Exercise,No,Diabetes,335,55,96,3421,45,17.1,0,0,0,1,0
+513,52,Male,27.4,Smoker,No,Diabetes,322,66,77,8599,62,15.0,0,1,0,3,0
+514,79,Female,33.0,Moderate Exercise,Yes,Diabetes,299,100,52,6650,31,16.0,1,0,1,1,0
+515,50,Female,29.2,Smoker,Yes,Obesity,309,87,43,7157,43,11.5,0,0,1,3,3
+516,61,Female,27.3,Active,No,Diabetes,346,73,94,4132,30,15.2,0,0,0,0,0
+517,50,Male,23.9,Moderate Exercise,Yes,None,364,100,53,4702,119,14.1,0,1,1,1,2
+518,77,Male,24.0,Sedentary,No,Diabetes,346,59,72,6620,87,16.5,0,1,0,2,0
+519,47,Male,29.5,Active,No,Diabetes,191,70,67,6190,118,11.7,0,1,0,0,0
+520,33,Male,34.9,Sedentary,No,Obesity,202,119,91,3597,45,12.1,0,1,0,2,3
+521,36,Female,29.4,Active,No,Obesity,373,106,76,3391,108,14.7,0,0,0,0,3
+522,77,Female,27.7,Moderate Exercise,Yes,Diabetes,336,88,47,4075,119,6.6,0,0,1,1,0
+523,25,Female,30.6,Smoker,No,Obesity,223,82,83,5650,76,11.5,0,0,0,3,3
+524,25,Male,26.2,Active,Yes,Hypertension,188,108,73,8408,73,19.6,0,1,1,0,1
+525,71,Female,19.5,Smoker,No,Obesity,271,67,83,5384,109,5.6,1,0,0,3,3
+526,58,Male,27.8,Active,No,Obesity,164,105,44,3809,43,9.7,0,1,0,0,3
+527,56,Female,34.3,Sedentary,No,Obesity,348,106,93,6309,53,9.7,0,0,0,2,3
+528,78,Male,21.4,Sedentary,Yes,Obesity,306,97,44,8501,84,14.5,0,1,1,2,3
+529,72,Male,29.9,Active,No,None,272,91,70,6738,44,6.6,0,1,0,0,2
+530,49,Female,21.8,Smoker,No,None,260,76,84,4159,112,14.4,0,0,0,3,2
+531,64,Female,27.3,Moderate Exercise,No,None,280,101,48,4531,101,6.4,0,0,0,1,2
+532,69,Female,20.1,Moderate Exercise,Yes,Diabetes,232,91,81,8481,63,6.4,0,0,1,1,0
+533,77,Female,25.9,Sedentary,Yes,Diabetes,159,81,71,7976,31,15.9,0,0,1,2,0
+534,25,Male,31.0,Moderate Exercise,Yes,Hypertension,241,75,72,8695,56,9.9,0,1,1,1,1
+535,40,Female,24.2,Sedentary,No,None,178,74,42,5682,103,19.7,0,0,0,2,2
+536,63,Female,29.5,Moderate Exercise,Yes,Diabetes,356,72,69,3253,116,5.6,0,0,1,1,0
+537,29,Female,31.6,Active,No,Obesity,184,106,89,6548,101,11.7,0,0,0,0,3
+538,46,Male,33.8,Sedentary,Yes,Obesity,155,101,51,6185,52,6.7,0,1,1,2,3
+539,53,Male,22.4,Sedentary,Yes,None,289,80,68,8264,97,10.3,0,1,1,2,2
+540,79,Female,25.1,Active,No,Hypertension,260,113,42,4231,43,20.0,0,0,0,0,1
+541,27,Male,21.0,Sedentary,Yes,Hypertension,187,82,65,5423,92,18.3,0,1,1,2,1
+542,36,Female,34.9,Moderate Exercise,No,Obesity,226,51,96,6575,94,5.7,0,0,0,1,3
+543,50,Male,33.8,Moderate Exercise,No,Hypertension,242,67,69,7261,97,13.4,0,1,0,1,1
+544,40,Male,27.4,Sedentary,Yes,None,296,96,48,4573,92,14.7,0,1,1,2,2
+545,75,Male,32.4,Moderate Exercise,No,Obesity,216,82,65,5908,119,8.1,0,1,0,1,3
+546,61,Male,27.1,Smoker,No,Diabetes,285,84,41,7712,110,7.2,0,1,0,3,0
+547,46,Female,28.8,Sedentary,Yes,Diabetes,157,100,42,4625,116,18.6,0,0,1,2,0
+548,53,Female,20.0,Active,Yes,Hypertension,396,67,85,6998,93,19.5,0,0,1,0,1
+549,38,Female,31.0,Smoker,No,Obesity,271,79,43,6883,61,19.9,0,0,0,3,3
+550,52,Male,20.6,Sedentary,Yes,Obesity,233,93,64,6515,108,16.8,0,1,1,2,3
+551,29,Female,32.1,Active,No,Diabetes,324,102,90,6403,42,15.0,0,0,0,0,0
+552,71,Female,31.4,Moderate Exercise,No,Obesity,281,59,52,7598,95,10.2,0,0,0,1,3
+553,73,Female,30.2,Active,Yes,Obesity,328,101,78,8008,48,7.6,1,0,1,0,3
+554,54,Male,19.1,Smoker,Yes,Obesity,234,98,83,7680,53,6.2,0,1,1,3,3
+555,70,Male,23.5,Moderate Exercise,Yes,Hypertension,344,60,74,4958,117,15.4,0,1,1,1,1
+556,76,Male,22.8,Sedentary,Yes,Obesity,194,115,94,7009,40,16.8,0,1,1,2,3
+557,29,Female,24.4,Moderate Exercise,No,None,285,107,62,5735,88,17.4,0,0,0,1,2
+558,36,Female,19.9,Sedentary,No,Hypertension,236,85,48,7491,115,18.7,0,0,0,2,1
+559,40,Female,34.0,Sedentary,Yes,Obesity,165,82,41,8727,44,18.2,0,0,1,2,3
+560,50,Male,27.6,Active,Yes,Obesity,226,96,93,8976,39,20.0,0,1,1,0,3
+561,50,Male,23.5,Active,No,None,344,62,80,6174,70,8.7,0,1,0,0,2
+562,72,Female,25.1,Active,No,Hypertension,389,89,83,3401,56,16.4,0,0,0,0,1
+563,45,Male,25.9,Smoker,No,Diabetes,158,117,70,3974,89,13.8,0,1,0,3,0
+564,63,Male,28.4,Smoker,No,Diabetes,209,91,83,3223,102,8.9,0,1,0,3,0
+565,60,Male,27.0,Active,Yes,Hypertension,227,68,86,7613,81,19.7,0,1,1,0,1
+566,57,Male,33.7,Smoker,No,Obesity,226,68,41,3235,57,18.5,0,1,0,3,3
+567,54,Female,26.7,Moderate Exercise,No,Obesity,394,107,71,6498,94,6.9,0,0,0,1,3
+568,61,Male,34.9,Moderate Exercise,Yes,Diabetes,398,72,57,7211,46,5.4,1,1,1,1,0
+569,47,Male,32.5,Smoker,No,Diabetes,220,103,52,6234,73,15.3,1,1,0,3,0
+570,34,Male,21.9,Smoker,No,Diabetes,164,114,85,3225,39,14.1,0,1,0,3,0
+571,78,Male,33.9,Moderate Exercise,Yes,None,220,61,44,5277,92,19.0,1,1,1,1,2
+572,29,Female,20.4,Sedentary,Yes,Diabetes,251,73,97,7277,111,8.5,0,0,1,2,0
+573,60,Female,32.0,Moderate Exercise,Yes,None,375,83,81,4341,76,6.3,1,0,1,1,2
+574,58,Male,24.8,Moderate Exercise,No,Hypertension,318,102,83,7036,67,8.9,0,1,0,1,1
+575,76,Male,33.0,Smoker,No,Obesity,171,57,49,3209,99,5.3,0,1,0,3,3
+576,55,Male,32.8,Moderate Exercise,Yes,Diabetes,301,67,95,6727,105,5.5,1,1,1,1,0
+577,34,Male,31.8,Smoker,Yes,Obesity,262,106,82,8511,82,18.7,0,1,1,3,3
+578,43,Male,31.5,Smoker,No,Obesity,378,54,64,6928,107,10.3,0,1,0,3,3
+579,56,Male,23.5,Active,Yes,Diabetes,321,75,73,7989,73,11.2,0,1,1,0,0
+580,25,Female,19.8,Moderate Exercise,Yes,Diabetes,150,79,76,8977,103,5.3,0,0,1,1,0
+581,29,Male,25.1,Sedentary,Yes,Hypertension,159,103,69,5803,83,9.1,0,1,1,2,1
+582,69,Female,21.4,Active,No,None,384,62,46,4109,49,17.1,0,0,0,0,2
+583,28,Female,30.0,Smoker,No,None,357,78,45,5026,108,14.2,0,0,0,3,2
+584,40,Male,24.2,Smoker,No,Obesity,259,52,93,3393,60,16.3,0,1,0,3,3
+585,48,Female,34.6,Sedentary,No,Diabetes,349,107,94,3843,36,11.7,0,0,0,2,0
+586,40,Female,29.1,Smoker,No,Hypertension,333,51,42,4524,87,9.6,0,0,0,3,1
+587,79,Female,32.1,Moderate Exercise,No,Hypertension,262,77,52,3603,39,12.2,0,0,0,1,1
+588,26,Female,20.7,Active,Yes,Hypertension,366,51,42,3581,39,9.8,0,0,1,0,1
+589,73,Female,32.7,Smoker,No,Hypertension,199,56,65,4939,68,17.6,1,0,0,3,1
+590,52,Female,33.7,Smoker,No,Hypertension,161,75,96,3132,57,9.5,1,0,0,3,1
+591,56,Male,26.5,Sedentary,Yes,None,238,65,63,5838,59,14.9,0,1,1,2,2
+592,51,Female,28.5,Moderate Exercise,No,None,358,72,92,6385,66,7.1,0,0,0,1,2
+593,44,Female,31.1,Smoker,No,None,337,89,45,6770,96,15.3,0,0,0,3,2
+594,48,Female,21.4,Sedentary,Yes,Diabetes,303,109,82,5268,72,18.7,0,0,1,2,0
+595,36,Male,26.8,Smoker,Yes,Obesity,387,81,99,3975,108,14.1,1,1,1,3,3
+596,74,Female,25.1,Sedentary,Yes,Hypertension,261,64,97,4813,114,13.4,0,0,1,2,1
+597,59,Male,20.9,Sedentary,No,Diabetes,227,62,88,6263,81,19.4,0,1,0,2,0
+598,57,Female,24.6,Moderate Exercise,Yes,Hypertension,318,54,81,4543,85,14.4,0,0,1,1,1
+599,57,Male,19.6,Smoker,No,None,313,101,51,5835,105,8.9,0,1,0,3,2
+600,75,Male,18.9,Moderate Exercise,No,Diabetes,270,90,88,5738,97,9.4,0,1,0,1,0
+601,67,Female,20.7,Sedentary,No,None,172,102,75,4357,38,15.6,0,0,0,2,2
+602,61,Female,34.4,Active,No,Hypertension,320,99,41,7134,52,16.0,0,0,0,0,1
+603,36,Male,27.6,Smoker,Yes,Hypertension,283,64,50,4316,92,9.6,1,1,1,3,1
+604,27,Female,34.4,Active,Yes,Obesity,388,56,78,3161,90,10.2,0,0,1,0,3
+605,25,Male,25.6,Smoker,No,Hypertension,346,89,73,4909,69,19.9,0,1,0,3,1
+606,57,Male,23.6,Moderate Exercise,Yes,None,320,77,65,4127,73,6.5,0,1,1,1,2
+607,64,Male,26.9,Moderate Exercise,No,Hypertension,174,81,57,6870,115,11.1,0,1,0,1,1
+608,34,Male,25.8,Moderate Exercise,No,Obesity,167,64,60,4658,53,5.9,0,1,0,1,3
+609,67,Male,20.2,Moderate Exercise,No,Obesity,339,119,75,6125,80,17.3,0,1,0,1,3
+610,68,Female,29.1,Moderate Exercise,Yes,None,290,114,79,4963,87,6.4,0,0,1,1,2
+611,53,Male,22.1,Active,No,Diabetes,192,53,91,8153,119,15.1,0,1,0,0,0
+612,37,Male,28.7,Moderate Exercise,No,Hypertension,227,60,85,5289,62,5.8,0,1,0,1,1
+613,36,Female,29.2,Sedentary,Yes,Obesity,177,75,83,3966,45,15.1,0,0,1,2,3
+614,55,Male,21.0,Sedentary,Yes,Hypertension,295,110,61,3889,51,17.6,0,1,1,2,1
+615,70,Female,19.5,Active,Yes,Hypertension,208,86,92,6061,86,11.0,0,0,1,0,1
+616,26,Female,31.4,Smoker,Yes,Diabetes,337,72,98,6629,91,12.8,0,0,1,3,0
+617,75,Female,26.1,Sedentary,No,Obesity,212,89,69,6189,111,11.0,0,0,0,2,3
+618,74,Male,19.5,Smoker,Yes,Hypertension,334,72,89,5748,100,9.5,1,1,1,3,1
+619,59,Male,34.9,Active,No,Obesity,241,65,82,4666,119,17.0,0,1,0,0,3
+620,47,Male,19.5,Smoker,Yes,None,328,110,99,6066,101,9.1,1,1,1,3,2
+621,41,Female,30.0,Smoker,Yes,None,205,117,69,4441,99,15.8,1,0,1,3,2
+622,50,Male,34.7,Smoker,Yes,Hypertension,304,80,47,4067,59,8.1,0,1,1,3,1
+623,32,Female,22.4,Smoker,Yes,Obesity,309,102,73,7223,52,8.7,1,0,1,3,3
+624,53,Male,20.8,Active,Yes,Hypertension,260,74,96,5923,61,10.0,0,1,1,0,1
+625,50,Female,20.5,Sedentary,Yes,Obesity,286,93,86,7253,115,13.8,0,0,1,2,3
+626,34,Male,23.5,Moderate Exercise,No,Obesity,381,61,48,6856,86,11.8,0,1,0,1,3
+627,50,Male,20.2,Smoker,Yes,Diabetes,373,58,90,3826,38,16.2,1,1,1,3,0
+628,58,Male,29.9,Sedentary,Yes,Diabetes,361,61,59,8986,60,8.2,0,1,1,2,0
+629,75,Female,19.5,Sedentary,Yes,Diabetes,369,118,79,7607,100,5.2,0,0,1,2,0
+630,65,Female,26.9,Active,Yes,Hypertension,374,103,64,6985,38,16.6,0,0,1,0,1
+631,31,Male,34.9,Sedentary,No,Diabetes,217,103,58,5092,42,17.3,0,1,0,2,0
+632,28,Male,31.9,Active,Yes,Diabetes,195,77,44,6179,87,5.9,0,1,1,0,0
+633,77,Female,28.7,Smoker,Yes,None,398,105,50,7538,32,14.2,0,0,1,3,2
+634,74,Female,23.6,Smoker,Yes,Obesity,375,118,54,6901,64,10.7,0,0,1,3,3
+635,69,Female,28.8,Moderate Exercise,Yes,Obesity,389,107,47,5362,50,16.9,0,0,1,1,3
+636,35,Male,27.2,Moderate Exercise,No,Diabetes,216,91,58,5224,93,18.1,0,1,0,1,0
+637,53,Female,25.5,Moderate Exercise,Yes,Obesity,303,87,62,4726,81,17.8,0,0,1,1,3
+638,60,Male,20.7,Sedentary,No,None,285,117,66,5006,63,16.7,0,1,0,2,2
+639,49,Female,33.1,Smoker,Yes,None,155,102,79,8791,64,9.0,0,0,1,3,2
+640,45,Male,25.9,Active,No,Diabetes,357,82,71,3266,44,17.2,0,1,0,0,0
+641,60,Female,21.7,Moderate Exercise,No,None,173,105,65,3837,35,13.0,0,0,0,1,2
+642,34,Female,24.6,Active,Yes,Obesity,325,100,66,7584,114,5.8,0,0,1,0,3
+643,61,Female,25.3,Active,Yes,Hypertension,380,92,58,7797,61,11.9,0,0,1,0,1
+644,33,Female,32.2,Moderate Exercise,No,Obesity,243,64,89,3686,81,19.1,0,0,0,1,3
+645,48,Female,30.6,Smoker,No,Hypertension,322,87,81,6361,112,18.3,1,0,0,3,1
+646,59,Male,31.2,Moderate Exercise,Yes,Diabetes,162,64,68,8091,57,6.5,1,1,1,1,0
+647,73,Female,18.7,Active,No,Hypertension,346,54,78,3356,114,16.2,0,0,0,0,1
+648,59,Female,25.4,Moderate Exercise,No,None,174,103,99,6815,93,17.1,0,0,0,1,2
+649,72,Female,26.4,Active,No,Obesity,297,100,80,3871,108,9.1,0,0,0,0,3
+650,60,Male,18.8,Active,Yes,Hypertension,267,59,72,4973,107,12.1,0,1,1,0,1
+651,42,Female,22.8,Moderate Exercise,No,Obesity,231,61,58,7647,48,15.7,0,0,0,1,3
+652,73,Male,31.0,Sedentary,No,Diabetes,260,53,76,4810,44,11.6,0,1,0,2,0
+653,63,Female,20.8,Moderate Exercise,No,Diabetes,231,67,58,7418,35,6.7,0,0,0,1,0
+654,56,Female,27.3,Sedentary,Yes,None,215,85,72,5641,102,15.6,0,0,1,2,2
+655,48,Male,22.1,Active,Yes,Diabetes,351,74,86,5228,113,18.7,0,1,1,0,0
+656,47,Female,18.7,Active,No,Hypertension,396,85,55,6391,67,14.8,0,0,0,0,1
+657,56,Male,22.5,Sedentary,Yes,Diabetes,194,116,62,7178,55,16.6,0,1,1,2,0
+658,61,Male,34.6,Active,No,None,263,58,46,5350,111,10.4,0,1,0,0,2
+659,36,Female,31.7,Sedentary,Yes,Obesity,324,110,65,7357,80,7.7,0,0,1,2,3
+660,73,Male,34.3,Sedentary,Yes,Obesity,212,102,71,7879,102,14.6,1,1,1,2,3
+661,79,Female,26.5,Active,No,Diabetes,225,67,51,8319,82,9.9,0,0,0,0,0
+662,37,Female,20.3,Smoker,Yes,Hypertension,388,92,47,8009,85,17.9,0,0,1,3,1
+663,47,Male,27.5,Sedentary,Yes,None,354,84,44,5739,88,6.8,0,1,1,2,2
+664,49,Male,26.0,Moderate Exercise,Yes,Hypertension,263,112,81,8039,99,11.5,0,1,1,1,1
+665,59,Male,32.4,Moderate Exercise,No,None,260,53,67,5730,107,11.0,0,1,0,1,2
+666,65,Male,20.1,Active,Yes,Diabetes,398,90,92,4318,87,19.1,0,1,1,0,0
+667,54,Female,26.6,Smoker,Yes,None,332,94,44,4535,117,7.3,0,0,1,3,2
+668,41,Female,21.0,Active,No,None,352,99,88,7784,42,5.1,0,0,0,0,2
+669,73,Male,23.9,Smoker,Yes,Diabetes,296,77,65,5443,72,8.6,0,1,1,3,0
+670,44,Female,30.7,Sedentary,Yes,Hypertension,184,91,44,4772,105,17.3,0,0,1,2,1
+671,72,Female,26.4,Sedentary,Yes,Diabetes,380,118,61,6209,80,8.1,0,0,1,2,0
+672,49,Female,24.7,Sedentary,Yes,None,202,50,54,7934,48,8.6,0,0,1,2,2
+673,46,Female,25.0,Sedentary,Yes,Diabetes,175,88,52,3877,50,6.9,0,0,1,2,0
+674,37,Male,26.1,Moderate Exercise,No,None,387,66,67,5870,112,15.7,0,1,0,1,2
+675,43,Male,31.5,Moderate Exercise,No,Diabetes,163,84,72,6200,53,6.0,0,1,0,1,0
+676,73,Female,33.2,Active,Yes,Obesity,267,95,82,7144,55,10.0,1,0,1,0,3
+677,60,Male,34.3,Smoker,Yes,Obesity,194,91,62,6747,74,9.2,1,1,1,3,3
+678,36,Male,31.5,Sedentary,Yes,Diabetes,321,88,72,5836,57,13.3,0,1,1,2,0
+679,65,Male,23.7,Sedentary,No,Hypertension,365,98,82,3292,111,16.0,0,1,0,2,1
+680,43,Female,29.9,Smoker,No,None,382,111,57,4651,58,13.0,0,0,0,3,2
+681,36,Female,25.7,Smoker,Yes,Obesity,342,87,89,7631,46,19.0,0,0,1,3,3
+682,33,Female,22.7,Active,Yes,Hypertension,200,72,92,7406,97,19.3,0,0,1,0,1
+683,31,Male,32.4,Smoker,No,None,320,71,69,3536,73,10.4,0,1,0,3,2
+684,52,Female,19.1,Sedentary,Yes,Obesity,268,53,65,5686,90,16.7,0,0,1,2,3
+685,38,Female,33.4,Sedentary,No,Obesity,363,98,55,3233,97,16.1,0,0,0,2,3
+686,55,Male,26.1,Sedentary,No,Diabetes,300,108,52,8328,103,18.4,0,1,0,2,0
+687,76,Female,29.0,Sedentary,Yes,None,333,117,78,5652,54,11.7,0,0,1,2,2
+688,43,Female,29.4,Sedentary,No,Hypertension,395,51,72,5374,96,13.0,0,0,0,2,1
+689,71,Male,33.3,Active,Yes,Hypertension,168,98,65,5272,31,11.2,1,1,1,0,1
+690,40,Male,29.0,Sedentary,Yes,Hypertension,231,80,87,3966,118,17.8,0,1,1,2,1
+691,77,Male,28.6,Active,Yes,None,225,89,40,3889,78,8.4,0,1,1,0,2
+692,29,Female,19.6,Sedentary,Yes,Hypertension,332,97,88,6863,99,8.6,0,0,1,2,1
+693,59,Female,27.1,Moderate Exercise,Yes,Hypertension,369,100,77,6400,55,10.6,0,0,1,1,1
+694,36,Female,21.0,Moderate Exercise,Yes,Hypertension,241,92,41,3034,101,8.5,0,0,1,1,1
+695,49,Male,30.7,Moderate Exercise,No,Diabetes,337,104,88,7542,56,13.4,0,1,0,1,0
+696,76,Male,27.0,Moderate Exercise,No,Diabetes,336,98,45,6523,118,7.0,0,1,0,1,0
+697,45,Female,29.7,Active,No,None,182,106,85,4763,47,9.8,0,0,0,0,2
+698,60,Female,19.2,Active,No,None,296,64,89,6291,83,18.7,0,0,0,0,2
+699,77,Male,19.9,Smoker,Yes,Hypertension,177,76,77,5488,30,11.1,1,1,1,3,1
+700,47,Male,30.3,Sedentary,No,Diabetes,272,117,81,5700,90,16.2,0,1,0,2,0
+701,40,Male,19.7,Moderate Exercise,No,Obesity,329,113,63,4558,32,6.7,0,1,0,1,3
+702,63,Male,19.7,Active,No,Obesity,275,79,57,7690,97,8.7,0,1,0,0,3
+703,69,Female,18.7,Sedentary,Yes,Hypertension,326,85,66,5276,70,17.1,0,0,1,2,1
+704,77,Male,34.3,Sedentary,No,Hypertension,186,116,80,7006,66,16.4,0,1,0,2,1
+705,66,Female,30.7,Active,Yes,Diabetes,303,98,47,7439,80,10.8,1,0,1,0,0
+706,63,Female,24.3,Moderate Exercise,No,Diabetes,248,104,67,4103,44,19.3,0,0,0,1,0
+707,38,Female,23.4,Smoker,Yes,Diabetes,247,105,49,4419,37,18.7,0,0,1,3,0
+708,55,Male,24.3,Sedentary,Yes,None,276,117,56,8409,67,19.4,0,1,1,2,2
+709,29,Male,31.3,Smoker,No,None,376,93,94,4478,112,11.4,1,1,0,3,2
+710,59,Male,29.4,Moderate Exercise,Yes,Hypertension,317,80,68,6914,85,8.0,0,1,1,1,1
+711,47,Male,21.6,Moderate Exercise,Yes,None,229,107,97,6742,76,14.4,0,1,1,1,2
+712,53,Female,21.4,Smoker,No,Diabetes,187,102,45,8247,119,15.3,0,0,0,3,0
+713,67,Male,20.1,Moderate Exercise,No,Diabetes,226,72,53,5956,39,6.9,0,1,0,1,0
+714,35,Male,29.4,Sedentary,No,None,275,77,61,4382,107,16.8,0,1,0,2,2
+715,42,Female,31.1,Smoker,Yes,Obesity,236,65,93,5574,78,5.3,0,0,1,3,3
+716,71,Male,22.9,Moderate Exercise,Yes,Hypertension,203,86,45,6384,70,12.2,0,1,1,1,1
+717,36,Female,18.8,Smoker,Yes,Obesity,299,70,65,4569,112,10.0,0,0,1,3,3
+718,33,Female,19.9,Sedentary,No,Hypertension,165,66,78,4894,59,16.1,0,0,0,2,1
+719,34,Female,34.5,Moderate Exercise,Yes,Obesity,177,86,51,5243,34,9.7,0,0,1,1,3
+720,68,Female,23.4,Sedentary,Yes,None,389,68,74,4866,100,17.4,0,0,1,2,2
+721,41,Female,31.2,Moderate Exercise,Yes,Hypertension,312,79,53,3028,112,13.9,0,0,1,1,1
+722,62,Female,28.8,Active,Yes,Hypertension,337,94,61,3705,60,16.9,0,0,1,0,1
+723,31,Female,24.8,Moderate Exercise,Yes,Hypertension,322,67,90,4020,81,19.8,0,0,1,1,1
+724,70,Female,21.9,Smoker,Yes,Diabetes,195,111,62,5063,117,15.2,0,0,1,3,0
+725,37,Male,20.5,Moderate Exercise,Yes,Diabetes,221,85,87,4446,52,19.8,0,1,1,1,0
+726,64,Male,28.6,Sedentary,No,Obesity,385,101,46,6664,77,5.4,0,1,0,2,3
+727,66,Male,31.3,Sedentary,No,None,332,68,79,5987,69,10.1,0,1,0,2,2
+728,33,Male,29.1,Moderate Exercise,No,Diabetes,396,93,89,8755,35,6.6,0,1,0,1,0
+729,74,Female,27.2,Smoker,Yes,Hypertension,363,56,64,6602,67,8.9,0,0,1,3,1
+730,51,Male,19.2,Active,Yes,Diabetes,234,93,52,8062,70,17.6,0,1,1,0,0
+731,26,Female,34.5,Smoker,No,None,175,117,60,6685,56,5.5,1,0,0,3,2
+732,29,Male,31.7,Active,Yes,Diabetes,381,83,80,6368,104,12.8,0,1,1,0,0
+733,53,Male,23.3,Sedentary,No,Hypertension,234,115,49,6581,98,13.5,0,1,0,2,1
+734,61,Male,34.7,Smoker,Yes,Obesity,302,118,92,5762,86,13.4,1,1,1,3,3
+735,62,Female,28.4,Active,Yes,Hypertension,382,104,94,7037,46,12.1,0,0,1,0,1
+736,43,Male,28.1,Moderate Exercise,No,None,214,59,98,3572,100,16.9,0,1,0,1,2
+737,32,Female,30.8,Sedentary,No,Obesity,283,91,48,8702,76,7.0,0,0,0,2,3
+738,72,Female,31.9,Moderate Exercise,No,Diabetes,300,90,54,7088,108,9.7,0,0,0,1,0
+739,69,Male,29.3,Sedentary,No,Diabetes,264,118,91,3614,42,14.2,0,1,0,2,0
+740,25,Male,20.6,Smoker,No,Diabetes,213,59,41,7050,40,15.4,0,1,0,3,0
+741,46,Male,24.1,Smoker,Yes,Obesity,236,59,64,3325,119,11.1,0,1,1,3,3
+742,76,Female,33.8,Sedentary,Yes,Hypertension,320,109,52,6740,115,18.1,1,0,1,2,1
+743,41,Male,22.2,Sedentary,Yes,Obesity,256,100,73,3358,53,11.2,0,1,1,2,3
+744,31,Female,24.6,Sedentary,No,Obesity,300,70,90,6777,102,11.0,0,0,0,2,3
+745,49,Female,25.6,Smoker,No,None,245,57,97,8906,33,5.5,0,0,0,3,2
+746,69,Male,25.8,Active,No,Obesity,307,114,73,5371,75,13.3,0,1,0,0,3
+747,28,Male,28.6,Moderate Exercise,No,Diabetes,226,79,74,4721,47,15.6,0,1,0,1,0
+748,60,Female,34.1,Moderate Exercise,No,Hypertension,384,98,77,4349,72,6.7,0,0,0,1,1
+749,30,Female,22.5,Smoker,No,Hypertension,295,58,42,6696,109,9.6,0,0,0,3,1
+750,55,Female,20.5,Moderate Exercise,Yes,Hypertension,236,66,81,6896,62,16.7,0,0,1,1,1
+751,43,Male,21.8,Sedentary,Yes,Diabetes,356,118,95,7260,39,10.5,0,1,1,2,0
+752,68,Female,33.1,Active,Yes,Diabetes,374,107,98,4596,102,8.6,1,0,1,0,0
+753,78,Male,29.2,Moderate Exercise,Yes,Diabetes,298,106,45,4627,88,15.1,0,1,1,1,0
+754,63,Female,23.2,Active,Yes,Diabetes,206,111,94,5502,60,8.0,0,0,1,0,0
+755,51,Female,32.0,Sedentary,No,Diabetes,252,101,87,8272,57,18.4,0,0,0,2,0
+756,34,Male,32.7,Moderate Exercise,No,Obesity,300,110,88,6808,89,6.6,0,1,0,1,3
+757,50,Female,32.5,Smoker,No,Diabetes,240,89,58,8246,32,15.6,1,0,0,3,0
+758,43,Male,33.7,Active,No,Diabetes,194,87,42,3192,84,12.5,0,1,0,0,0
+759,63,Male,22.7,Sedentary,No,Diabetes,321,92,57,5674,43,18.0,0,1,0,2,0
+760,27,Female,31.0,Active,No,Diabetes,359,112,78,6845,87,6.9,0,0,0,0,0
+761,69,Male,26.1,Moderate Exercise,Yes,Hypertension,237,68,48,5577,118,15.2,0,1,1,1,1
+762,37,Male,32.4,Moderate Exercise,No,Diabetes,264,99,91,3091,44,13.6,0,1,0,1,0
+763,74,Female,30.5,Smoker,No,Obesity,196,82,51,7234,31,12.2,0,0,0,3,3
+764,52,Male,31.3,Sedentary,No,Obesity,317,62,44,3480,53,12.4,0,1,0,2,3
+765,44,Male,29.3,Sedentary,No,Obesity,328,111,42,8452,107,15.8,0,1,0,2,3
+766,52,Male,21.4,Smoker,Yes,None,319,92,50,5916,93,19.1,0,1,1,3,2
+767,32,Female,27.5,Smoker,Yes,Hypertension,284,98,96,7435,100,6.4,0,0,1,3,1
+768,65,Male,34.7,Sedentary,No,Diabetes,199,85,69,4075,53,5.3,0,1,0,2,0
+769,63,Female,34.0,Active,Yes,None,325,59,43,5513,56,17.1,1,0,1,0,2
+770,25,Female,19.2,Active,Yes,Diabetes,233,55,44,3798,66,6.6,0,0,1,0,0
+771,27,Male,21.2,Smoker,No,None,240,106,40,7570,68,19.8,0,1,0,3,2
+772,37,Male,20.7,Active,No,None,283,50,66,8558,92,14.3,0,1,0,0,2
+773,52,Male,30.5,Sedentary,No,Obesity,240,107,67,6949,108,14.8,0,1,0,2,3
+774,73,Female,32.0,Moderate Exercise,No,Obesity,286,70,68,3604,55,8.0,0,0,0,1,3
+775,49,Male,22.0,Moderate Exercise,No,None,394,105,57,5979,94,8.6,0,1,0,1,2
+776,57,Male,26.8,Active,Yes,Obesity,258,69,51,7916,33,14.9,0,1,1,0,3
+777,62,Male,32.4,Smoker,No,None,206,103,52,3597,58,18.6,0,1,0,3,2
+778,77,Male,30.6,Smoker,No,Hypertension,180,74,80,4532,30,19.7,0,1,0,3,1
+779,30,Male,27.4,Smoker,No,Obesity,170,77,41,3513,79,8.0,0,1,0,3,3
+780,68,Female,28.2,Smoker,Yes,Obesity,239,54,76,8622,115,7.0,0,0,1,3,3
+781,69,Female,26.9,Smoker,No,Obesity,189,70,84,4877,40,5.8,0,0,0,3,3
+782,56,Male,23.4,Active,No,Hypertension,261,67,55,6972,103,18.0,0,1,0,0,1
+783,69,Male,27.8,Moderate Exercise,No,None,194,96,87,6843,88,9.4,0,1,0,1,2
+784,71,Male,29.9,Moderate Exercise,Yes,Diabetes,226,119,63,4699,91,5.0,0,1,1,1,0
+785,45,Male,32.9,Active,No,Obesity,326,106,74,4029,110,8.4,0,1,0,0,3
+786,40,Female,29.0,Smoker,No,None,236,68,61,7595,65,10.1,1,0,0,3,2
+787,78,Male,31.1,Active,No,Hypertension,297,114,75,8780,85,19.9,0,1,0,0,1
+788,45,Female,21.1,Moderate Exercise,Yes,Diabetes,250,52,50,3716,119,12.9,0,0,1,1,0
+789,35,Female,26.1,Sedentary,No,Obesity,395,91,94,8237,50,8.1,0,0,0,2,3
+790,61,Male,18.7,Active,No,Hypertension,266,70,97,8604,42,10.0,0,1,0,0,1
+791,60,Female,22.6,Smoker,No,Hypertension,241,89,85,7086,38,10.0,0,0,0,3,1
+792,59,Female,30.5,Moderate Exercise,Yes,Diabetes,294,116,68,3665,40,5.3,1,0,1,1,0
+793,43,Female,34.9,Moderate Exercise,No,None,177,74,74,5208,104,7.0,0,0,0,1,2
+794,44,Female,20.1,Moderate Exercise,No,Obesity,318,104,87,4079,99,15.4,0,0,0,1,3
+795,42,Male,25.1,Moderate Exercise,No,Obesity,343,101,93,3227,30,6.8,0,1,0,1,3
+796,71,Male,31.7,Smoker,Yes,None,174,93,54,3148,99,8.5,1,1,1,3,2
+797,65,Female,21.9,Sedentary,Yes,None,207,105,99,4069,106,10.3,0,0,1,2,2
+798,73,Male,27.7,Moderate Exercise,No,None,391,104,70,8263,115,16.4,0,1,0,1,2
+799,38,Male,30.6,Active,Yes,Diabetes,190,119,81,7727,85,13.7,0,1,1,0,0
+800,39,Male,28.7,Sedentary,Yes,Diabetes,283,115,80,4363,60,15.3,0,1,1,2,0
+801,55,Male,21.6,Moderate Exercise,Yes,Obesity,224,68,82,7508,115,13.5,0,1,1,1,3
+802,25,Male,24.4,Sedentary,No,Diabetes,398,56,55,4755,66,15.3,0,1,0,2,0
+803,77,Female,31.4,Active,No,Hypertension,187,112,49,3519,76,5.0,0,0,0,0,1
+804,78,Male,27.6,Moderate Exercise,Yes,Obesity,283,91,88,8463,107,19.0,0,1,1,1,3
+805,78,Male,18.6,Active,Yes,Diabetes,322,91,71,6544,76,6.7,0,1,1,0,0
+806,27,Male,31.1,Smoker,Yes,None,224,108,90,5322,98,11.1,1,1,1,3,2
+807,40,Male,19.1,Moderate Exercise,No,Hypertension,291,69,41,4102,87,16.6,0,1,0,1,1
+808,47,Female,30.8,Moderate Exercise,No,None,215,66,63,3597,65,11.5,0,0,0,1,2
+809,35,Female,21.8,Moderate Exercise,Yes,Obesity,317,76,62,8755,61,19.2,0,0,1,1,3
+810,36,Female,34.3,Moderate Exercise,Yes,None,152,96,41,6273,93,12.0,0,0,1,1,2
+811,34,Female,24.6,Smoker,Yes,Diabetes,396,51,77,7049,100,18.1,1,0,1,3,0
+812,56,Male,23.9,Moderate Exercise,Yes,Diabetes,266,112,70,8781,71,17.2,0,1,1,1,0
+813,40,Female,21.0,Sedentary,No,Obesity,248,111,90,5605,77,19.7,0,0,0,2,3
+814,32,Male,23.5,Moderate Exercise,Yes,None,374,68,79,5188,103,18.9,0,1,1,1,2
+815,62,Male,33.0,Smoker,No,Obesity,301,66,65,7825,110,18.5,0,1,0,3,3
+816,36,Male,34.9,Moderate Exercise,Yes,None,168,118,68,3588,59,16.0,0,1,1,1,2
+817,48,Male,24.6,Sedentary,Yes,Hypertension,295,88,42,7472,50,10.5,0,1,1,2,1
+818,52,Male,25.9,Smoker,Yes,Diabetes,341,88,97,4407,89,6.6,0,1,1,3,0
+819,77,Female,30.4,Smoker,Yes,Obesity,390,85,53,8965,42,15.3,1,0,1,3,3
+820,32,Female,33.1,Sedentary,Yes,Hypertension,265,89,64,7846,30,19.7,0,0,1,2,1
+821,52,Female,28.3,Sedentary,No,Hypertension,274,94,87,7722,94,15.9,0,0,0,2,1
+822,60,Female,25.0,Sedentary,Yes,Obesity,237,53,40,6390,62,18.9,0,0,1,2,3
+823,50,Male,25.3,Sedentary,Yes,Obesity,386,74,92,6440,67,17.1,0,1,1,2,3
+824,32,Female,30.0,Sedentary,Yes,Hypertension,184,118,42,4629,54,7.4,0,0,1,2,1
+825,74,Male,18.6,Smoker,No,None,339,79,93,3994,55,8.7,0,1,0,3,2
+826,52,Female,28.7,Smoker,No,Hypertension,150,117,65,8679,106,10.1,1,0,0,3,1
+827,52,Male,24.4,Moderate Exercise,No,Obesity,377,78,57,7798,88,7.5,0,1,0,1,3
+828,61,Male,31.6,Moderate Exercise,No,Hypertension,302,117,48,5059,62,13.7,0,1,0,1,1
+829,65,Female,20.0,Active,Yes,None,322,100,77,8275,70,19.6,0,0,1,0,2
+830,60,Male,28.2,Moderate Exercise,Yes,Diabetes,326,73,62,7572,59,16.4,0,1,1,1,0
+831,51,Male,26.4,Moderate Exercise,Yes,Diabetes,275,63,60,5986,86,11.4,0,1,1,1,0
+832,78,Female,29.1,Sedentary,No,Hypertension,384,118,96,3400,78,5.1,0,0,0,2,1
+833,41,Male,19.6,Sedentary,Yes,None,375,67,40,5855,77,9.7,0,1,1,2,2
+834,33,Female,28.1,Moderate Exercise,Yes,Diabetes,238,91,60,5224,101,12.9,0,0,1,1,0
+835,57,Female,27.8,Active,No,Hypertension,293,106,66,6412,78,9.9,0,0,0,0,1
+836,77,Female,27.8,Sedentary,No,Hypertension,375,61,81,3056,76,6.7,0,0,0,2,1
+837,44,Male,28.5,Moderate Exercise,No,None,370,66,98,4875,85,11.6,0,1,0,1,2
+838,37,Male,29.7,Moderate Exercise,Yes,Obesity,296,79,45,7543,94,8.8,0,1,1,1,3
+839,52,Male,31.8,Smoker,Yes,Hypertension,300,72,94,7298,41,18.6,1,1,1,3,1
+840,72,Female,23.0,Active,No,Obesity,360,50,83,6768,98,6.5,0,0,0,0,3
+841,53,Male,32.1,Smoker,Yes,Obesity,174,81,75,8752,117,5.7,1,1,1,3,3
+842,37,Female,26.7,Active,No,Diabetes,165,58,67,7833,35,5.1,0,0,0,0,0
+843,70,Female,19.8,Sedentary,No,Obesity,331,64,84,7297,118,9.9,0,0,0,2,3
+844,59,Male,19.5,Active,Yes,None,392,77,56,4353,94,14.9,0,1,1,0,2
+845,30,Female,24.0,Moderate Exercise,No,Diabetes,222,73,98,5410,54,16.0,0,0,0,1,0
+846,42,Male,31.5,Moderate Exercise,No,Diabetes,278,109,79,7987,30,11.8,0,1,0,1,0
+847,75,Male,30.2,Active,No,Diabetes,191,84,97,7311,61,15.3,0,1,0,0,0
+848,29,Male,31.5,Active,Yes,Hypertension,296,76,91,5602,32,10.4,0,1,1,0,1
+849,71,Male,27.0,Active,No,Hypertension,374,69,42,5934,78,15.0,0,1,0,0,1
+850,49,Male,25.8,Smoker,No,Obesity,311,114,51,3022,48,5.6,0,1,0,3,3
+851,26,Female,20.9,Active,No,Diabetes,229,98,78,5202,89,10.9,0,0,0,0,0
+852,34,Female,23.9,Sedentary,No,Diabetes,385,50,51,4209,58,16.9,0,0,0,2,0
+853,54,Female,25.7,Smoker,No,None,253,59,41,5296,79,17.0,0,0,0,3,2
+854,74,Male,20.0,Smoker,No,Obesity,332,96,95,3748,31,15.7,0,1,0,3,3
+855,69,Male,22.1,Active,No,None,295,108,85,3804,102,8.1,0,1,0,0,2
+856,29,Male,28.4,Sedentary,Yes,Obesity,183,111,61,3133,85,8.7,0,1,1,2,3
+857,79,Female,30.6,Smoker,Yes,Obesity,238,67,62,7416,46,19.9,1,0,1,3,3
+858,57,Male,35.0,Moderate Exercise,No,Hypertension,274,95,69,5437,89,6.6,0,1,0,1,1
+859,78,Female,33.9,Smoker,Yes,Hypertension,194,81,44,3433,65,7.7,1,0,1,3,1
+860,25,Female,29.1,Active,Yes,None,283,76,48,8141,90,7.0,0,0,1,0,2
+861,42,Male,25.5,Sedentary,No,Obesity,170,67,60,7968,46,9.9,0,1,0,2,3
+862,56,Male,29.0,Active,Yes,Diabetes,271,88,50,6671,78,8.2,0,1,1,0,0
+863,71,Female,31.5,Moderate Exercise,No,Hypertension,219,98,44,6736,105,12.5,0,0,0,1,1
+864,73,Male,20.5,Moderate Exercise,No,Diabetes,245,93,74,7039,89,12.1,0,1,0,1,0
+865,35,Female,25.3,Moderate Exercise,No,None,254,103,66,5098,49,18.5,0,0,0,1,2
+866,45,Male,32.4,Active,No,Hypertension,197,83,88,5917,79,5.5,0,1,0,0,1
+867,50,Male,24.8,Smoker,No,Hypertension,384,85,41,3252,32,9.8,1,1,0,3,1
+868,49,Female,27.9,Active,Yes,Obesity,188,67,63,8061,72,13.9,0,0,1,0,3
+869,46,Male,28.2,Sedentary,No,None,180,87,70,7834,86,14.1,0,1,0,2,2
+870,51,Female,21.5,Smoker,Yes,Obesity,383,108,72,4129,79,12.2,0,0,1,3,3
+871,73,Male,24.5,Moderate Exercise,No,Hypertension,159,58,78,6264,97,17.2,0,1,0,1,1
+872,37,Female,24.0,Active,No,None,179,100,69,8435,110,5.9,0,0,0,0,2
+873,57,Female,18.9,Moderate Exercise,No,Hypertension,398,84,85,3301,79,17.2,0,0,0,1,1
+874,58,Male,18.9,Moderate Exercise,Yes,None,393,54,76,4977,66,12.4,0,1,1,1,2
+875,65,Female,32.2,Sedentary,No,Hypertension,167,63,90,5763,75,7.0,0,0,0,2,1
+876,59,Male,23.0,Smoker,No,Diabetes,337,79,67,7005,71,18.3,0,1,0,3,0
+877,25,Male,27.0,Sedentary,No,Diabetes,237,53,99,6241,44,14.7,0,1,0,2,0
+878,45,Male,23.4,Sedentary,No,Obesity,393,88,70,6057,62,7.5,0,1,0,2,3
+879,72,Female,34.0,Sedentary,Yes,Diabetes,274,113,50,3550,109,5.5,1,0,1,2,0
+880,79,Female,22.8,Moderate Exercise,No,Hypertension,222,74,62,8574,40,7.1,0,0,0,1,1
+881,30,Male,25.6,Sedentary,Yes,Hypertension,372,77,96,8411,49,14.1,0,1,1,2,1
+882,52,Male,32.9,Sedentary,No,Diabetes,164,115,41,4587,53,7.7,0,1,0,2,0
+883,41,Female,32.4,Smoker,Yes,Obesity,153,71,79,4822,93,8.4,0,0,1,3,3
+884,29,Male,21.6,Smoker,Yes,Diabetes,340,80,80,8920,109,5.4,0,1,1,3,0
+885,55,Male,31.7,Sedentary,No,None,317,72,66,8260,94,15.8,0,1,0,2,2
+886,29,Female,26.1,Smoker,No,None,158,97,74,6217,117,17.2,0,0,0,3,2
+887,62,Male,26.5,Smoker,Yes,None,258,69,41,6496,117,17.0,1,1,1,3,2
+888,27,Female,20.7,Sedentary,No,Diabetes,286,87,78,7409,102,6.9,0,0,0,2,0
+889,77,Male,19.8,Moderate Exercise,No,Diabetes,303,104,76,7279,115,18.5,0,1,0,1,0
+890,47,Female,30.5,Sedentary,No,Diabetes,281,117,60,8783,105,15.1,0,0,0,2,0
+891,61,Male,26.7,Smoker,Yes,None,358,50,97,3712,46,18.5,1,1,1,3,2
+892,77,Male,25.7,Moderate Exercise,No,Obesity,165,56,44,5175,118,11.7,0,1,0,1,3
+893,61,Female,30.5,Active,No,Hypertension,292,106,91,8406,90,11.6,0,0,0,0,1
+894,34,Male,31.1,Moderate Exercise,No,Diabetes,248,61,84,7072,44,16.8,0,1,0,1,0
+895,34,Female,21.1,Smoker,Yes,Obesity,270,54,60,6849,80,6.4,1,0,1,3,3
+896,43,Male,28.6,Moderate Exercise,No,Hypertension,201,99,68,5433,56,12.8,0,1,0,1,1
+897,41,Female,20.7,Sedentary,Yes,Hypertension,218,91,59,6301,115,17.5,0,0,1,2,1
+898,45,Female,30.9,Active,No,Hypertension,396,61,77,3270,103,17.5,0,0,0,0,1
+899,38,Female,29.3,Active,Yes,Obesity,154,67,59,4794,90,19.3,0,0,1,0,3
+900,33,Female,34.3,Active,No,Obesity,169,115,89,7906,87,15.5,0,0,0,0,3
+901,70,Male,19.6,Smoker,No,None,228,66,64,5462,60,8.1,0,1,0,3,2
+902,25,Male,19.4,Smoker,Yes,Obesity,295,117,41,7293,41,5.3,0,1,1,3,3
+903,75,Female,23.2,Active,Yes,Obesity,260,111,96,6394,75,12.2,0,0,1,0,3
+904,69,Female,22.8,Moderate Exercise,Yes,Obesity,151,90,71,4079,60,12.7,0,0,1,1,3
+905,37,Female,22.6,Active,No,Hypertension,242,83,65,5878,61,8.6,0,0,0,0,1
+906,28,Male,33.5,Moderate Exercise,No,Diabetes,162,119,45,8322,61,6.9,0,1,0,1,0
+907,25,Male,22.6,Moderate Exercise,No,None,153,94,80,8740,82,13.8,0,1,0,1,2
+908,73,Male,23.0,Smoker,No,Diabetes,319,107,96,7723,90,16.5,0,1,0,3,0
+909,64,Male,31.0,Moderate Exercise,Yes,Diabetes,258,100,42,3603,75,19.9,1,1,1,1,0
+910,56,Female,25.9,Active,No,Obesity,223,83,72,8257,114,16.4,0,0,0,0,3
+911,58,Female,31.3,Smoker,No,None,338,93,40,8541,103,16.9,0,0,0,3,2
+912,52,Female,19.6,Sedentary,No,Diabetes,244,64,90,8176,109,14.2,0,0,0,2,0
+913,55,Male,26.5,Sedentary,No,Diabetes,254,119,44,4585,36,19.8,0,1,0,2,0
+914,32,Male,19.1,Smoker,No,None,157,99,52,6057,33,14.6,0,1,0,3,2
+915,63,Male,19.5,Active,No,Obesity,216,81,58,8006,81,17.9,0,1,0,0,3
+916,50,Female,33.5,Sedentary,No,Diabetes,389,116,51,6985,118,19.2,0,0,0,2,0
+917,58,Female,20.8,Sedentary,Yes,Hypertension,340,52,87,7689,60,18.9,0,0,1,2,1
+918,78,Male,27.3,Moderate Exercise,No,Diabetes,259,100,64,4395,104,10.7,0,1,0,1,0
+919,78,Female,25.3,Moderate Exercise,No,Hypertension,158,116,96,6688,113,6.2,0,0,0,1,1
+920,27,Male,24.2,Active,No,Obesity,371,97,90,3599,65,7.6,0,1,0,0,3
+921,74,Male,33.3,Smoker,No,Diabetes,266,66,74,3513,83,5.9,0,1,0,3,0
+922,36,Female,18.9,Active,Yes,None,160,56,51,8991,83,6.6,0,0,1,0,2
+923,25,Male,29.5,Smoker,Yes,None,248,62,69,4066,46,7.8,0,1,1,3,2
+924,78,Female,34.4,Sedentary,Yes,Diabetes,378,115,44,5886,104,10.1,1,0,1,2,0
+925,68,Male,27.7,Moderate Exercise,Yes,Obesity,191,53,73,5653,59,13.2,0,1,1,1,3
+926,29,Female,34.0,Active,Yes,Obesity,290,59,61,7905,51,15.7,0,0,1,0,3
+927,54,Female,19.4,Active,Yes,None,313,66,78,4088,72,8.2,0,0,1,0,2
+928,54,Female,25.4,Smoker,No,Diabetes,269,101,52,7385,56,15.1,0,0,0,3,0
+929,41,Male,22.8,Smoker,Yes,Obesity,290,55,96,7864,66,15.6,0,1,1,3,3
+930,72,Male,30.6,Active,Yes,None,161,118,86,5514,75,13.4,1,1,1,0,2
+931,71,Female,34.7,Smoker,No,Hypertension,186,58,93,6969,64,18.6,1,0,0,3,1
+932,47,Female,22.7,Active,Yes,Diabetes,223,70,42,6284,33,6.7,0,0,1,0,0
+933,39,Male,29.3,Active,No,Hypertension,397,73,99,7566,109,7.7,0,1,0,0,1
+934,61,Male,21.8,Active,No,Hypertension,222,53,92,5196,109,11.4,0,1,0,0,1
+935,45,Male,27.8,Sedentary,Yes,Obesity,201,73,59,7183,114,6.9,0,1,1,2,3
+936,38,Female,26.2,Smoker,No,Obesity,348,108,70,3789,55,13.5,0,0,0,3,3
+937,26,Male,34.5,Moderate Exercise,Yes,Obesity,279,52,44,6475,48,11.0,0,1,1,1,3
+938,35,Male,28.5,Moderate Exercise,Yes,Diabetes,395,117,63,6153,110,9.3,0,1,1,1,0
+939,75,Female,24.3,Smoker,No,Hypertension,205,89,79,4664,74,7.5,1,0,0,3,1
+940,63,Male,20.4,Active,No,Diabetes,209,97,93,4309,55,10.0,0,1,0,0,0
+941,62,Male,21.0,Moderate Exercise,Yes,Obesity,172,103,72,3864,51,14.1,0,1,1,1,3
+942,58,Male,22.2,Moderate Exercise,No,Hypertension,252,84,47,6863,87,13.6,0,1,0,1,1
+943,62,Female,22.6,Smoker,No,Diabetes,189,105,63,8389,92,7.5,1,0,0,3,0
+944,74,Female,32.5,Moderate Exercise,Yes,Diabetes,213,89,89,6363,57,6.9,1,0,1,1,0
+945,58,Female,27.8,Active,Yes,None,380,117,59,6524,94,5.4,0,0,1,0,2
+946,42,Female,27.1,Smoker,No,Diabetes,234,95,99,6786,73,5.2,0,0,0,3,0
+947,54,Female,20.4,Active,Yes,Obesity,300,62,55,3023,72,18.2,0,0,1,0,3
+948,39,Female,32.7,Moderate Exercise,Yes,Diabetes,306,76,89,6003,66,5.7,0,0,1,1,0
+949,51,Female,30.4,Moderate Exercise,Yes,Hypertension,355,55,91,8982,95,16.0,1,0,1,1,1
+950,75,Male,19.6,Active,Yes,Diabetes,367,66,51,3310,46,18.1,0,1,1,0,0
+951,58,Male,30.2,Sedentary,Yes,None,328,85,52,8580,69,6.5,1,1,1,2,2
+952,76,Female,27.5,Moderate Exercise,Yes,Hypertension,346,51,84,4231,67,11.5,0,0,1,1,1
+953,62,Male,19.8,Sedentary,Yes,Hypertension,396,101,81,6788,114,19.4,0,1,1,2,1
+954,57,Male,26.1,Moderate Exercise,No,None,372,115,78,5711,90,17.5,0,1,0,1,2
+955,48,Female,26.5,Sedentary,Yes,Obesity,238,101,64,7801,38,12.3,0,0,1,2,3
+956,39,Male,21.2,Sedentary,No,Hypertension,180,92,85,8455,106,16.4,0,1,0,2,1
+957,54,Male,34.1,Sedentary,No,Obesity,327,71,71,3421,104,17.5,0,1,0,2,3
+958,79,Male,32.5,Active,No,Hypertension,169,104,63,4773,90,10.2,0,1,0,0,1
+959,66,Male,29.5,Sedentary,Yes,Hypertension,385,116,87,6568,109,18.4,0,1,1,2,1
+960,75,Male,26.1,Sedentary,Yes,Obesity,332,109,86,3946,45,12.1,0,1,1,2,3
+961,41,Female,25.3,Sedentary,No,Hypertension,358,107,83,4186,31,12.9,0,0,0,2,1
+962,29,Female,29.2,Moderate Exercise,Yes,Obesity,386,61,48,4834,101,20.0,0,0,1,1,3
+963,53,Female,27.5,Sedentary,No,None,279,118,79,4564,72,17.6,0,0,0,2,2
+964,28,Male,19.5,Moderate Exercise,Yes,Obesity,302,88,89,7944,71,10.4,0,1,1,1,3
+965,34,Female,27.0,Sedentary,Yes,None,162,62,62,8685,106,5.2,0,0,1,2,2
+966,41,Male,31.8,Sedentary,No,Hypertension,271,90,89,8414,86,14.4,0,1,0,2,1
+967,34,Male,26.1,Active,No,Obesity,252,106,52,4947,110,15.6,0,1,0,0,3
+968,41,Male,19.4,Moderate Exercise,No,Hypertension,369,102,99,4308,117,14.8,0,1,0,1,1
+969,44,Male,31.5,Sedentary,Yes,Obesity,255,61,98,5986,96,19.5,0,1,1,2,3
+970,48,Female,21.8,Moderate Exercise,No,None,268,62,71,3386,59,17.9,0,0,0,1,2
+971,29,Female,22.8,Moderate Exercise,Yes,None,219,106,89,4161,42,11.7,0,0,1,1,2
+972,58,Male,21.2,Smoker,Yes,Obesity,344,89,54,6258,48,5.9,0,1,1,3,3
+973,30,Female,23.9,Active,Yes,None,335,94,75,7811,36,12.1,0,0,1,0,2
+974,77,Male,31.0,Active,No,Hypertension,248,84,88,6933,38,15.3,0,1,0,0,1
+975,26,Female,27.1,Active,No,Hypertension,231,52,44,5847,112,14.1,0,0,0,0,1
+976,37,Female,21.9,Smoker,No,Diabetes,224,54,61,7521,83,13.1,0,0,0,3,0
+977,67,Male,33.0,Smoker,Yes,None,267,60,55,4439,115,12.0,1,1,1,3,2
+978,67,Female,33.0,Active,Yes,Hypertension,233,105,80,6442,111,9.4,1,0,1,0,1
+979,72,Male,32.9,Smoker,No,Obesity,341,59,49,7480,90,9.2,1,1,0,3,3
+980,35,Female,22.4,Smoker,Yes,None,218,83,63,3055,116,12.5,0,0,1,3,2
+981,75,Male,25.9,Smoker,Yes,Hypertension,360,116,57,6324,31,7.4,1,1,1,3,1
+982,71,Male,34.8,Active,No,None,363,80,88,3105,79,10.1,0,1,0,0,2
+983,47,Female,31.2,Active,No,Obesity,208,115,57,6201,104,9.9,0,0,0,0,3
+984,79,Female,18.9,Active,No,Hypertension,337,119,46,3669,60,13.8,0,0,0,0,1
+985,40,Male,19.6,Smoker,Yes,Diabetes,360,90,43,7471,62,6.0,0,1,1,3,0
+986,55,Female,26.2,Active,Yes,Diabetes,275,112,65,3742,107,17.4,0,0,1,0,0
+987,35,Female,33.5,Smoker,Yes,None,260,81,44,3966,109,13.4,1,0,1,3,2
+988,78,Male,27.4,Sedentary,Yes,Obesity,211,69,99,3307,40,15.1,0,1,1,2,3
+989,40,Male,26.7,Smoker,Yes,Hypertension,293,106,94,5138,62,15.5,1,1,1,3,1
+990,32,Female,20.2,Moderate Exercise,No,Obesity,277,99,55,6464,36,9.4,0,0,0,1,3
+991,28,Male,29.3,Active,Yes,Hypertension,365,74,74,7897,60,12.1,0,1,1,0,1
+992,64,Male,32.1,Active,Yes,None,254,61,65,3109,77,19.3,1,1,1,0,2
+993,28,Male,24.8,Moderate Exercise,Yes,Hypertension,217,88,57,6632,76,16.5,0,1,1,1,1
+994,49,Female,31.3,Smoker,No,Obesity,164,66,68,8760,107,19.5,0,0,0,3,3
+995,27,Female,34.4,Sedentary,No,Obesity,366,94,62,7435,82,16.2,0,0,0,2,3
+996,56,Male,21.9,Moderate Exercise,No,None,385,60,92,8684,109,7.6,0,1,0,1,2
+997,27,Female,27.1,Moderate Exercise,Yes,Obesity,332,119,53,8074,48,6.0,0,0,1,1,3
+998,51,Male,23.2,Smoker,No,Hypertension,184,72,54,4915,110,13.7,0,1,0,3,1
+999,53,Female,31.6,Active,No,None,332,119,88,7263,119,10.4,0,0,0,0,2
+1000,56,Male,28.0,Smoker,No,Hypertension,163,87,72,3556,35,9.1,0,1,0,3,1
+1001,76,Male,31.4,Smoker,Yes,Hypertension,221,77,51,3350,82,9.8,1,1,1,3,1
+1002,53,Female,24.3,Moderate Exercise,No,Hypertension,174,73,77,4928,33,6.4,0,0,0,1,1
+1003,39,Male,19.5,Sedentary,No,Diabetes,226,70,83,3348,111,11.4,0,1,0,2,0
+1004,67,Male,34.5,Moderate Exercise,No,Hypertension,309,59,94,7277,54,6.9,0,1,0,1,1
+1005,32,Male,33.1,Moderate Exercise,No,Hypertension,336,67,85,7732,36,19.2,0,1,0,1,1
+1006,45,Male,33.8,Smoker,No,Diabetes,379,63,73,4017,57,12.1,0,1,0,3,0
+1007,63,Female,34.9,Active,Yes,Obesity,340,83,80,5226,98,9.8,1,0,1,0,3
+1008,43,Female,21.4,Smoker,Yes,Diabetes,315,107,49,7867,96,16.5,1,0,1,3,0
+1009,47,Female,25.0,Active,Yes,None,269,71,97,8111,49,12.5,0,0,1,0,2
+1010,35,Male,31.0,Active,No,Diabetes,369,119,56,7124,112,9.7,0,1,0,0,0
+1011,35,Female,30.0,Smoker,Yes,None,202,85,56,5419,40,17.2,1,0,1,3,2
+1012,48,Male,21.0,Smoker,Yes,Obesity,371,94,42,4893,96,18.0,0,1,1,3,3
+1013,77,Female,32.0,Active,Yes,Diabetes,344,85,70,8561,116,15.1,1,0,1,0,0
+1014,60,Male,22.2,Smoker,Yes,Diabetes,305,71,90,8322,36,5.7,0,1,1,3,0
+1015,64,Male,22.2,Active,Yes,Obesity,280,110,40,6040,52,13.5,0,1,1,0,3
+1016,48,Male,27.4,Moderate Exercise,No,None,386,105,51,5068,90,16.4,0,1,0,1,2
+1017,27,Female,28.3,Smoker,Yes,Diabetes,395,82,78,4125,100,7.0,0,0,1,3,0
+1018,46,Female,28.1,Moderate Exercise,No,None,375,94,43,6117,63,8.4,0,0,0,1,2
+1019,77,Female,20.0,Sedentary,No,Diabetes,357,85,81,7161,48,18.2,0,0,0,2,0
+1020,26,Female,33.0,Moderate Exercise,No,Hypertension,299,69,52,7042,87,5.3,0,0,0,1,1
+1021,48,Male,22.9,Moderate Exercise,No,Diabetes,245,67,73,8230,38,16.3,0,1,0,1,0
+1022,68,Female,20.6,Active,No,Obesity,315,87,81,7433,77,12.1,0,0,0,0,3
+1023,54,Female,33.2,Moderate Exercise,Yes,Obesity,349,116,60,5170,111,11.7,1,0,1,1,3
+1024,62,Male,34.3,Smoker,Yes,None,396,72,61,8824,70,5.1,1,1,1,3,2
+1025,26,Male,32.7,Active,No,Diabetes,221,65,96,3446,77,17.3,0,1,0,0,0
+1026,45,Male,31.9,Sedentary,No,None,211,108,43,5658,74,10.4,0,1,0,2,2
+1027,57,Female,29.3,Smoker,No,None,334,118,57,6362,54,13.1,0,0,0,3,2
+1028,36,Male,27.6,Sedentary,Yes,Hypertension,155,117,44,5718,107,15.2,0,1,1,2,1
+1029,46,Male,19.9,Moderate Exercise,No,Hypertension,355,70,58,6483,54,15.5,0,1,0,1,1
+1030,68,Male,25.2,Smoker,Yes,Obesity,181,119,41,5944,48,19.3,0,1,1,3,3
+1031,49,Female,24.6,Smoker,No,None,248,61,51,7376,68,13.0,0,0,0,3,2
+1032,73,Male,22.8,Sedentary,Yes,Obesity,287,65,56,3595,108,11.0,0,1,1,2,3
+1033,51,Female,30.4,Smoker,No,Diabetes,280,63,49,4986,109,19.3,0,0,0,3,0
+1034,66,Female,26.7,Smoker,Yes,None,336,110,73,5750,56,14.6,0,0,1,3,2
+1035,52,Male,19.8,Smoker,No,None,225,95,45,4074,103,9.5,0,1,0,3,2
+1036,40,Male,22.1,Moderate Exercise,Yes,Diabetes,326,81,47,6969,92,6.9,0,1,1,1,0
+1037,39,Female,29.8,Sedentary,Yes,Diabetes,208,64,90,7305,97,17.6,0,0,1,2,0
+1038,71,Male,19.8,Smoker,Yes,Obesity,180,93,50,7221,48,10.4,0,1,1,3,3
+1039,75,Male,32.5,Active,Yes,Obesity,242,66,96,7587,57,14.9,1,1,1,0,3
+1040,68,Female,26.7,Active,Yes,Diabetes,218,90,51,6580,114,12.1,0,0,1,0,0
+1041,79,Female,26.4,Active,Yes,Obesity,339,103,48,6007,107,8.0,0,0,1,0,3
+1042,76,Male,28.3,Active,Yes,Diabetes,201,93,41,3969,62,14.0,0,1,1,0,0
+1043,27,Female,32.1,Moderate Exercise,No,None,238,54,47,3580,39,5.9,0,0,0,1,2
+1044,61,Male,24.2,Smoker,No,None,276,76,97,5824,112,11.2,1,1,0,3,2
+1045,75,Male,29.7,Sedentary,No,Hypertension,318,92,50,7001,59,13.2,0,1,0,2,1
+1046,31,Male,27.8,Smoker,No,None,180,80,99,4211,51,11.5,0,1,0,3,2
+1047,45,Female,22.9,Moderate Exercise,No,Diabetes,362,66,92,3229,32,16.2,0,0,0,1,0
+1048,33,Male,33.0,Active,Yes,Obesity,399,103,75,7284,111,17.4,0,1,1,0,3
+1049,63,Male,31.7,Moderate Exercise,Yes,Hypertension,233,111,49,6185,104,16.6,1,1,1,1,1
+1050,42,Male,29.4,Smoker,Yes,Obesity,380,81,60,3501,77,5.6,0,1,1,3,3
+1051,28,Female,32.5,Sedentary,Yes,Diabetes,276,89,59,5132,31,7.9,0,0,1,2,0
+1052,49,Female,32.8,Moderate Exercise,Yes,None,299,62,87,3048,105,13.0,0,0,1,1,2
+1053,38,Female,30.2,Sedentary,No,Hypertension,281,84,47,6566,83,19.0,0,0,0,2,1
+1054,74,Female,32.3,Moderate Exercise,No,Diabetes,162,54,75,6055,35,17.5,0,0,0,1,0
+1055,33,Female,30.0,Sedentary,No,Hypertension,194,78,68,3688,69,17.6,0,0,0,2,1
+1056,50,Male,29.7,Sedentary,No,Hypertension,276,119,81,3386,31,9.5,0,1,0,2,1
+1057,77,Female,28.7,Active,Yes,None,319,74,51,3969,102,11.4,0,0,1,0,2
+1058,26,Female,30.9,Sedentary,Yes,Diabetes,263,71,53,6460,31,12.1,0,0,1,2,0
+1059,44,Female,21.1,Active,Yes,Obesity,326,115,87,4005,103,7.4,0,0,1,0,3
+1060,52,Male,33.0,Smoker,No,Hypertension,169,94,93,8820,84,5.5,0,1,0,3,1
+1061,71,Female,32.9,Smoker,Yes,Hypertension,393,118,89,6052,101,19.2,1,0,1,3,1
+1062,31,Female,19.0,Active,No,Obesity,354,50,60,6417,89,8.6,0,0,0,0,3
+1063,68,Male,32.1,Active,Yes,Diabetes,230,93,61,5302,35,8.6,1,1,1,0,0
+1064,32,Female,20.6,Moderate Exercise,Yes,Hypertension,331,88,60,5283,48,6.3,0,0,1,1,1
+1065,71,Male,24.0,Moderate Exercise,No,Hypertension,313,103,83,4607,56,18.9,0,1,0,1,1
+1066,59,Male,30.8,Moderate Exercise,Yes,Hypertension,374,78,89,8885,30,13.7,1,1,1,1,1
+1067,38,Male,21.2,Smoker,Yes,Diabetes,278,103,69,7366,62,15.0,0,1,1,3,0
+1068,41,Male,32.0,Moderate Exercise,No,Diabetes,292,65,78,3122,69,18.7,0,1,0,1,0
+1069,60,Male,32.2,Sedentary,Yes,Obesity,354,69,59,4280,61,10.2,1,1,1,2,3
+1070,74,Female,26.9,Sedentary,No,Diabetes,166,95,63,6727,98,14.3,0,0,0,2,0
+1071,64,Male,18.6,Moderate Exercise,Yes,Diabetes,301,116,62,8540,46,5.6,0,1,1,1,0
+1072,28,Male,23.2,Sedentary,Yes,None,207,114,46,3258,37,7.8,0,1,1,2,2
+1073,26,Female,28.7,Smoker,Yes,Obesity,221,107,48,3947,86,17.5,1,0,1,3,3
+1074,30,Male,34.7,Sedentary,Yes,Hypertension,391,102,40,7958,71,16.5,0,1,1,2,1
+1075,78,Female,28.9,Smoker,Yes,Diabetes,368,50,65,3524,38,10.3,1,0,1,3,0
+1076,66,Female,22.8,Active,Yes,Hypertension,258,115,77,3887,116,10.7,0,0,1,0,1
+1077,28,Female,29.0,Active,Yes,Hypertension,172,78,77,3207,64,13.0,0,0,1,0,1
+1078,78,Male,27.4,Active,Yes,None,323,119,93,6382,100,5.0,0,1,1,0,2
+1079,53,Male,31.4,Active,No,Diabetes,221,57,83,5794,108,8.6,0,1,0,0,0
+1080,42,Male,20.3,Sedentary,No,Obesity,157,78,61,3148,82,8.1,0,1,0,2,3
+1081,50,Female,31.1,Moderate Exercise,Yes,Diabetes,208,100,83,3437,83,8.8,0,0,1,1,0
+1082,68,Male,27.4,Sedentary,Yes,Hypertension,367,82,49,5202,113,17.1,0,1,1,2,1
+1083,58,Male,34.4,Smoker,No,Obesity,260,52,94,6749,54,9.2,0,1,0,3,3
+1084,34,Male,24.1,Sedentary,Yes,Diabetes,336,109,97,6161,96,7.9,0,1,1,2,0
+1085,60,Female,28.9,Sedentary,Yes,Hypertension,162,84,45,8817,91,12.6,0,0,1,2,1
+1086,38,Female,33.9,Smoker,No,Hypertension,316,118,56,6901,84,18.0,1,0,0,3,1
+1087,55,Male,20.2,Active,Yes,None,378,69,90,7453,75,8.6,0,1,1,0,2
+1088,72,Male,34.0,Active,Yes,None,390,88,89,6245,53,6.2,1,1,1,0,2
+1089,39,Male,29.9,Active,No,None,305,53,77,8336,75,10.3,0,1,0,0,2
+1090,32,Male,19.6,Moderate Exercise,Yes,Hypertension,366,68,63,7551,51,16.2,0,1,1,1,1
+1091,38,Female,23.5,Smoker,Yes,Diabetes,338,94,90,5823,40,13.3,0,0,1,3,0
+1092,47,Female,30.2,Smoker,No,None,165,92,49,8728,77,17.3,0,0,0,3,2
+1093,64,Female,19.6,Sedentary,Yes,Diabetes,268,62,95,7724,37,19.4,0,0,1,2,0
+1094,45,Female,28.1,Moderate Exercise,No,None,151,62,47,6270,68,16.9,0,0,0,1,2
+1095,40,Male,24.2,Active,Yes,Obesity,395,109,60,3485,64,14.1,0,1,1,0,3
+1096,69,Male,28.7,Moderate Exercise,Yes,Obesity,359,106,95,3199,78,12.4,0,1,1,1,3
+1097,42,Male,19.3,Smoker,No,None,294,101,45,7466,75,5.6,0,1,0,3,2
+1098,71,Female,32.9,Smoker,No,Hypertension,179,102,60,8109,67,19.8,1,0,0,3,1
+1099,77,Male,34.6,Sedentary,Yes,None,252,92,96,4982,37,10.8,1,1,1,2,2
+1100,48,Female,34.5,Sedentary,No,None,162,91,78,4471,83,7.3,0,0,0,2,2
+1101,50,Female,30.9,Smoker,No,Hypertension,245,75,63,7343,66,15.0,0,0,0,3,1
+1102,49,Male,20.6,Active,Yes,Obesity,391,72,72,7883,69,9.3,0,1,1,0,3
+1103,69,Male,31.0,Active,Yes,Diabetes,370,92,98,5311,63,13.8,1,1,1,0,0
+1104,65,Male,18.9,Moderate Exercise,Yes,None,387,77,57,6373,108,13.8,0,1,1,1,2
+1105,53,Female,18.9,Smoker,No,Hypertension,243,58,95,5078,46,11.7,0,0,0,3,1
+1106,39,Male,23.8,Smoker,No,None,231,69,67,4521,62,17.5,1,1,0,3,2
+1107,69,Female,26.6,Active,No,Hypertension,162,105,96,8368,76,9.0,0,0,0,0,1
+1108,25,Male,31.2,Active,No,Diabetes,320,88,91,3604,81,11.7,0,1,0,0,0
+1109,49,Female,29.8,Smoker,Yes,Diabetes,362,100,71,6848,109,13.1,0,0,1,3,0
+1110,31,Female,25.9,Sedentary,No,Obesity,243,61,51,6342,38,15.0,0,0,0,2,3
+1111,33,Male,23.0,Smoker,Yes,Hypertension,298,104,87,8785,62,16.8,0,1,1,3,1
+1112,48,Female,35.0,Smoker,No,Hypertension,261,60,81,4417,89,10.9,1,0,0,3,1
+1113,25,Female,25.5,Active,Yes,Obesity,204,75,66,8916,106,14.7,0,0,1,0,3
+1114,68,Male,25.9,Active,Yes,Obesity,230,91,49,7597,50,7.3,0,1,1,0,3
+1115,32,Female,21.2,Sedentary,Yes,Hypertension,317,76,85,6875,87,19.0,0,0,1,2,1
+1116,48,Male,31.6,Sedentary,No,Obesity,360,60,96,5933,114,10.7,0,1,0,2,3
+1117,35,Female,29.9,Moderate Exercise,Yes,Diabetes,265,87,91,3548,98,15.9,0,0,1,1,0
+1118,75,Male,22.1,Smoker,Yes,None,292,92,81,8461,39,5.3,0,1,1,3,2
+1119,41,Male,19.9,Active,No,Diabetes,350,68,71,3838,35,8.1,0,1,0,0,0
+1120,32,Female,29.7,Sedentary,Yes,Obesity,329,113,81,8526,42,12.3,0,0,1,2,3
+1121,59,Female,29.3,Moderate Exercise,No,Hypertension,351,55,65,8544,94,18.2,0,0,0,1,1
+1122,59,Female,23.0,Moderate Exercise,No,Hypertension,257,95,64,6815,49,12.9,0,0,0,1,1
+1123,57,Female,34.2,Active,Yes,Diabetes,372,91,50,3847,86,18.9,1,0,1,0,0
+1124,29,Female,21.0,Active,Yes,Hypertension,202,114,62,7709,75,12.3,0,0,1,0,1
+1125,66,Male,25.6,Moderate Exercise,No,Obesity,364,108,73,7507,37,12.4,0,1,0,1,3
+1126,63,Female,34.1,Sedentary,Yes,Diabetes,277,101,96,7773,39,6.8,1,0,1,2,0
+1127,65,Male,25.4,Moderate Exercise,No,Hypertension,329,96,91,7254,102,17.0,0,1,0,1,1
+1128,52,Male,29.0,Smoker,No,None,307,56,79,7468,96,8.7,0,1,0,3,2
+1129,31,Female,25.1,Smoker,No,None,310,60,62,5272,40,18.5,0,0,0,3,2
+1130,33,Male,23.0,Active,Yes,Obesity,206,110,68,8192,41,18.7,0,1,1,0,3
+1131,32,Male,34.7,Sedentary,No,Hypertension,201,117,70,6320,39,19.1,0,1,0,2,1
+1132,36,Male,25.3,Sedentary,Yes,Obesity,286,74,46,5558,54,12.8,0,1,1,2,3
+1133,58,Male,33.3,Smoker,Yes,Diabetes,331,61,79,7698,78,15.2,1,1,1,3,0
+1134,57,Female,22.3,Moderate Exercise,Yes,None,260,75,72,7311,78,16.7,0,0,1,1,2
+1135,72,Male,22.0,Active,Yes,Diabetes,150,61,60,4996,118,7.0,0,1,1,0,0
+1136,79,Female,19.0,Moderate Exercise,No,Hypertension,193,92,41,6673,40,14.0,0,0,0,1,1
+1137,47,Female,29.3,Moderate Exercise,Yes,Obesity,376,100,57,4564,91,5.5,0,0,1,1,3
+1138,48,Male,24.6,Moderate Exercise,No,Obesity,224,86,86,7018,65,12.5,0,1,0,1,3
+1139,61,Female,32.8,Sedentary,No,Obesity,247,95,72,4840,68,7.3,0,0,0,2,3
+1140,59,Female,26.3,Smoker,Yes,Diabetes,357,102,76,6291,82,7.7,0,0,1,3,0
+1141,68,Female,34.5,Sedentary,No,None,158,62,73,5887,119,10.5,0,0,0,2,2
+1142,64,Male,21.6,Smoker,No,Diabetes,181,103,59,3726,107,11.5,0,1,0,3,0
+1143,46,Female,32.8,Active,Yes,Diabetes,164,106,74,4244,85,14.3,0,0,1,0,0
+1144,51,Female,31.3,Active,No,Hypertension,289,53,90,6460,30,6.1,0,0,0,0,1
+1145,59,Female,31.2,Moderate Exercise,No,Hypertension,374,98,89,6718,85,12.6,0,0,0,1,1
+1146,25,Male,32.4,Smoker,No,Hypertension,386,56,93,4065,33,7.7,0,1,0,3,1
+1147,59,Female,31.1,Smoker,No,None,355,60,57,7771,59,13.6,0,0,0,3,2
+1148,61,Male,28.8,Smoker,Yes,None,398,103,85,3282,41,14.6,0,1,1,3,2
+1149,71,Male,20.7,Moderate Exercise,No,Hypertension,334,94,63,4081,64,13.4,0,1,0,1,1
+1150,38,Male,19.0,Moderate Exercise,No,Hypertension,285,72,47,6885,106,16.1,0,1,0,1,1
+1151,27,Male,33.7,Active,No,None,221,77,69,5881,81,10.0,0,1,0,0,2
+1152,25,Male,28.7,Sedentary,No,Obesity,304,106,83,5584,60,16.5,0,1,0,2,3
+1153,29,Male,31.6,Smoker,Yes,None,339,75,92,5970,116,11.5,1,1,1,3,2
+1154,50,Female,26.4,Smoker,No,None,161,74,49,4152,97,12.3,1,0,0,3,2
+1155,79,Male,20.4,Sedentary,Yes,None,214,103,62,6497,81,14.7,0,1,1,2,2
+1156,38,Female,20.6,Smoker,No,Hypertension,256,78,91,3947,109,5.3,0,0,0,3,1
+1157,63,Female,29.8,Moderate Exercise,Yes,Obesity,381,85,88,7760,36,14.8,0,0,1,1,3
+1158,51,Male,25.6,Moderate Exercise,Yes,None,191,63,50,4717,51,14.3,0,1,1,1,2
+1159,33,Female,21.8,Smoker,Yes,Hypertension,339,84,41,8244,104,9.6,0,0,1,3,1
+1160,39,Female,26.6,Moderate Exercise,Yes,Diabetes,264,79,97,3066,85,6.3,0,0,1,1,0
+1161,39,Female,19.6,Moderate Exercise,Yes,Diabetes,288,66,65,3636,87,6.4,0,0,1,1,0
+1162,50,Female,28.1,Smoker,No,None,252,116,75,3313,93,18.8,1,0,0,3,2
+1163,66,Male,22.9,Active,No,Diabetes,320,79,72,6397,41,15.3,0,1,0,0,0
+1164,37,Female,31.7,Sedentary,No,Obesity,244,94,86,3564,36,6.9,0,0,0,2,3
+1165,75,Male,23.6,Moderate Exercise,Yes,Diabetes,166,100,52,4601,84,10.4,0,1,1,1,0
+1166,56,Female,26.0,Active,No,Diabetes,374,96,79,3825,91,13.9,0,0,0,0,0
+1167,63,Female,18.7,Moderate Exercise,Yes,Obesity,309,102,64,8201,119,17.5,0,0,1,1,3
+1168,73,Male,19.7,Moderate Exercise,Yes,None,399,113,43,6670,102,5.7,0,1,1,1,2
+1169,76,Female,25.0,Sedentary,No,None,370,87,81,4025,106,8.5,0,0,0,2,2
+1170,56,Female,26.4,Moderate Exercise,No,Obesity,362,113,58,5251,84,18.3,0,0,0,1,3
+1171,28,Female,28.4,Sedentary,Yes,Obesity,234,56,57,7757,65,5.1,0,0,1,2,3
+1172,54,Male,23.3,Sedentary,Yes,Obesity,317,71,76,3804,118,8.0,0,1,1,2,3
+1173,61,Female,30.0,Sedentary,No,Diabetes,300,90,69,5451,53,19.4,0,0,0,2,0
+1174,47,Male,32.7,Active,No,Obesity,205,59,58,7631,73,14.2,0,1,0,0,3
+1175,63,Female,31.4,Smoker,No,Hypertension,283,106,97,4391,46,8.9,0,0,0,3,1
+1176,69,Male,19.2,Active,No,Diabetes,235,56,62,4235,31,6.0,0,1,0,0,0
+1177,39,Male,26.4,Smoker,Yes,None,327,99,98,7032,42,5.4,0,1,1,3,2
+1178,67,Female,20.2,Smoker,No,None,251,101,93,6280,60,8.7,1,0,0,3,2
+1179,53,Female,22.5,Sedentary,No,None,314,82,55,7723,57,18.2,0,0,0,2,2
+1180,60,Male,34.8,Moderate Exercise,No,Diabetes,386,50,40,7844,89,11.2,0,1,0,1,0
+1181,37,Male,20.9,Sedentary,Yes,Hypertension,341,102,51,6549,56,15.8,0,1,1,2,1
+1182,56,Female,26.7,Moderate Exercise,Yes,Obesity,392,109,63,7200,44,18.8,0,0,1,1,3
+1183,31,Male,28.7,Smoker,Yes,Obesity,203,83,73,7141,108,11.1,1,1,1,3,3
+1184,75,Female,30.1,Sedentary,Yes,None,349,53,92,4354,62,7.9,1,0,1,2,2
+1185,46,Female,27.7,Moderate Exercise,No,None,382,66,96,8335,49,12.8,0,0,0,1,2
+1186,52,Female,18.7,Active,Yes,Diabetes,326,53,47,8077,71,18.6,0,0,1,0,0
+1187,26,Female,23.9,Moderate Exercise,No,Hypertension,376,92,57,8055,41,17.1,0,0,0,1,1
+1188,66,Male,27.0,Sedentary,No,Obesity,264,53,96,8611,102,6.0,0,1,0,2,3
+1189,69,Female,19.9,Active,No,Diabetes,288,50,87,4836,52,15.4,0,0,0,0,0
+1190,77,Male,24.3,Moderate Exercise,No,Obesity,237,99,44,5892,101,13.6,0,1,0,1,3
+1191,30,Female,19.0,Moderate Exercise,Yes,None,198,110,65,5496,43,18.6,0,0,1,1,2
+1192,52,Male,19.8,Moderate Exercise,Yes,Obesity,298,84,69,5583,54,6.8,0,1,1,1,3
+1193,52,Female,25.0,Moderate Exercise,Yes,Hypertension,264,57,93,5558,106,13.0,0,0,1,1,1
+1194,68,Male,20.7,Moderate Exercise,No,Hypertension,343,73,52,8577,114,18.2,0,1,0,1,1
+1195,68,Male,27.9,Active,No,None,212,85,58,6618,60,11.2,0,1,0,0,2
+1196,44,Female,29.9,Smoker,No,Hypertension,253,99,68,4559,83,12.2,1,0,0,3,1
+1197,54,Female,31.7,Active,No,Hypertension,232,92,42,4507,34,6.1,0,0,0,0,1
+1198,35,Female,21.8,Active,No,Diabetes,252,76,65,7071,42,9.2,0,0,0,0,0
+1199,79,Female,21.3,Active,Yes,Obesity,305,81,79,5063,57,9.9,0,0,1,0,3
+1200,52,Male,20.2,Smoker,No,None,166,67,98,6642,72,19.2,1,1,0,3,2
+1201,49,Female,29.0,Sedentary,Yes,None,155,77,97,5000,118,9.2,0,0,1,2,2
+1202,63,Male,30.2,Smoker,No,None,296,78,97,8007,76,11.9,0,1,0,3,2
+1203,57,Male,19.0,Active,No,None,333,65,51,4294,100,15.1,0,1,0,0,2
+1204,25,Female,33.9,Moderate Exercise,Yes,None,379,96,41,7065,67,7.4,0,0,1,1,2
+1205,51,Male,19.4,Moderate Exercise,Yes,Hypertension,177,108,50,8898,96,12.3,0,1,1,1,1
+1206,76,Male,27.4,Active,No,Diabetes,343,80,83,5752,91,16.1,0,1,0,0,0
+1207,37,Male,30.2,Moderate Exercise,No,None,187,53,67,4753,68,18.0,0,1,0,1,2
+1208,65,Male,32.9,Active,No,Diabetes,268,86,57,7210,66,14.4,0,1,0,0,0
+1209,27,Female,30.3,Moderate Exercise,No,Diabetes,186,66,52,4603,115,15.0,0,0,0,1,0
+1210,63,Female,31.7,Smoker,Yes,Hypertension,264,88,76,4322,37,6.9,1,0,1,3,1
+1211,30,Female,24.1,Sedentary,No,None,393,97,61,8956,110,19.2,0,0,0,2,2
+1212,32,Female,31.9,Sedentary,Yes,Hypertension,217,95,51,5441,81,7.0,0,0,1,2,1
+1213,51,Male,19.8,Smoker,No,None,363,97,41,4098,62,16.6,0,1,0,3,2
+1214,33,Male,33.3,Smoker,Yes,Hypertension,367,88,76,8073,110,9.0,0,1,1,3,1
+1215,61,Female,27.5,Active,Yes,Diabetes,326,53,46,4505,71,19.0,0,0,1,0,0
+1216,57,Female,32.0,Active,No,None,192,79,65,4126,105,15.8,0,0,0,0,2
+1217,75,Female,26.0,Active,Yes,Obesity,313,79,65,3296,56,16.3,0,0,1,0,3
+1218,66,Male,29.1,Moderate Exercise,No,Diabetes,207,71,63,6049,37,8.3,0,1,0,1,0
+1219,68,Female,27.2,Active,Yes,Obesity,162,115,51,5225,52,11.6,0,0,1,0,3
+1220,48,Female,30.6,Smoker,No,Diabetes,201,61,55,8158,93,14.3,0,0,0,3,0
+1221,39,Female,19.8,Sedentary,Yes,Hypertension,207,85,62,7354,49,16.5,0,0,1,2,1
+1222,78,Male,19.5,Moderate Exercise,No,None,181,67,79,6787,45,6.6,0,1,0,1,2
+1223,56,Male,22.6,Active,No,Diabetes,358,102,99,5096,46,19.4,0,1,0,0,0
+1224,56,Male,21.1,Moderate Exercise,Yes,Hypertension,254,50,48,6609,109,18.4,0,1,1,1,1
+1225,48,Male,32.9,Moderate Exercise,Yes,None,377,107,71,5208,48,9.1,0,1,1,1,2
+1226,65,Male,22.1,Active,Yes,None,396,55,54,8988,37,17.3,0,1,1,0,2
+1227,76,Male,34.6,Moderate Exercise,Yes,Diabetes,337,119,76,3175,67,12.8,1,1,1,1,0
+1228,73,Male,24.1,Sedentary,No,None,387,93,52,8096,67,11.9,0,1,0,2,2
+1229,73,Male,21.5,Smoker,Yes,Diabetes,232,73,44,5502,82,9.7,0,1,1,3,0
+1230,76,Female,31.5,Smoker,No,None,335,68,50,6999,119,13.7,1,0,0,3,2
+1231,36,Female,29.4,Sedentary,Yes,Obesity,248,67,49,4667,60,15.9,0,0,1,2,3
+1232,63,Male,26.7,Moderate Exercise,No,Hypertension,387,79,91,7371,73,11.2,0,1,0,1,1
+1233,26,Male,27.7,Active,No,Obesity,253,91,52,5545,89,14.4,0,1,0,0,3
+1234,27,Female,30.4,Moderate Exercise,No,Diabetes,333,82,80,3675,105,15.5,0,0,0,1,0
+1235,73,Male,22.3,Sedentary,No,Obesity,177,61,92,4823,46,15.7,0,1,0,2,3
+1236,61,Male,34.9,Moderate Exercise,Yes,Diabetes,278,76,85,8147,108,5.8,1,1,1,1,0
+1237,73,Male,34.6,Smoker,Yes,None,319,88,89,4356,102,17.9,1,1,1,3,2
+1238,41,Female,29.2,Moderate Exercise,No,None,359,58,54,6072,68,11.9,0,0,0,1,2
+1239,73,Female,21.8,Sedentary,Yes,Diabetes,197,70,81,6259,71,8.9,0,0,1,2,0
+1240,26,Female,29.7,Smoker,Yes,Obesity,189,78,95,3546,77,8.6,1,0,1,3,3
+1241,26,Female,19.7,Moderate Exercise,No,None,246,82,46,8231,41,12.2,0,0,0,1,2
+1242,52,Female,19.0,Moderate Exercise,Yes,Hypertension,340,111,79,5083,118,18.3,0,0,1,1,1
+1243,78,Male,22.8,Smoker,Yes,None,353,64,67,5040,47,10.7,0,1,1,3,2
+1244,47,Female,26.1,Active,Yes,Hypertension,349,51,71,7534,108,16.2,0,0,1,0,1
+1245,61,Male,32.8,Smoker,No,Obesity,365,101,74,4752,35,6.5,1,1,0,3,3
+1246,56,Male,30.5,Active,Yes,Hypertension,357,93,54,4615,72,12.1,1,1,1,0,1
+1247,57,Female,30.8,Sedentary,No,Hypertension,263,103,87,4849,64,19.9,0,0,0,2,1
+1248,25,Female,25.5,Sedentary,Yes,Hypertension,281,67,75,5642,83,16.6,0,0,1,2,1
+1249,43,Male,24.2,Smoker,Yes,Hypertension,315,52,60,4600,91,8.2,1,1,1,3,1
+1250,26,Male,24.6,Smoker,Yes,None,385,56,45,6396,98,12.5,0,1,1,3,2
+1251,77,Male,34.8,Sedentary,No,Hypertension,304,92,40,8759,111,8.5,0,1,0,2,1
+1252,68,Female,19.2,Active,No,None,286,87,43,7402,45,11.1,0,0,0,0,2
+1253,50,Female,32.8,Sedentary,Yes,Hypertension,260,86,50,6605,37,16.7,0,0,1,2,1
+1254,56,Female,28.0,Smoker,No,Diabetes,293,107,83,6799,118,16.6,0,0,0,3,0
+1255,30,Female,25.7,Sedentary,Yes,Obesity,333,82,65,3618,119,8.4,0,0,1,2,3
+1256,56,Female,30.5,Smoker,No,Hypertension,225,108,76,4132,115,18.8,0,0,0,3,1
+1257,79,Male,26.5,Smoker,No,Diabetes,180,60,62,8491,60,13.9,0,1,0,3,0
+1258,28,Female,32.9,Sedentary,Yes,Hypertension,365,117,68,8475,39,10.7,0,0,1,2,1
+1259,79,Male,33.4,Active,Yes,Hypertension,268,117,60,8795,85,12.5,1,1,1,0,1
+1260,35,Male,25.5,Moderate Exercise,Yes,Hypertension,291,71,87,5115,105,14.1,0,1,1,1,1
+1261,41,Male,23.1,Sedentary,Yes,Diabetes,386,115,84,5339,99,13.4,0,1,1,2,0
+1262,62,Female,28.3,Moderate Exercise,No,Obesity,174,93,84,5739,49,12.3,0,0,0,1,3
+1263,48,Female,33.6,Sedentary,No,Diabetes,183,55,88,7276,34,12.6,0,0,0,2,0
+1264,29,Female,22.0,Moderate Exercise,No,Obesity,216,91,66,4487,52,7.6,0,0,0,1,3
+1265,76,Male,28.8,Active,Yes,Hypertension,399,74,78,8009,38,17.2,0,1,1,0,1
+1266,58,Male,28.9,Active,Yes,None,301,106,79,4557,87,13.1,0,1,1,0,2
+1267,30,Male,30.6,Sedentary,No,Hypertension,267,104,52,5113,88,7.0,0,1,0,2,1
+1268,46,Male,20.7,Smoker,Yes,Obesity,383,65,62,4044,109,16.5,0,1,1,3,3
+1269,35,Male,30.3,Moderate Exercise,No,Diabetes,222,63,98,8731,83,19.0,0,1,0,1,0
+1270,72,Male,33.5,Smoker,No,Hypertension,175,88,55,5431,75,19.2,0,1,0,3,1
+1271,40,Female,21.5,Smoker,No,Diabetes,297,77,69,8734,51,10.5,0,0,0,3,0
+1272,57,Female,22.4,Smoker,No,Diabetes,341,100,43,4582,93,7.0,0,0,0,3,0
+1273,33,Female,34.5,Active,No,Diabetes,253,98,79,4308,37,12.8,0,0,0,0,0
+1274,30,Female,21.5,Sedentary,Yes,Hypertension,159,58,55,7917,49,6.7,0,0,1,2,1
+1275,40,Male,32.6,Sedentary,Yes,Diabetes,360,107,70,3601,80,19.0,0,1,1,2,0
+1276,53,Male,26.6,Active,Yes,Diabetes,216,94,92,4620,107,7.8,0,1,1,0,0
+1277,27,Female,22.6,Active,No,Hypertension,301,71,81,7880,68,8.8,0,0,0,0,1
+1278,44,Male,32.9,Sedentary,No,Diabetes,154,81,64,8307,66,11.1,0,1,0,2,0
+1279,60,Female,25.8,Smoker,No,Hypertension,344,118,83,7766,79,10.7,1,0,0,3,1
+1280,43,Female,27.0,Moderate Exercise,No,Obesity,335,118,51,8362,63,16.9,0,0,0,1,3
+1281,50,Female,24.4,Moderate Exercise,Yes,Obesity,176,91,65,8192,104,11.8,0,0,1,1,3
+1282,27,Male,28.3,Moderate Exercise,Yes,Obesity,357,102,76,3100,62,7.6,0,1,1,1,3
+1283,43,Female,21.2,Smoker,No,Diabetes,262,108,87,8875,60,9.0,0,0,0,3,0
+1284,44,Female,25.0,Sedentary,No,None,164,88,72,7271,83,12.6,0,0,0,2,2
+1285,56,Female,34.5,Active,No,None,312,64,67,3237,73,7.2,0,0,0,0,2
+1286,31,Male,22.8,Sedentary,Yes,Diabetes,353,78,48,8218,63,14.2,0,1,1,2,0
+1287,76,Male,29.3,Smoker,Yes,None,254,52,51,7025,100,13.5,1,1,1,3,2
+1288,65,Female,23.9,Active,Yes,Hypertension,330,59,44,5918,91,15.7,0,0,1,0,1
+1289,57,Male,31.3,Smoker,No,None,193,78,93,5542,52,19.1,0,1,0,3,2
+1290,64,Male,20.7,Moderate Exercise,No,Diabetes,175,84,91,5003,75,18.7,0,1,0,1,0
+1291,63,Male,34.5,Moderate Exercise,Yes,Diabetes,324,55,93,4537,85,19.2,1,1,1,1,0
+1292,42,Male,26.0,Smoker,No,Hypertension,311,61,67,3754,36,8.7,0,1,0,3,1
+1293,64,Male,22.4,Active,Yes,Obesity,364,87,95,6368,118,7.0,0,1,1,0,3
+1294,25,Male,19.7,Active,No,Diabetes,244,68,74,5258,90,9.5,0,1,0,0,0
+1295,35,Male,21.3,Sedentary,Yes,Hypertension,327,116,44,8242,32,18.4,0,1,1,2,1
+1296,52,Male,27.1,Moderate Exercise,No,None,233,57,73,6665,67,19.6,0,1,0,1,2
+1297,49,Male,24.1,Sedentary,Yes,None,289,57,85,8507,113,17.9,0,1,1,2,2
+1298,74,Male,32.2,Sedentary,Yes,Hypertension,364,96,73,7235,63,6.7,1,1,1,2,1
+1299,47,Female,25.6,Smoker,Yes,Hypertension,281,53,52,3540,73,19.2,1,0,1,3,1
+1300,55,Female,22.6,Smoker,Yes,Diabetes,236,100,78,8510,59,11.4,0,0,1,3,0
+1301,54,Male,28.7,Sedentary,Yes,None,325,116,81,3269,46,5.1,0,1,1,2,2
+1302,66,Female,30.2,Moderate Exercise,Yes,Hypertension,332,94,84,8131,88,11.6,1,0,1,1,1
+1303,59,Female,21.3,Smoker,No,None,261,57,87,8986,39,5.7,0,0,0,3,2
+1304,31,Male,21.3,Sedentary,No,Hypertension,278,65,97,6460,113,13.2,0,1,0,2,1
+1305,40,Male,19.1,Sedentary,No,None,395,116,53,6408,47,10.1,0,1,0,2,2
+1306,50,Male,30.7,Sedentary,Yes,Obesity,238,58,50,3505,74,12.1,0,1,1,2,3
+1307,72,Female,29.5,Sedentary,Yes,Diabetes,215,109,81,4129,88,14.2,0,0,1,2,0
+1308,76,Female,26.3,Sedentary,No,None,307,64,77,5079,91,18.0,0,0,0,2,2
+1309,73,Male,32.4,Sedentary,Yes,Obesity,280,90,43,6145,88,14.9,1,1,1,2,3
+1310,26,Male,31.8,Smoker,Yes,None,271,71,92,6242,78,11.5,1,1,1,3,2
+1311,25,Male,28.2,Moderate Exercise,Yes,None,298,73,72,8968,92,17.3,0,1,1,1,2
+1312,72,Female,32.8,Sedentary,Yes,Obesity,366,93,46,8188,116,18.6,1,0,1,2,3
+1313,36,Female,21.9,Active,Yes,None,233,50,95,7908,61,6.8,0,0,1,0,2
+1314,29,Female,20.3,Smoker,No,None,326,59,80,3361,39,13.0,0,0,0,3,2
+1315,61,Female,23.0,Smoker,No,Diabetes,265,105,47,6720,40,9.3,0,0,0,3,0
+1316,56,Male,19.4,Sedentary,No,Obesity,363,99,76,4456,99,5.7,0,1,0,2,3
+1317,79,Male,27.3,Smoker,No,Obesity,362,61,90,8024,91,15.0,0,1,0,3,3
+1318,33,Male,34.0,Sedentary,No,Hypertension,339,109,49,7067,76,17.9,0,1,0,2,1
+1319,65,Male,19.1,Moderate Exercise,Yes,None,374,75,82,7195,63,7.4,0,1,1,1,2
+1320,59,Female,20.5,Moderate Exercise,Yes,Diabetes,265,90,96,4681,46,17.2,0,0,1,1,0
+1321,43,Female,26.0,Smoker,Yes,None,187,85,54,4052,83,17.8,1,0,1,3,2
+1322,72,Male,33.9,Smoker,Yes,None,292,72,77,5509,105,18.7,1,1,1,3,2
+1323,40,Male,23.7,Active,No,Hypertension,399,92,54,8016,114,9.0,0,1,0,0,1
+1324,27,Female,26.9,Smoker,No,None,399,55,44,7727,69,18.6,0,0,0,3,2
+1325,44,Male,19.2,Active,No,Diabetes,259,118,68,3681,48,9.8,0,1,0,0,0
+1326,48,Female,20.9,Moderate Exercise,Yes,Diabetes,329,92,58,6932,96,13.3,0,0,1,1,0
+1327,78,Male,34.8,Moderate Exercise,No,Hypertension,356,74,93,5129,111,5.8,0,1,0,1,1
+1328,57,Male,34.4,Sedentary,Yes,None,195,67,90,7849,82,5.7,1,1,1,2,2
+1329,48,Male,18.6,Moderate Exercise,No,Diabetes,174,111,49,8560,93,15.8,0,1,0,1,0
+1330,76,Male,34.2,Active,No,None,170,62,51,7016,112,11.7,0,1,0,0,2
+1331,35,Male,29.0,Smoker,Yes,None,365,92,93,6302,76,8.8,0,1,1,3,2
+1332,73,Male,32.8,Sedentary,Yes,None,270,77,43,3719,35,7.9,1,1,1,2,2
+1333,32,Male,26.0,Active,No,Hypertension,271,67,70,3074,45,15.0,0,1,0,0,1
+1334,60,Female,27.0,Smoker,No,None,282,108,57,4293,101,5.0,0,0,0,3,2
+1335,62,Female,26.6,Sedentary,Yes,Diabetes,219,109,55,4922,47,17.1,0,0,1,2,0
+1336,64,Female,29.5,Moderate Exercise,No,None,262,112,79,7157,81,6.2,0,0,0,1,2
+1337,44,Female,20.8,Active,No,Diabetes,256,106,75,7969,77,7.9,0,0,0,0,0
+1338,59,Female,19.0,Smoker,Yes,None,261,100,64,3319,72,10.8,0,0,1,3,2
+1339,72,Male,23.6,Sedentary,No,Diabetes,257,105,62,5149,68,12.3,0,1,0,2,0
+1340,49,Male,30.1,Sedentary,Yes,Diabetes,196,76,51,4452,78,10.3,0,1,1,2,0
+1341,59,Female,21.8,Moderate Exercise,No,None,364,81,73,7969,41,9.8,0,0,0,1,2
+1342,49,Male,29.6,Smoker,Yes,None,345,58,75,8841,39,19.5,1,1,1,3,2
+1343,53,Female,34.5,Moderate Exercise,No,Diabetes,240,117,76,4555,100,14.6,0,0,0,1,0
+1344,42,Female,20.0,Moderate Exercise,Yes,Obesity,167,95,42,7207,84,5.4,0,0,1,1,3
+1345,70,Male,29.6,Smoker,No,Hypertension,298,116,48,6032,30,11.5,0,1,0,3,1
+1346,42,Male,25.8,Smoker,Yes,Obesity,369,75,92,3460,78,18.1,0,1,1,3,3
+1347,26,Male,32.8,Smoker,No,Obesity,376,57,57,3886,65,9.5,0,1,0,3,3
+1348,78,Female,21.4,Active,No,None,363,55,82,6533,50,6.4,0,0,0,0,2
+1349,59,Male,29.9,Smoker,No,Hypertension,253,73,74,6936,66,16.4,1,1,0,3,1
+1350,40,Female,32.3,Sedentary,No,Obesity,300,97,96,4115,53,14.1,0,0,0,2,3
+1351,65,Female,34.1,Moderate Exercise,No,None,341,94,94,4075,84,13.6,0,0,0,1,2
+1352,60,Female,29.8,Active,No,Obesity,344,62,73,6876,54,5.8,0,0,0,0,3
+1353,57,Male,26.7,Smoker,No,Obesity,189,118,80,7615,36,7.1,0,1,0,3,3
+1354,28,Male,28.7,Active,No,None,391,74,53,7907,110,14.3,0,1,0,0,2
+1355,57,Female,32.8,Smoker,No,None,287,69,43,4924,100,8.1,1,0,0,3,2
+1356,38,Male,27.9,Active,Yes,None,238,115,68,8700,100,12.6,0,1,1,0,2
+1357,45,Male,19.0,Moderate Exercise,Yes,Hypertension,329,94,80,3926,53,13.2,0,1,1,1,1
+1358,72,Male,33.9,Moderate Exercise,No,Obesity,390,96,84,7652,40,9.3,0,1,0,1,3
+1359,44,Female,29.9,Sedentary,Yes,None,349,112,89,5281,102,19.2,0,0,1,2,2
+1360,32,Female,29.7,Sedentary,No,Diabetes,396,104,54,4055,41,17.6,0,0,0,2,0
+1361,31,Male,22.1,Smoker,No,Obesity,352,68,67,7674,64,15.8,1,1,0,3,3
+1362,27,Female,29.4,Moderate Exercise,Yes,Diabetes,210,84,81,3541,92,6.2,0,0,1,1,0
+1363,41,Male,25.0,Active,No,Hypertension,341,102,55,5161,97,6.6,0,1,0,0,1
+1364,57,Male,29.2,Active,No,None,154,75,51,5251,86,12.4,0,1,0,0,2
+1365,72,Male,20.3,Active,Yes,Diabetes,271,63,91,4052,42,7.4,0,1,1,0,0
+1366,36,Male,29.4,Sedentary,Yes,Hypertension,386,94,44,7569,52,19.7,0,1,1,2,1
+1367,75,Female,35.0,Active,No,None,330,93,73,5744,112,7.4,0,0,0,0,2
+1368,46,Female,19.3,Sedentary,Yes,Diabetes,204,114,81,6869,68,12.3,0,0,1,2,0
+1369,79,Female,34.6,Sedentary,Yes,Diabetes,186,100,40,8000,117,10.5,1,0,1,2,0
+1370,46,Male,25.2,Smoker,No,Hypertension,205,92,78,7481,109,14.6,0,1,0,3,1
+1371,70,Male,32.9,Active,Yes,None,336,72,71,7157,41,6.9,1,1,1,0,2
+1372,54,Male,31.4,Active,Yes,None,386,105,65,7610,63,11.5,1,1,1,0,2
+1373,62,Female,27.9,Moderate Exercise,No,Diabetes,251,68,56,7525,100,9.1,0,0,0,1,0
+1374,62,Male,30.7,Smoker,Yes,Diabetes,242,104,87,7675,104,18.3,1,1,1,3,0
+1375,69,Female,33.0,Moderate Exercise,Yes,Diabetes,346,109,98,4560,60,5.6,1,0,1,1,0
+1376,75,Female,25.2,Smoker,No,None,222,108,66,6762,91,18.7,0,0,0,3,2
+1377,78,Female,23.9,Active,No,Hypertension,208,82,63,4164,42,17.5,0,0,0,0,1
+1378,32,Female,29.5,Sedentary,No,Hypertension,389,68,74,8419,60,9.5,0,0,0,2,1
+1379,51,Female,31.8,Sedentary,Yes,None,151,77,85,5722,31,16.8,1,0,1,2,2
+1380,51,Female,31.1,Sedentary,No,Obesity,342,101,81,5358,44,5.5,0,0,0,2,3
+1381,58,Male,31.7,Sedentary,No,Hypertension,253,98,93,3470,86,19.5,0,1,0,2,1
+1382,45,Male,25.7,Sedentary,Yes,Diabetes,337,86,78,4416,104,12.9,0,1,1,2,0
+1383,54,Female,32.0,Moderate Exercise,No,Obesity,200,75,65,8761,63,9.5,0,0,0,1,3
+1384,57,Female,20.5,Smoker,No,Obesity,179,89,88,4468,97,10.4,0,0,0,3,3
+1385,52,Male,27.5,Active,No,Hypertension,160,87,77,3808,104,6.0,0,1,0,0,1
+1386,71,Female,18.6,Moderate Exercise,No,Obesity,369,103,62,3171,58,19.8,0,0,0,1,3
+1387,57,Female,23.9,Smoker,Yes,Obesity,257,71,61,7126,95,5.6,1,0,1,3,3
+1388,29,Male,24.5,Sedentary,No,Hypertension,225,65,43,7142,45,14.8,0,1,0,2,1
+1389,72,Female,25.0,Smoker,No,Hypertension,316,77,88,7225,68,11.6,0,0,0,3,1
+1390,43,Female,30.0,Smoker,Yes,Obesity,239,84,98,5399,106,19.2,0,0,1,3,3
+1391,28,Female,24.9,Sedentary,No,Diabetes,354,109,48,8073,66,8.7,0,0,0,2,0
+1392,59,Male,25.9,Sedentary,Yes,None,272,94,43,4645,110,13.0,0,1,1,2,2
+1393,73,Male,22.4,Sedentary,Yes,Obesity,349,95,46,8700,50,12.2,0,1,1,2,3
+1394,41,Male,24.7,Active,Yes,Obesity,340,104,62,3057,73,15.5,0,1,1,0,3
+1395,68,Female,22.2,Sedentary,No,Diabetes,341,75,41,4129,48,6.0,0,0,0,2,0
+1396,52,Female,19.7,Active,Yes,Obesity,338,74,88,4353,100,7.9,0,0,1,0,3
+1397,54,Male,28.5,Sedentary,Yes,Obesity,274,114,63,3767,37,8.2,0,1,1,2,3
+1398,53,Female,29.5,Active,Yes,None,331,55,79,6895,106,16.1,0,0,1,0,2
+1399,70,Female,28.7,Smoker,No,None,369,72,94,3682,95,7.8,1,0,0,3,2
+1400,77,Female,26.1,Moderate Exercise,No,None,271,113,70,6454,70,13.6,0,0,0,1,2
+1401,30,Female,24.8,Smoker,No,Hypertension,243,92,86,5008,104,8.2,0,0,0,3,1
+1402,59,Female,32.7,Smoker,No,Hypertension,350,72,70,6142,117,17.9,0,0,0,3,1
+1403,65,Male,27.1,Sedentary,No,None,252,79,86,4790,99,19.1,0,1,0,2,2
+1404,61,Female,26.4,Active,No,None,372,67,79,4477,90,12.8,0,0,0,0,2
+1405,48,Male,18.9,Moderate Exercise,No,Hypertension,335,70,87,3885,55,10.3,0,1,0,1,1
+1406,53,Female,24.1,Sedentary,Yes,Diabetes,362,106,90,6906,100,8.5,0,0,1,2,0
+1407,73,Male,24.8,Sedentary,Yes,Obesity,333,72,82,7492,112,5.7,0,1,1,2,3
+1408,70,Female,25.1,Sedentary,Yes,Obesity,388,94,73,4538,99,9.0,0,0,1,2,3
+1409,77,Male,28.1,Smoker,Yes,None,311,93,94,5073,58,14.8,0,1,1,3,2
+1410,55,Female,27.3,Active,No,Diabetes,396,96,63,3312,95,13.0,0,0,0,0,0
+1411,59,Male,28.5,Active,Yes,Hypertension,180,89,88,8684,48,19.2,0,1,1,0,1
+1412,57,Female,31.1,Moderate Exercise,Yes,None,201,100,99,8317,97,10.9,1,0,1,1,2
+1413,76,Male,31.9,Active,Yes,Diabetes,238,91,65,3810,87,15.4,1,1,1,0,0
+1414,45,Female,30.3,Active,Yes,Diabetes,225,56,55,5235,99,12.3,0,0,1,0,0
+1415,56,Male,34.3,Sedentary,No,Diabetes,278,99,96,5857,86,12.7,0,1,0,2,0
+1416,47,Male,18.8,Sedentary,No,Hypertension,332,97,86,5763,66,9.0,0,1,0,2,1
+1417,57,Female,21.7,Smoker,No,Hypertension,171,55,52,5032,90,11.8,0,0,0,3,1
+1418,27,Female,18.6,Sedentary,Yes,Obesity,189,58,54,4507,59,12.1,0,0,1,2,3
+1419,42,Male,29.2,Sedentary,No,Obesity,250,106,66,7545,100,15.6,0,1,0,2,3
+1420,49,Female,33.3,Sedentary,Yes,Diabetes,260,80,43,5570,102,19.1,0,0,1,2,0
+1421,66,Male,22.5,Sedentary,No,Diabetes,278,70,55,4894,54,9.9,0,1,0,2,0
+1422,55,Male,33.8,Smoker,No,Hypertension,214,89,69,8473,94,5.6,1,1,0,3,1
+1423,78,Male,19.5,Sedentary,No,Obesity,398,94,83,5705,35,12.4,0,1,0,2,3
+1424,27,Female,33.9,Moderate Exercise,No,Diabetes,340,98,69,3596,47,13.2,0,0,0,1,0
+1425,64,Male,24.3,Moderate Exercise,No,Obesity,383,69,75,5147,39,7.5,0,1,0,1,3
+1426,70,Male,20.2,Moderate Exercise,Yes,Obesity,331,66,42,3615,40,16.4,0,1,1,1,3
+1427,48,Female,26.5,Moderate Exercise,No,Diabetes,319,77,61,3947,94,19.8,0,0,0,1,0
+1428,74,Female,22.7,Sedentary,Yes,Hypertension,298,90,88,8677,106,19.2,0,0,1,2,1
+1429,56,Female,23.2,Moderate Exercise,Yes,Diabetes,228,115,61,7651,113,8.0,0,0,1,1,0
+1430,71,Female,23.6,Sedentary,Yes,Diabetes,358,74,89,7373,94,18.1,0,0,1,2,0
+1431,46,Male,31.7,Smoker,Yes,Obesity,171,107,96,6764,81,15.6,0,1,1,3,3
+1432,47,Male,27.4,Moderate Exercise,Yes,Diabetes,315,90,89,5013,96,11.8,0,1,1,1,0
+1433,26,Male,23.6,Active,No,Hypertension,248,55,94,6697,111,13.1,0,1,0,0,1
+1434,51,Male,28.6,Moderate Exercise,No,Diabetes,386,87,99,3490,107,17.7,0,1,0,1,0
+1435,66,Female,30.3,Moderate Exercise,No,Hypertension,357,55,88,7350,60,12.2,0,0,0,1,1
+1436,26,Male,23.0,Sedentary,No,Hypertension,157,94,51,5428,46,10.6,0,1,0,2,1
+1437,50,Male,25.3,Moderate Exercise,Yes,Obesity,339,63,94,7987,84,12.4,0,1,1,1,3
+1438,41,Female,20.5,Active,No,None,324,115,60,3541,65,13.7,0,0,0,0,2
+1439,64,Male,21.5,Sedentary,No,None,166,89,95,4287,55,7.8,0,1,0,2,2
+1440,57,Male,29.7,Sedentary,Yes,Obesity,166,52,43,4633,82,18.5,0,1,1,2,3
+1441,33,Male,21.5,Smoker,Yes,Diabetes,395,73,70,7920,46,15.1,0,1,1,3,0
+1442,67,Male,27.2,Smoker,No,Obesity,239,68,83,5926,115,14.5,1,1,0,3,3
+1443,78,Male,30.2,Moderate Exercise,No,Hypertension,290,67,70,4352,54,6.5,0,1,0,1,1
+1444,72,Male,20.3,Smoker,Yes,None,294,113,97,7376,31,14.1,0,1,1,3,2
+1445,63,Female,27.9,Smoker,No,Obesity,315,84,62,4298,115,6.8,1,0,0,3,3
+1446,53,Female,22.7,Smoker,No,Diabetes,230,111,93,7868,34,6.2,1,0,0,3,0
+1447,66,Male,34.4,Sedentary,No,Obesity,389,50,92,6967,33,12.9,0,1,0,2,3
+1448,79,Male,26.5,Sedentary,No,None,227,74,59,7423,65,11.0,0,1,0,2,2
+1449,50,Female,31.8,Sedentary,Yes,Obesity,322,94,54,5258,35,13.8,0,0,1,2,3
+1450,59,Male,27.6,Smoker,Yes,Obesity,155,98,62,8018,50,6.3,0,1,1,3,3
+1451,74,Male,19.2,Sedentary,Yes,None,312,65,67,7647,106,11.5,0,1,1,2,2
+1452,49,Male,28.9,Smoker,No,Hypertension,259,68,55,5073,118,7.6,0,1,0,3,1
+1453,48,Female,34.2,Sedentary,No,Hypertension,163,72,76,3701,55,19.8,0,0,0,2,1
+1454,37,Male,28.4,Sedentary,No,None,388,74,60,4919,84,13.4,0,1,0,2,2
+1455,31,Female,32.0,Active,No,Obesity,221,65,54,5460,68,15.3,0,0,0,0,3
+1456,60,Male,33.1,Moderate Exercise,No,None,338,103,56,7262,113,9.9,0,1,0,1,2
+1457,69,Female,22.3,Smoker,Yes,Hypertension,292,50,89,7264,62,6.4,1,0,1,3,1
+1458,44,Female,22.0,Active,No,Diabetes,203,91,76,7324,43,19.6,0,0,0,0,0
+1459,25,Male,28.6,Sedentary,No,Obesity,176,68,52,3366,85,9.3,0,1,0,2,3
+1460,32,Female,25.3,Smoker,Yes,Hypertension,162,83,58,3527,110,11.4,0,0,1,3,1
+1461,70,Male,32.4,Sedentary,No,Obesity,390,104,69,7886,50,14.7,0,1,0,2,3
+1462,40,Female,33.4,Moderate Exercise,Yes,None,308,67,84,6718,75,5.4,0,0,1,1,2
+1463,38,Male,24.3,Active,Yes,Diabetes,394,83,57,6609,45,17.2,0,1,1,0,0
+1464,36,Male,22.4,Moderate Exercise,Yes,None,397,94,53,6935,45,13.0,0,1,1,1,2
+1465,75,Female,31.4,Active,Yes,Diabetes,312,55,75,7619,113,9.2,1,0,1,0,0
+1466,47,Male,23.0,Sedentary,Yes,Obesity,209,70,75,8191,58,5.9,0,1,1,2,3
+1467,39,Male,32.1,Moderate Exercise,No,Obesity,155,119,59,8764,37,7.4,0,1,0,1,3
+1468,52,Female,25.5,Moderate Exercise,Yes,None,346,97,91,5153,117,18.4,0,0,1,1,2
+1469,58,Male,29.5,Sedentary,Yes,Diabetes,363,88,58,4908,32,15.3,0,1,1,2,0
+1470,26,Male,20.1,Moderate Exercise,No,Diabetes,207,80,84,6012,118,8.7,0,1,0,1,0
+1471,56,Female,28.8,Smoker,No,Obesity,198,59,83,8401,48,6.0,0,0,0,3,3
+1472,47,Female,26.0,Active,Yes,None,300,79,46,7228,95,15.4,0,0,1,0,2
+1473,46,Male,28.2,Active,No,Diabetes,366,67,96,6022,108,13.6,0,1,0,0,0
+1474,75,Male,21.3,Active,No,Obesity,311,109,83,6483,115,11.1,0,1,0,0,3
+1475,49,Female,30.7,Smoker,Yes,Hypertension,175,64,92,5720,103,10.5,1,0,1,3,1
+1476,46,Female,32.7,Active,Yes,None,196,53,43,8738,111,8.3,0,0,1,0,2
+1477,46,Male,22.1,Sedentary,No,Hypertension,154,112,98,8984,51,15.0,0,1,0,2,1
+1478,73,Female,20.1,Moderate Exercise,Yes,None,367,89,73,4770,75,19.6,0,0,1,1,2
+1479,76,Male,18.9,Smoker,Yes,Obesity,169,58,41,7113,42,7.6,0,1,1,3,3
+1480,66,Male,29.1,Active,No,Diabetes,283,58,44,4777,62,14.0,0,1,0,0,0
+1481,30,Male,28.5,Sedentary,Yes,Diabetes,347,75,94,7212,34,11.4,0,1,1,2,0
+1482,39,Male,27.5,Moderate Exercise,Yes,Diabetes,208,53,49,3797,119,11.7,0,1,1,1,0
+1483,78,Male,22.3,Moderate Exercise,Yes,None,341,65,71,6215,106,8.8,0,1,1,1,2
+1484,67,Female,24.9,Smoker,Yes,Obesity,391,64,81,6788,56,17.4,1,0,1,3,3
+1485,61,Female,28.3,Smoker,Yes,Hypertension,295,101,80,5976,107,12.3,0,0,1,3,1
+1486,57,Female,26.7,Smoker,No,Obesity,281,118,52,6737,53,13.2,0,0,0,3,3
+1487,32,Female,34.8,Sedentary,No,Hypertension,166,54,78,4711,96,9.6,0,0,0,2,1
+1488,77,Male,20.8,Sedentary,Yes,None,398,69,44,3752,92,7.7,0,1,1,2,2
+1489,68,Male,30.0,Smoker,No,None,163,67,97,5469,77,6.3,0,1,0,3,2
+1490,68,Male,25.2,Active,Yes,Hypertension,355,51,49,6969,92,15.7,0,1,1,0,1
+1491,29,Male,25.6,Moderate Exercise,Yes,Hypertension,162,62,49,4392,107,7.9,0,1,1,1,1
+1492,63,Female,30.3,Moderate Exercise,Yes,Hypertension,284,53,77,5605,41,15.4,1,0,1,1,1
+1493,28,Male,29.9,Sedentary,Yes,Obesity,277,91,66,3677,57,10.9,0,1,1,2,3
+1494,30,Male,34.9,Moderate Exercise,Yes,Hypertension,193,110,99,3105,73,11.2,0,1,1,1,1
+1495,69,Female,20.6,Active,No,None,268,57,90,6287,72,12.0,0,0,0,0,2
+1496,56,Female,20.2,Moderate Exercise,No,None,292,116,60,7753,46,10.5,0,0,0,1,2
+1497,76,Female,30.5,Sedentary,Yes,Diabetes,168,112,47,4946,69,6.5,1,0,1,2,0
+1498,54,Female,28.0,Sedentary,No,Hypertension,212,58,40,8544,78,9.6,0,0,0,2,1
+1499,71,Male,23.0,Active,Yes,Obesity,384,60,67,4095,114,15.0,0,1,1,0,3
+1500,59,Male,19.8,Active,No,Obesity,388,91,88,8083,86,15.0,0,1,0,0,3
+1501,79,Female,19.9,Moderate Exercise,Yes,Obesity,385,62,78,8904,116,9.3,0,0,1,1,3
+1502,64,Male,33.3,Moderate Exercise,No,Diabetes,312,85,53,4782,113,11.9,0,1,0,1,0
+1503,76,Male,21.7,Sedentary,Yes,None,230,62,60,7541,93,7.9,0,1,1,2,2
+1504,40,Male,23.8,Active,Yes,Obesity,312,61,69,6257,104,8.2,0,1,1,0,3
+1505,37,Female,22.2,Active,No,None,296,86,60,4997,86,5.3,0,0,0,0,2
+1506,74,Male,24.4,Active,No,Diabetes,297,101,88,7869,103,18.5,0,1,0,0,0
+1507,66,Female,19.6,Moderate Exercise,Yes,Hypertension,249,51,48,4561,103,8.2,0,0,1,1,1
+1508,54,Male,27.1,Active,No,Hypertension,312,105,56,7006,99,8.4,0,1,0,0,1
+1509,43,Male,19.6,Sedentary,Yes,Hypertension,309,109,44,4675,117,9.2,0,1,1,2,1
+1510,41,Male,31.7,Sedentary,No,Obesity,271,72,97,4122,105,6.9,0,1,0,2,3
+1511,43,Female,22.4,Moderate Exercise,No,Hypertension,325,89,96,6981,72,14.6,0,0,0,1,1
+1512,52,Male,27.4,Smoker,Yes,Obesity,193,113,70,4301,52,6.1,1,1,1,3,3
+1513,79,Female,33.0,Moderate Exercise,No,Diabetes,253,72,91,8682,56,7.0,0,0,0,1,0
+1514,50,Female,29.2,Smoker,No,Diabetes,301,78,79,8782,87,14.7,0,0,0,3,0
+1515,61,Female,27.3,Active,Yes,Obesity,210,100,77,3943,66,10.1,0,0,1,0,3
+1516,50,Male,23.9,Moderate Exercise,No,None,274,118,82,7550,35,15.6,0,1,0,1,2
+1517,77,Male,24.0,Sedentary,Yes,Hypertension,294,80,58,8223,94,13.4,0,1,1,2,1
+1518,47,Male,29.5,Active,Yes,Hypertension,220,99,75,3945,35,8.8,0,1,1,0,1
+1519,33,Male,34.9,Sedentary,Yes,Hypertension,256,69,89,3600,79,14.8,0,1,1,2,1
+1520,36,Female,29.4,Active,Yes,Obesity,199,104,72,5700,51,6.7,0,0,1,0,3
+1521,77,Female,27.7,Moderate Exercise,Yes,Diabetes,214,51,52,7820,117,13.0,0,0,1,1,0
+1522,25,Female,30.6,Smoker,No,Hypertension,248,74,53,4417,54,11.6,1,0,0,3,1
+1523,25,Male,26.2,Active,Yes,Diabetes,181,62,95,4524,108,9.0,0,1,1,0,0
+1524,71,Female,19.5,Smoker,Yes,Hypertension,313,119,72,6766,119,14.1,0,0,1,3,1
+1525,58,Male,27.8,Active,No,Hypertension,290,116,68,3250,101,18.1,0,1,0,0,1
+1526,56,Female,34.3,Sedentary,No,Obesity,347,107,82,4544,80,20.0,0,0,0,2,3
+1527,78,Male,21.4,Sedentary,No,None,207,113,88,3078,117,14.1,0,1,0,2,2
+1528,72,Male,29.9,Active,Yes,Obesity,277,118,75,6123,77,11.1,0,1,1,0,3
+1529,49,Female,21.8,Smoker,Yes,Hypertension,291,108,97,3897,99,8.4,0,0,1,3,1
+1530,64,Female,27.3,Moderate Exercise,Yes,Hypertension,314,109,83,7876,94,8.9,0,0,1,1,1
+1531,69,Female,20.1,Moderate Exercise,No,None,261,111,49,3225,89,12.2,0,0,0,1,2
+1532,77,Female,25.9,Sedentary,Yes,Diabetes,356,65,70,8170,75,10.5,0,0,1,2,0
+1533,25,Male,31.0,Moderate Exercise,No,Diabetes,388,117,45,4209,65,18.7,0,1,0,1,0
+1534,40,Female,24.2,Sedentary,Yes,Hypertension,217,64,96,8153,87,10.5,0,0,1,2,1
+1535,63,Female,29.5,Moderate Exercise,No,Diabetes,189,104,40,7898,105,10.6,0,0,0,1,0
+1536,29,Female,31.6,Active,Yes,Hypertension,336,84,46,7837,67,10.8,0,0,1,0,1
+1537,46,Male,33.8,Sedentary,Yes,None,357,104,97,5178,40,17.5,0,1,1,2,2
+1538,53,Male,22.4,Sedentary,Yes,None,369,63,66,5679,41,14.8,0,1,1,2,2
+1539,79,Female,25.1,Active,No,Hypertension,293,98,60,5885,71,14.2,0,0,0,0,1
+1540,27,Male,21.0,Sedentary,No,None,339,56,67,5806,68,10.0,0,1,0,2,2
+1541,36,Female,34.9,Moderate Exercise,Yes,Obesity,281,79,55,3703,100,17.3,0,0,1,1,3
+1542,50,Male,33.8,Moderate Exercise,Yes,Obesity,322,98,95,5544,40,5.6,0,1,1,1,3
+1543,40,Male,27.4,Sedentary,Yes,None,239,65,85,8522,65,18.1,0,1,1,2,2
+1544,75,Male,32.4,Moderate Exercise,No,Hypertension,177,100,62,5370,81,12.7,0,1,0,1,1
+1545,61,Male,27.1,Smoker,Yes,Hypertension,245,91,91,6281,60,11.0,0,1,1,3,1
+1546,46,Female,28.8,Sedentary,Yes,None,386,66,59,7710,62,12.5,0,0,1,2,2
+1547,53,Female,20.0,Active,Yes,Diabetes,343,112,77,3328,42,15.0,0,0,1,0,0
+1548,38,Female,31.0,Smoker,Yes,Obesity,180,94,93,8491,47,5.2,0,0,1,3,3
+1549,52,Male,20.6,Sedentary,No,Diabetes,152,56,64,8579,70,18.1,0,1,0,2,0
+1550,29,Female,32.1,Active,No,Hypertension,395,76,67,7228,87,11.7,0,0,0,0,1
+1551,71,Female,31.4,Moderate Exercise,Yes,Hypertension,285,59,44,7930,85,10.1,1,0,1,1,1
+1552,73,Female,30.2,Active,Yes,Diabetes,173,83,95,3120,53,7.1,1,0,1,0,0
+1553,54,Male,19.1,Smoker,No,None,164,85,60,8571,102,11.6,0,1,0,3,2
+1554,70,Male,23.5,Moderate Exercise,No,Diabetes,320,74,57,3964,60,12.4,0,1,0,1,0
+1555,76,Male,22.8,Sedentary,Yes,Diabetes,308,55,86,7224,84,11.1,0,1,1,2,0
+1556,29,Female,24.4,Moderate Exercise,No,Obesity,350,73,45,6675,39,15.2,0,0,0,1,3
+1557,36,Female,19.9,Sedentary,No,Obesity,380,67,96,8694,89,11.3,0,0,0,2,3
+1558,40,Female,34.0,Sedentary,Yes,Diabetes,194,55,68,5076,31,19.4,0,0,1,2,0
+1559,50,Male,27.6,Active,No,Diabetes,343,78,58,8643,44,14.0,0,1,0,0,0
+1560,50,Male,23.5,Active,No,Hypertension,157,74,72,3332,32,17.1,0,1,0,0,1
+1561,72,Female,25.1,Active,Yes,Obesity,220,104,40,6368,72,6.6,0,0,1,0,3
+1562,45,Male,25.9,Smoker,Yes,Obesity,397,95,84,8249,60,11.0,0,1,1,3,3
+1563,63,Male,28.4,Smoker,No,Hypertension,257,73,42,4316,99,10.1,0,1,0,3,1
+1564,60,Male,27.0,Active,Yes,None,264,75,81,4196,96,13.5,0,1,1,0,2
+1565,57,Male,33.7,Smoker,No,Obesity,252,77,60,6170,85,17.9,1,1,0,3,3
+1566,54,Female,26.7,Moderate Exercise,Yes,Obesity,383,52,74,4429,92,6.2,0,0,1,1,3
+1567,61,Male,34.9,Moderate Exercise,No,None,274,87,80,3355,104,6.1,0,1,0,1,2
+1568,47,Male,32.5,Smoker,Yes,Obesity,206,110,79,7234,44,17.8,0,1,1,3,3
+1569,34,Male,21.9,Smoker,No,Obesity,357,100,42,4526,39,8.2,1,1,0,3,3
+1570,78,Male,33.9,Moderate Exercise,No,None,376,97,64,6897,67,15.0,0,1,0,1,2
+1571,29,Female,20.4,Sedentary,No,None,179,70,84,8293,76,13.1,0,0,0,2,2
+1572,60,Female,32.0,Moderate Exercise,Yes,Diabetes,351,103,77,3028,86,17.5,1,0,1,1,0
+1573,58,Male,24.8,Moderate Exercise,Yes,Hypertension,379,105,84,8026,79,6.9,0,1,1,1,1
+1574,76,Male,33.0,Smoker,No,Hypertension,295,108,94,4013,100,6.9,0,1,0,3,1
+1575,55,Male,32.8,Moderate Exercise,No,None,263,100,59,5702,44,13.4,0,1,0,1,2
+1576,34,Male,31.8,Smoker,Yes,None,346,69,91,3827,47,19.2,0,1,1,3,2
+1577,43,Male,31.5,Smoker,Yes,Obesity,266,108,83,7446,111,11.2,0,1,1,3,3
+1578,56,Male,23.5,Active,Yes,Diabetes,370,58,84,5024,117,9.9,0,1,1,0,0
+1579,25,Female,19.8,Moderate Exercise,Yes,Diabetes,316,50,73,3298,31,14.1,0,0,1,1,0
+1580,29,Male,25.1,Sedentary,Yes,None,209,78,60,8839,113,19.0,0,1,1,2,2
+1581,69,Female,21.4,Active,Yes,Obesity,247,112,95,4865,72,17.6,0,0,1,0,3
+1582,28,Female,30.0,Smoker,No,Obesity,320,105,94,7016,55,19.9,0,0,0,3,3
+1583,40,Male,24.2,Smoker,Yes,Hypertension,275,117,87,8311,100,5.3,0,1,1,3,1
+1584,48,Female,34.6,Sedentary,No,Hypertension,322,84,62,8791,67,6.7,0,0,0,2,1
+1585,40,Female,29.1,Smoker,Yes,Obesity,300,52,45,5111,71,14.1,0,0,1,3,3
+1586,79,Female,32.1,Moderate Exercise,Yes,Hypertension,346,56,90,3754,34,17.3,1,0,1,1,1
+1587,26,Female,20.7,Active,No,None,243,76,92,3769,40,9.3,0,0,0,0,2
+1588,73,Female,32.7,Smoker,No,Obesity,283,50,52,6735,94,8.6,0,0,0,3,3
+1589,52,Female,33.7,Smoker,Yes,Hypertension,333,93,88,4238,63,16.8,1,0,1,3,1
+1590,56,Male,26.5,Sedentary,No,Diabetes,271,90,62,7929,30,5.8,0,1,0,2,0
+1591,51,Female,28.5,Moderate Exercise,No,Obesity,387,91,48,5213,112,10.5,0,0,0,1,3
+1592,44,Female,31.1,Smoker,No,Obesity,257,82,56,4906,31,12.6,1,0,0,3,3
+1593,48,Female,21.4,Sedentary,No,Diabetes,153,99,41,4564,114,13.4,0,0,0,2,0
+1594,36,Male,26.8,Smoker,Yes,None,242,112,58,4218,49,15.9,0,1,1,3,2
+1595,74,Female,25.1,Sedentary,No,Diabetes,300,86,58,7601,90,10.3,0,0,0,2,0
+1596,59,Male,20.9,Sedentary,Yes,Obesity,155,108,95,4357,116,14.2,0,1,1,2,3
+1597,57,Female,24.6,Moderate Exercise,Yes,None,181,97,46,6839,50,13.8,0,0,1,1,2
+1598,57,Male,19.6,Smoker,Yes,Hypertension,255,54,93,4460,117,13.2,1,1,1,3,1
+1599,75,Male,18.9,Moderate Exercise,Yes,Hypertension,295,97,81,6985,97,14.6,0,1,1,1,1
+1600,67,Female,20.7,Sedentary,No,Hypertension,164,52,81,4416,41,8.9,0,0,0,2,1
+1601,61,Female,34.4,Active,No,Obesity,317,96,98,5853,51,6.3,0,0,0,0,3
+1602,36,Male,27.6,Smoker,Yes,Diabetes,271,111,59,8268,49,6.8,0,1,1,3,0
+1603,27,Female,34.4,Active,Yes,None,245,63,48,7856,111,8.4,0,0,1,0,2
+1604,25,Male,25.6,Smoker,Yes,Hypertension,350,112,56,7928,30,12.5,0,1,1,3,1
+1605,57,Male,23.6,Moderate Exercise,Yes,None,378,110,66,4428,59,17.6,0,1,1,1,2
+1606,64,Male,26.9,Moderate Exercise,No,Obesity,351,80,86,7378,53,15.5,0,1,0,1,3
+1607,34,Male,25.8,Moderate Exercise,Yes,Hypertension,361,66,41,7474,43,16.8,0,1,1,1,1
+1608,67,Male,20.2,Moderate Exercise,No,Obesity,155,73,75,7293,65,10.3,0,1,0,1,3
+1609,68,Female,29.1,Moderate Exercise,Yes,Diabetes,261,72,58,6062,98,11.1,0,0,1,1,0
+1610,53,Male,22.1,Active,Yes,Obesity,269,99,56,6071,104,10.9,0,1,1,0,3
+1611,37,Male,28.7,Moderate Exercise,Yes,Obesity,272,119,44,3555,53,7.9,0,1,1,1,3
+1612,36,Female,29.2,Sedentary,Yes,Diabetes,340,76,78,3355,89,5.9,0,0,1,2,0
+1613,55,Male,21.0,Sedentary,No,None,216,64,57,4563,84,13.9,0,1,0,2,2
+1614,70,Female,19.5,Active,No,Diabetes,255,99,92,6500,106,19.8,0,0,0,0,0
+1615,26,Female,31.4,Smoker,No,Diabetes,288,85,93,4040,109,7.5,0,0,0,3,0
+1616,75,Female,26.1,Sedentary,Yes,Obesity,192,57,98,5686,53,5.7,0,0,1,2,3
+1617,74,Male,19.5,Smoker,Yes,None,294,52,46,7474,106,16.7,0,1,1,3,2
+1618,59,Male,34.9,Active,No,Hypertension,245,111,56,7775,53,8.8,0,1,0,0,1
+1619,47,Male,19.5,Smoker,No,Diabetes,281,96,78,5553,83,17.4,0,1,0,3,0
+1620,41,Female,30.0,Smoker,Yes,None,340,110,75,4779,55,15.6,0,0,1,3,2
+1621,50,Male,34.7,Smoker,Yes,Diabetes,345,81,79,7994,95,19.2,0,1,1,3,0
+1622,32,Female,22.4,Smoker,No,Diabetes,230,62,84,3075,109,11.1,0,0,0,3,0
+1623,53,Male,20.8,Active,Yes,Diabetes,190,50,43,7326,67,14.9,0,1,1,0,0
+1624,50,Female,20.5,Sedentary,Yes,Diabetes,360,83,77,8835,94,12.0,0,0,1,2,0
+1625,34,Male,23.5,Moderate Exercise,No,Obesity,282,111,64,8057,104,14.5,0,1,0,1,3
+1626,50,Male,20.2,Smoker,Yes,None,309,80,44,6319,80,11.7,0,1,1,3,2
+1627,58,Male,29.9,Sedentary,No,None,363,113,69,5349,64,7.8,0,1,0,2,2
+1628,75,Female,19.5,Sedentary,Yes,None,397,74,51,5773,72,12.6,0,0,1,2,2
+1629,65,Female,26.9,Active,No,Diabetes,347,87,43,5262,58,12.9,0,0,0,0,0
+1630,31,Male,34.9,Sedentary,Yes,Obesity,184,63,63,6229,66,17.2,0,1,1,2,3
+1631,28,Male,31.9,Active,No,Diabetes,171,57,68,5116,110,16.0,0,1,0,0,0
+1632,77,Female,28.7,Smoker,No,Diabetes,342,103,48,3392,87,15.0,0,0,0,3,0
+1633,74,Female,23.6,Smoker,No,None,361,51,43,4108,83,6.7,0,0,0,3,2
+1634,69,Female,28.8,Moderate Exercise,No,Diabetes,299,105,90,7362,68,15.8,0,0,0,1,0
+1635,35,Male,27.2,Moderate Exercise,Yes,Hypertension,261,110,63,8188,71,12.5,0,1,1,1,1
+1636,53,Female,25.5,Moderate Exercise,Yes,Diabetes,396,71,53,3610,57,18.4,0,0,1,1,0
+1637,60,Male,20.7,Sedentary,No,Hypertension,160,84,44,8466,58,18.8,0,1,0,2,1
+1638,49,Female,33.1,Smoker,Yes,Diabetes,354,65,57,8104,72,5.8,1,0,1,3,0
+1639,45,Male,25.9,Active,Yes,Obesity,383,99,81,8057,32,17.3,0,1,1,0,3
+1640,60,Female,21.7,Moderate Exercise,Yes,Obesity,152,92,96,5775,39,5.6,0,0,1,1,3
+1641,34,Female,24.6,Active,Yes,None,286,66,58,6998,88,10.5,0,0,1,0,2
+1642,61,Female,25.3,Active,Yes,Diabetes,209,107,51,3672,43,13.1,0,0,1,0,0
+1643,33,Female,32.2,Moderate Exercise,No,Hypertension,225,51,57,6677,105,7.2,0,0,0,1,1
+1644,48,Female,30.6,Smoker,No,Hypertension,236,53,56,8796,76,16.2,1,0,0,3,1
+1645,59,Male,31.2,Moderate Exercise,No,Diabetes,163,88,69,3030,71,5.1,0,1,0,1,0
+1646,73,Female,18.7,Active,No,Hypertension,374,55,63,8462,61,7.5,0,0,0,0,1
+1647,59,Female,25.4,Moderate Exercise,Yes,Obesity,167,118,50,4400,61,13.7,0,0,1,1,3
+1648,72,Female,26.4,Active,Yes,Hypertension,262,118,74,8249,71,15.7,0,0,1,0,1
+1649,60,Male,18.8,Active,No,None,382,69,62,7071,61,18.7,0,1,0,0,2
+1650,42,Female,22.8,Moderate Exercise,Yes,Obesity,222,113,56,3616,55,15.6,0,0,1,1,3
+1651,73,Male,31.0,Sedentary,Yes,Obesity,172,65,40,7634,30,15.1,1,1,1,2,3
+1652,63,Female,20.8,Moderate Exercise,No,Obesity,351,100,54,5786,85,10.9,0,0,0,1,3
+1653,56,Female,27.3,Sedentary,Yes,Diabetes,232,86,71,3870,31,5.0,0,0,1,2,0
+1654,48,Male,22.1,Active,No,Diabetes,274,118,99,7196,110,6.8,0,1,0,0,0
+1655,47,Female,18.7,Active,No,Obesity,324,91,48,6604,59,13.0,0,0,0,0,3
+1656,56,Male,22.5,Sedentary,Yes,Diabetes,218,106,54,4412,100,15.1,0,1,1,2,0
+1657,61,Male,34.6,Active,Yes,Hypertension,196,115,67,5739,81,11.3,1,1,1,0,1
+1658,36,Female,31.7,Sedentary,No,Diabetes,265,58,63,3940,38,16.0,0,0,0,2,0
+1659,73,Male,34.3,Sedentary,No,Diabetes,364,113,99,3340,51,12.8,0,1,0,2,0
+1660,79,Female,26.5,Active,Yes,Obesity,179,71,74,5908,63,6.1,0,0,1,0,3
+1661,37,Female,20.3,Smoker,No,None,174,83,61,8139,78,7.9,0,0,0,3,2
+1662,47,Male,27.5,Sedentary,No,None,305,104,66,7133,30,17.6,0,1,0,2,2
+1663,49,Male,26.0,Moderate Exercise,No,None,375,78,58,3659,102,15.9,0,1,0,1,2
+1664,59,Male,32.4,Moderate Exercise,Yes,Hypertension,386,87,84,5033,113,18.4,1,1,1,1,1
+1665,65,Male,20.1,Active,No,Diabetes,397,67,51,4560,82,6.8,0,1,0,0,0
+1666,54,Female,26.6,Smoker,Yes,None,261,114,59,6457,112,19.9,1,0,1,3,2
+1667,41,Female,21.0,Active,No,Obesity,388,50,40,4656,69,8.1,0,0,0,0,3
+1668,73,Male,23.9,Smoker,Yes,None,174,53,60,5975,74,5.2,1,1,1,3,2
+1669,44,Female,30.7,Sedentary,No,None,223,53,88,4049,97,20.0,0,0,0,2,2
+1670,72,Female,26.4,Sedentary,Yes,Diabetes,355,76,84,3453,38,9.2,0,0,1,2,0
+1671,49,Female,24.7,Sedentary,Yes,Diabetes,383,92,40,4704,51,15.0,0,0,1,2,0
+1672,46,Female,25.0,Sedentary,Yes,Diabetes,398,108,49,8442,47,7.7,0,0,1,2,0
+1673,37,Male,26.1,Moderate Exercise,No,Hypertension,387,81,86,5784,105,13.7,0,1,0,1,1
+1674,43,Male,31.5,Moderate Exercise,No,Hypertension,207,82,98,3818,72,18.6,0,1,0,1,1
+1675,73,Female,33.2,Active,No,None,243,77,98,7868,68,9.8,0,0,0,0,2
+1676,60,Male,34.3,Smoker,Yes,Diabetes,268,104,71,3012,102,15.1,1,1,1,3,0
+1677,36,Male,31.5,Sedentary,No,None,276,109,78,6979,35,7.8,0,1,0,2,2
+1678,65,Male,23.7,Sedentary,Yes,Obesity,318,119,99,3920,112,14.4,0,1,1,2,3
+1679,43,Female,29.9,Smoker,No,Obesity,174,111,61,7920,77,10.0,0,0,0,3,3
+1680,36,Female,25.7,Smoker,Yes,Diabetes,227,83,57,5418,36,8.2,0,0,1,3,0
+1681,33,Female,22.7,Active,Yes,Diabetes,248,105,87,4314,109,9.7,0,0,1,0,0
+1682,31,Male,32.4,Smoker,Yes,Obesity,265,62,85,6677,98,7.7,1,1,1,3,3
+1683,52,Female,19.1,Sedentary,No,Diabetes,197,105,71,5017,45,18.5,0,0,0,2,0
+1684,38,Female,33.4,Sedentary,No,Hypertension,375,67,66,4228,30,11.0,0,0,0,2,1
+1685,55,Male,26.1,Sedentary,No,Hypertension,159,103,67,7792,66,8.7,0,1,0,2,1
+1686,76,Female,29.0,Sedentary,Yes,Diabetes,248,92,57,8045,112,11.7,0,0,1,2,0
+1687,43,Female,29.4,Sedentary,Yes,Obesity,352,88,98,5434,66,9.8,0,0,1,2,3
+1688,71,Male,33.3,Active,No,None,160,110,78,5868,110,16.2,0,1,0,0,2
+1689,40,Male,29.0,Sedentary,No,Diabetes,234,91,88,5515,93,19.6,0,1,0,2,0
+1690,77,Male,28.6,Active,No,Diabetes,298,67,68,4438,119,11.6,0,1,0,0,0
+1691,29,Female,19.6,Sedentary,Yes,None,363,72,57,7164,115,17.9,0,0,1,2,2
+1692,59,Female,27.1,Moderate Exercise,Yes,Diabetes,322,103,83,6543,91,13.5,0,0,1,1,0
+1693,36,Female,21.0,Moderate Exercise,Yes,None,284,79,47,6175,101,7.4,0,0,1,1,2
+1694,49,Male,30.7,Moderate Exercise,Yes,Obesity,396,107,93,4781,90,15.4,0,1,1,1,3
+1695,76,Male,27.0,Moderate Exercise,Yes,Hypertension,358,117,70,5263,62,12.7,0,1,1,1,1
+1696,45,Female,29.7,Active,No,Obesity,341,116,73,4969,95,14.8,0,0,0,0,3
+1697,60,Female,19.2,Active,Yes,Hypertension,275,67,46,3211,59,18.3,0,0,1,0,1
+1698,77,Male,19.9,Smoker,Yes,None,213,56,75,3507,49,11.6,0,1,1,3,2
+1699,47,Male,30.3,Sedentary,Yes,Hypertension,151,89,57,8617,89,18.5,0,1,1,2,1
+1700,40,Male,19.7,Moderate Exercise,Yes,Obesity,225,119,99,3331,111,16.3,0,1,1,1,3
+1701,63,Male,19.7,Active,Yes,Hypertension,270,114,77,3550,103,12.3,0,1,1,0,1
+1702,69,Female,18.7,Sedentary,No,None,191,117,98,8720,53,14.0,0,0,0,2,2
+1703,77,Male,34.3,Sedentary,Yes,Hypertension,359,98,48,3941,33,9.9,1,1,1,2,1
+1704,66,Female,30.7,Active,Yes,Diabetes,203,101,98,3727,66,19.8,1,0,1,0,0
+1705,63,Female,24.3,Moderate Exercise,Yes,Obesity,224,78,48,7975,33,15.0,0,0,1,1,3
+1706,38,Female,23.4,Smoker,No,Diabetes,165,70,85,5862,106,5.7,1,0,0,3,0
+1707,55,Male,24.3,Sedentary,No,None,390,58,47,6243,118,9.9,0,1,0,2,2
+1708,29,Male,31.3,Smoker,No,Hypertension,392,96,90,3648,106,14.3,0,1,0,3,1
+1709,59,Male,29.4,Moderate Exercise,Yes,Diabetes,167,91,74,8095,47,5.8,0,1,1,1,0
+1710,47,Male,21.6,Moderate Exercise,No,Diabetes,376,100,57,8617,117,5.4,0,1,0,1,0
+1711,53,Female,21.4,Smoker,Yes,Hypertension,394,105,44,5737,95,11.8,0,0,1,3,1
+1712,67,Male,20.1,Moderate Exercise,Yes,Hypertension,336,100,53,8708,77,10.0,0,1,1,1,1
+1713,35,Male,29.4,Sedentary,No,Obesity,239,119,67,5747,62,11.6,0,1,0,2,3
+1714,42,Female,31.1,Smoker,Yes,Diabetes,293,69,69,4009,87,8.9,0,0,1,3,0
+1715,71,Male,22.9,Moderate Exercise,Yes,Diabetes,155,76,43,4550,112,7.5,0,1,1,1,0
+1716,36,Female,18.8,Smoker,Yes,None,334,87,78,3803,102,15.3,0,0,1,3,2
+1717,33,Female,19.9,Sedentary,No,Obesity,257,114,59,7080,57,12.7,0,0,0,2,3
+1718,34,Female,34.5,Moderate Exercise,Yes,None,384,103,64,7309,64,8.0,0,0,1,1,2
+1719,68,Female,23.4,Sedentary,Yes,Diabetes,324,73,67,7264,39,9.8,0,0,1,2,0
+1720,41,Female,31.2,Moderate Exercise,No,None,388,96,51,6401,94,13.9,0,0,0,1,2
+1721,62,Female,28.8,Active,Yes,Diabetes,197,112,41,8073,71,6.1,0,0,1,0,0
+1722,31,Female,24.8,Moderate Exercise,Yes,Diabetes,191,106,82,8424,114,7.2,0,0,1,1,0
+1723,70,Female,21.9,Smoker,No,None,225,104,53,7241,38,6.1,1,0,0,3,2
+1724,37,Male,20.5,Moderate Exercise,Yes,None,337,109,61,8894,89,17.2,0,1,1,1,2
+1725,64,Male,28.6,Sedentary,Yes,Hypertension,226,111,70,7611,44,16.3,0,1,1,2,1
+1726,66,Male,31.3,Sedentary,Yes,Hypertension,281,79,62,6161,86,16.3,1,1,1,2,1
+1727,33,Male,29.1,Moderate Exercise,Yes,Hypertension,380,71,87,7548,98,15.7,0,1,1,1,1
+1728,74,Female,27.2,Smoker,Yes,Diabetes,395,78,59,7155,51,15.0,1,0,1,3,0
+1729,51,Male,19.2,Active,No,None,279,90,77,3527,93,12.2,0,1,0,0,2
+1730,26,Female,34.5,Smoker,No,Obesity,367,91,94,6298,70,14.6,0,0,0,3,3
+1731,29,Male,31.7,Active,No,Diabetes,208,114,43,4023,116,5.6,0,1,0,0,0
+1732,53,Male,23.3,Sedentary,No,Obesity,304,80,54,8660,100,14.3,0,1,0,2,3
+1733,61,Male,34.7,Smoker,Yes,None,176,79,63,6734,85,16.7,1,1,1,3,2
+1734,62,Female,28.4,Active,Yes,Diabetes,228,67,64,8198,52,12.5,0,0,1,0,0
+1735,43,Male,28.1,Moderate Exercise,Yes,Obesity,221,66,40,3432,54,10.4,0,1,1,1,3
+1736,32,Female,30.8,Sedentary,Yes,Obesity,156,87,46,4176,35,9.2,0,0,1,2,3
+1737,72,Female,31.9,Moderate Exercise,Yes,Hypertension,340,63,96,3400,63,14.6,1,0,1,1,1
+1738,69,Male,29.3,Sedentary,No,Hypertension,260,105,70,5104,92,15.4,0,1,0,2,1
+1739,25,Male,20.6,Smoker,No,Hypertension,268,71,51,6050,38,18.1,0,1,0,3,1
+1740,46,Male,24.1,Smoker,Yes,Diabetes,323,116,81,5233,89,10.1,1,1,1,3,0
+1741,76,Female,33.8,Sedentary,Yes,None,212,105,44,5445,78,16.5,1,0,1,2,2
+1742,41,Male,22.2,Sedentary,Yes,None,381,68,83,7700,80,13.4,0,1,1,2,2
+1743,31,Female,24.6,Sedentary,No,Hypertension,273,106,89,5835,89,18.2,0,0,0,2,1
+1744,49,Female,25.6,Smoker,Yes,Hypertension,161,93,81,8906,99,12.9,0,0,1,3,1
+1745,69,Male,25.8,Active,Yes,Hypertension,290,84,77,8559,66,12.8,0,1,1,0,1
+1746,28,Male,28.6,Moderate Exercise,Yes,Obesity,192,50,99,5513,60,13.7,0,1,1,1,3
+1747,60,Female,34.1,Moderate Exercise,No,Hypertension,166,101,51,4773,70,16.2,0,0,0,1,1
+1748,30,Female,22.5,Smoker,Yes,Obesity,212,119,78,8649,91,19.5,0,0,1,3,3
+1749,55,Female,20.5,Moderate Exercise,No,None,358,86,57,4096,87,6.1,0,0,0,1,2
+1750,43,Male,21.8,Sedentary,No,Diabetes,269,114,41,3928,43,5.8,0,1,0,2,0
+1751,68,Female,33.1,Active,No,Diabetes,185,100,49,4951,65,19.1,0,0,0,0,0
+1752,78,Male,29.2,Moderate Exercise,No,Diabetes,362,50,54,4973,65,12.9,0,1,0,1,0
+1753,63,Female,23.2,Active,No,Diabetes,157,70,69,4554,108,14.2,0,0,0,0,0
+1754,51,Female,32.0,Sedentary,No,Obesity,218,102,83,5778,37,12.2,0,0,0,2,3
+1755,34,Male,32.7,Moderate Exercise,Yes,Obesity,239,65,97,7421,55,6.4,0,1,1,1,3
+1756,50,Female,32.5,Smoker,Yes,Hypertension,357,110,56,3994,65,16.5,0,0,1,3,1
+1757,43,Male,33.7,Active,Yes,Obesity,185,103,43,3612,77,16.2,0,1,1,0,3
+1758,63,Male,22.7,Sedentary,No,Hypertension,177,89,46,5593,114,9.7,0,1,0,2,1
+1759,27,Female,31.0,Active,Yes,Hypertension,267,75,80,3595,57,9.6,0,0,1,0,1
+1760,69,Male,26.1,Moderate Exercise,No,Diabetes,242,114,70,8016,97,17.6,0,1,0,1,0
+1761,37,Male,32.4,Moderate Exercise,No,Obesity,324,113,90,3841,91,6.1,0,1,0,1,3
+1762,74,Female,30.5,Smoker,No,Obesity,225,92,99,8321,109,18.2,1,0,0,3,3
+1763,52,Male,31.3,Sedentary,Yes,Hypertension,250,66,98,7439,115,8.8,1,1,1,2,1
+1764,44,Male,29.3,Sedentary,No,Hypertension,307,108,94,8972,105,13.9,0,1,0,2,1
+1765,52,Male,21.4,Smoker,No,None,300,72,78,3858,109,19.0,1,1,0,3,2
+1766,32,Female,27.5,Smoker,Yes,None,293,56,94,8519,80,15.2,0,0,1,3,2
+1767,65,Male,34.7,Sedentary,Yes,Hypertension,163,93,73,3444,71,11.2,1,1,1,2,1
+1768,63,Female,34.0,Active,No,None,351,102,45,4788,58,15.3,0,0,0,0,2
+1769,25,Female,19.2,Active,No,None,220,83,89,7317,111,10.2,0,0,0,0,2
+1770,27,Male,21.2,Smoker,Yes,Hypertension,386,95,77,6454,39,9.2,0,1,1,3,1
+1771,37,Male,20.7,Active,Yes,Hypertension,329,117,84,6952,68,20.0,0,1,1,0,1
+1772,52,Male,30.5,Sedentary,Yes,Obesity,273,65,97,7687,111,16.3,1,1,1,2,3
+1773,73,Female,32.0,Moderate Exercise,No,Hypertension,274,68,90,4030,30,14.7,0,0,0,1,1
+1774,49,Male,22.0,Moderate Exercise,Yes,Hypertension,186,51,73,4295,68,10.3,0,1,1,1,1
+1775,57,Male,26.8,Active,Yes,Diabetes,178,59,83,8113,50,5.7,0,1,1,0,0
+1776,62,Male,32.4,Smoker,Yes,Obesity,344,99,54,5063,94,5.5,1,1,1,3,3
+1777,77,Male,30.6,Smoker,No,Obesity,292,61,53,4447,44,13.3,1,1,0,3,3
+1778,30,Male,27.4,Smoker,Yes,Obesity,377,119,45,5045,33,16.4,0,1,1,3,3
+1779,68,Female,28.2,Smoker,Yes,Diabetes,324,71,89,7619,89,13.1,0,0,1,3,0
+1780,69,Female,26.9,Smoker,Yes,Hypertension,323,81,76,5850,90,17.6,0,0,1,3,1
+1781,56,Male,23.4,Active,Yes,Obesity,329,50,89,6824,49,5.5,0,1,1,0,3
+1782,69,Male,27.8,Moderate Exercise,Yes,Obesity,168,103,71,5068,39,10.5,0,1,1,1,3
+1783,71,Male,29.9,Moderate Exercise,No,None,354,107,42,6761,116,8.6,0,1,0,1,2
+1784,45,Male,32.9,Active,No,Obesity,255,119,42,5275,63,11.7,0,1,0,0,3
+1785,40,Female,29.0,Smoker,No,Hypertension,170,67,61,4808,77,6.1,1,0,0,3,1
+1786,78,Male,31.1,Active,Yes,Hypertension,213,55,61,4311,62,19.3,1,1,1,0,1
+1787,45,Female,21.1,Moderate Exercise,No,None,314,94,49,7055,90,8.3,0,0,0,1,2
+1788,35,Female,26.1,Sedentary,No,Obesity,176,72,90,8402,39,18.8,0,0,0,2,3
+1789,61,Male,18.7,Active,No,Obesity,204,72,42,5451,83,11.4,0,1,0,0,3
+1790,60,Female,22.6,Smoker,Yes,Obesity,393,75,51,4089,113,19.8,0,0,1,3,3
+1791,59,Female,30.5,Moderate Exercise,Yes,Diabetes,178,56,68,4672,94,13.3,1,0,1,1,0
+1792,43,Female,34.9,Moderate Exercise,No,Obesity,297,93,87,6675,106,19.0,0,0,0,1,3
+1793,44,Female,20.1,Moderate Exercise,No,Hypertension,174,76,56,7532,30,5.1,0,0,0,1,1
+1794,42,Male,25.1,Moderate Exercise,Yes,Hypertension,219,75,46,7924,34,16.2,0,1,1,1,1
+1795,71,Male,31.7,Smoker,Yes,Diabetes,212,85,52,7354,109,18.5,1,1,1,3,0
+1796,65,Female,21.9,Sedentary,No,Diabetes,313,104,95,5003,44,7.1,0,0,0,2,0
+1797,73,Male,27.7,Moderate Exercise,Yes,Obesity,279,113,41,7198,57,6.4,0,1,1,1,3
+1798,38,Male,30.6,Active,No,None,299,106,43,8088,52,11.4,0,1,0,0,2
+1799,39,Male,28.7,Sedentary,Yes,Diabetes,373,118,49,7864,46,19.0,0,1,1,2,0
+1800,55,Male,21.6,Moderate Exercise,No,Diabetes,165,110,78,4124,42,13.1,0,1,0,1,0
+1801,25,Male,24.4,Sedentary,No,Obesity,295,51,63,4221,43,12.9,0,1,0,2,3
+1802,77,Female,31.4,Active,Yes,Obesity,346,104,56,5860,40,7.1,1,0,1,0,3
+1803,78,Male,27.6,Moderate Exercise,No,Diabetes,331,87,91,5273,57,5.0,0,1,0,1,0
+1804,78,Male,18.6,Active,No,None,249,78,45,5990,71,17.2,0,1,0,0,2
+1805,27,Male,31.1,Smoker,No,Diabetes,179,75,58,5510,90,6.3,0,1,0,3,0
+1806,40,Male,19.1,Moderate Exercise,Yes,Obesity,194,84,44,3236,93,14.5,0,1,1,1,3
+1807,47,Female,30.8,Moderate Exercise,Yes,Obesity,168,116,71,4144,60,18.7,0,0,1,1,3
+1808,35,Female,21.8,Moderate Exercise,Yes,Diabetes,364,78,49,6253,110,8.1,0,0,1,1,0
+1809,36,Female,34.3,Moderate Exercise,No,None,183,83,48,6782,102,15.0,0,0,0,1,2
+1810,34,Female,24.6,Smoker,Yes,Diabetes,290,90,66,3766,39,6.2,0,0,1,3,0
+1811,56,Male,23.9,Moderate Exercise,No,Diabetes,320,90,52,5681,37,14.1,0,1,0,1,0
+1812,40,Female,21.0,Sedentary,No,Obesity,211,72,58,8086,50,7.5,0,0,0,2,3
+1813,32,Male,23.5,Moderate Exercise,Yes,None,267,52,60,5665,106,16.0,0,1,1,1,2
+1814,62,Male,33.0,Smoker,Yes,Hypertension,370,107,63,4759,88,9.5,1,1,1,3,1
+1815,36,Male,34.9,Moderate Exercise,No,None,249,81,77,6491,79,12.0,0,1,0,1,2
+1816,48,Male,24.6,Sedentary,No,Diabetes,171,80,43,5815,98,14.0,0,1,0,2,0
+1817,52,Male,25.9,Smoker,Yes,Diabetes,329,92,63,6513,99,7.6,0,1,1,3,0
+1818,77,Female,30.4,Smoker,Yes,Diabetes,329,56,98,3495,59,16.1,1,0,1,3,0
+1819,32,Female,33.1,Sedentary,Yes,None,260,50,74,8143,46,9.5,0,0,1,2,2
+1820,52,Female,28.3,Sedentary,No,Obesity,313,110,42,6180,104,14.9,0,0,0,2,3
+1821,60,Female,25.0,Sedentary,No,Diabetes,222,63,43,8822,49,7.4,0,0,0,2,0
+1822,50,Male,25.3,Sedentary,No,Diabetes,380,101,96,6930,77,15.3,0,1,0,2,0
+1823,32,Female,30.0,Sedentary,No,None,392,55,76,5072,102,6.9,0,0,0,2,2
+1824,74,Male,18.6,Smoker,No,Hypertension,296,59,79,3337,31,11.4,0,1,0,3,1
+1825,52,Female,28.7,Smoker,Yes,Hypertension,187,79,87,6949,66,8.7,0,0,1,3,1
+1826,52,Male,24.4,Moderate Exercise,Yes,Obesity,219,70,93,6108,30,16.2,0,1,1,1,3
+1827,61,Male,31.6,Moderate Exercise,No,Obesity,265,109,74,4817,33,8.9,0,1,0,1,3
+1828,65,Female,20.0,Active,No,Diabetes,388,112,70,3136,83,18.2,0,0,0,0,0
+1829,60,Male,28.2,Moderate Exercise,Yes,None,228,91,95,5555,54,18.4,0,1,1,1,2
+1830,51,Male,26.4,Moderate Exercise,Yes,Diabetes,334,100,83,7415,32,7.9,0,1,1,1,0
+1831,78,Female,29.1,Sedentary,Yes,Obesity,297,113,64,8959,38,14.2,0,0,1,2,3
+1832,41,Male,19.6,Sedentary,Yes,None,158,105,79,3915,115,6.3,0,1,1,2,2
+1833,33,Female,28.1,Moderate Exercise,No,None,181,90,52,8301,116,10.9,0,0,0,1,2
+1834,57,Female,27.8,Active,Yes,Obesity,281,81,43,8993,105,15.7,0,0,1,0,3
+1835,77,Female,27.8,Sedentary,No,Hypertension,199,64,85,6538,103,14.9,0,0,0,2,1
+1836,44,Male,28.5,Moderate Exercise,Yes,Hypertension,231,111,53,8021,63,14.4,0,1,1,1,1
+1837,37,Male,29.7,Moderate Exercise,Yes,None,154,76,52,5100,72,9.2,0,1,1,1,2
+1838,52,Male,31.8,Smoker,Yes,Diabetes,297,77,66,5907,103,10.7,1,1,1,3,0
+1839,72,Female,23.0,Active,No,Hypertension,236,113,45,5914,51,6.5,0,0,0,0,1
+1840,53,Male,32.1,Smoker,No,Diabetes,275,108,56,8354,99,15.8,0,1,0,3,0
+1841,37,Female,26.7,Active,Yes,Hypertension,224,107,75,4982,31,12.6,0,0,1,0,1
+1842,70,Female,19.8,Sedentary,No,Hypertension,314,51,79,6870,95,15.6,0,0,0,2,1
+1843,59,Male,19.5,Active,No,Diabetes,171,85,88,7528,61,8.7,0,1,0,0,0
+1844,30,Female,24.0,Moderate Exercise,Yes,Obesity,335,62,74,6567,45,9.9,0,0,1,1,3
+1845,42,Male,31.5,Moderate Exercise,Yes,Hypertension,217,64,56,3998,105,10.0,0,1,1,1,1
+1846,75,Male,30.2,Active,No,Hypertension,370,109,80,5147,30,5.4,0,1,0,0,1
+1847,29,Male,31.5,Active,No,Diabetes,193,71,41,8085,101,10.1,0,1,0,0,0
+1848,71,Male,27.0,Active,No,Obesity,183,112,96,7694,77,17.0,0,1,0,0,3
+1849,49,Male,25.8,Smoker,Yes,Hypertension,226,74,52,3395,79,18.5,0,1,1,3,1
+1850,26,Female,20.9,Active,Yes,Hypertension,191,97,91,6598,42,12.8,0,0,1,0,1
+1851,34,Female,23.9,Sedentary,No,Obesity,286,92,41,7510,44,11.8,0,0,0,2,3
+1852,54,Female,25.7,Smoker,Yes,Hypertension,255,87,91,3938,82,5.5,0,0,1,3,1
+1853,74,Male,20.0,Smoker,Yes,Obesity,244,90,67,4636,73,18.2,0,1,1,3,3
+1854,69,Male,22.1,Active,No,Obesity,284,94,82,5724,37,5.2,0,1,0,0,3
+1855,29,Male,28.4,Sedentary,No,Diabetes,217,89,98,5510,103,19.2,0,1,0,2,0
+1856,79,Female,30.6,Smoker,Yes,None,296,66,65,7636,75,12.3,1,0,1,3,2
+1857,57,Male,35.0,Moderate Exercise,Yes,Obesity,383,106,61,4649,98,10.1,1,1,1,1,3
+1858,78,Female,33.9,Smoker,No,Diabetes,371,51,86,6690,48,18.9,1,0,0,3,0
+1859,25,Female,29.1,Active,Yes,None,308,111,82,6435,67,5.4,0,0,1,0,2
+1860,42,Male,25.5,Sedentary,Yes,Hypertension,277,58,94,6201,40,13.7,0,1,1,2,1
+1861,56,Male,29.0,Active,No,None,312,117,42,7179,72,13.2,0,1,0,0,2
+1862,71,Female,31.5,Moderate Exercise,No,Obesity,334,66,74,7366,49,8.3,0,0,0,1,3
+1863,73,Male,20.5,Moderate Exercise,Yes,Obesity,234,99,99,5291,49,11.4,0,1,1,1,3
+1864,35,Female,25.3,Moderate Exercise,Yes,Obesity,338,89,97,7483,50,14.8,0,0,1,1,3
+1865,45,Male,32.4,Active,Yes,Obesity,308,107,51,3213,111,15.9,0,1,1,0,3
+1866,50,Male,24.8,Smoker,No,Obesity,232,70,63,6237,86,5.0,1,1,0,3,3
+1867,49,Female,27.9,Active,Yes,Diabetes,244,67,44,6862,79,19.1,0,0,1,0,0
+1868,46,Male,28.2,Sedentary,Yes,Obesity,330,104,59,3058,103,7.5,0,1,1,2,3
+1869,51,Female,21.5,Smoker,No,Diabetes,181,78,78,8721,55,8.5,0,0,0,3,0
+1870,73,Male,24.5,Moderate Exercise,No,Hypertension,215,73,78,5930,59,9.0,0,1,0,1,1
+1871,37,Female,24.0,Active,Yes,Obesity,336,66,52,7938,102,5.6,0,0,1,0,3
+1872,57,Female,18.9,Moderate Exercise,No,Obesity,265,67,80,5971,60,6.8,0,0,0,1,3
+1873,58,Male,18.9,Moderate Exercise,No,None,287,91,96,4527,71,19.8,0,1,0,1,2
+1874,65,Female,32.2,Sedentary,Yes,Hypertension,279,94,92,8825,97,9.7,1,0,1,2,1
+1875,59,Male,23.0,Smoker,No,Obesity,343,66,84,3122,90,6.7,1,1,0,3,3
+1876,25,Male,27.0,Sedentary,No,Obesity,209,63,51,6719,90,6.6,0,1,0,2,3
+1877,45,Male,23.4,Sedentary,Yes,Hypertension,365,98,52,4436,99,15.8,0,1,1,2,1
+1878,72,Female,34.0,Sedentary,No,Diabetes,166,78,95,4162,107,17.8,0,0,0,2,0
+1879,79,Female,22.8,Moderate Exercise,Yes,Obesity,245,53,49,6300,97,8.9,0,0,1,1,3
+1880,30,Male,25.6,Sedentary,Yes,None,293,69,72,6345,119,5.3,0,1,1,2,2
+1881,52,Male,32.9,Sedentary,No,Obesity,165,96,96,5486,46,8.3,0,1,0,2,3
+1882,41,Female,32.4,Smoker,No,None,195,58,79,3561,48,5.8,0,0,0,3,2
+1883,29,Male,21.6,Smoker,No,None,316,76,93,6981,80,6.6,1,1,0,3,2
+1884,55,Male,31.7,Sedentary,Yes,Obesity,394,64,55,4737,99,11.5,1,1,1,2,3
+1885,29,Female,26.1,Smoker,No,Obesity,308,68,84,3904,92,8.4,0,0,0,3,3
+1886,62,Male,26.5,Smoker,Yes,None,256,101,74,6554,104,12.7,0,1,1,3,2
+1887,27,Female,20.7,Sedentary,No,Hypertension,237,75,42,7490,109,8.8,0,0,0,2,1
+1888,77,Male,19.8,Moderate Exercise,No,Hypertension,278,75,95,4726,59,19.1,0,1,0,1,1
+1889,47,Female,30.5,Sedentary,No,Obesity,288,75,44,5923,54,18.6,0,0,0,2,3
+1890,61,Male,26.7,Smoker,Yes,Diabetes,268,95,65,6531,104,13.5,0,1,1,3,0
+1891,77,Male,25.7,Moderate Exercise,No,Hypertension,234,98,50,6906,100,10.3,0,1,0,1,1
+1892,61,Female,30.5,Active,No,Obesity,153,102,46,8812,55,10.7,0,0,0,0,3
+1893,34,Male,31.1,Moderate Exercise,Yes,Hypertension,220,52,92,3934,85,11.2,0,1,1,1,1
+1894,34,Female,21.1,Smoker,Yes,Diabetes,303,115,95,8197,51,15.9,0,0,1,3,0
+1895,43,Male,28.6,Moderate Exercise,No,Obesity,260,91,49,8531,118,11.8,0,1,0,1,3
+1896,41,Female,20.7,Sedentary,No,Diabetes,199,68,81,3074,48,17.9,0,0,0,2,0
+1897,45,Female,30.9,Active,No,Obesity,289,66,91,3294,60,19.2,0,0,0,0,3
+1898,38,Female,29.3,Active,Yes,Diabetes,244,82,73,3020,55,10.0,0,0,1,0,0
+1899,33,Female,34.3,Active,Yes,Hypertension,358,98,42,6242,71,13.4,0,0,1,0,1
+1900,70,Male,19.6,Smoker,Yes,Hypertension,374,105,47,4038,70,6.4,1,1,1,3,1
+1901,25,Male,19.4,Smoker,Yes,Diabetes,352,112,70,8330,52,8.0,0,1,1,3,0
+1902,75,Female,23.2,Active,No,Diabetes,241,52,50,7655,76,11.2,0,0,0,0,0
+1903,69,Female,22.8,Moderate Exercise,Yes,Diabetes,373,98,84,4109,42,8.1,0,0,1,1,0
+1904,37,Female,22.6,Active,Yes,Obesity,214,104,46,8268,118,18.1,0,0,1,0,3
+1905,28,Male,33.5,Moderate Exercise,Yes,Hypertension,196,75,84,6771,95,7.4,0,1,1,1,1
+1906,25,Male,22.6,Moderate Exercise,No,Obesity,369,101,41,3371,95,11.8,0,1,0,1,3
+1907,73,Male,23.0,Smoker,No,Hypertension,330,56,45,7913,45,14.1,0,1,0,3,1
+1908,64,Male,31.0,Moderate Exercise,Yes,None,255,95,80,4174,102,15.4,1,1,1,1,2
+1909,56,Female,25.9,Active,Yes,Obesity,348,95,71,4164,57,10.7,0,0,1,0,3
+1910,58,Female,31.3,Smoker,No,Hypertension,279,65,59,4092,106,18.0,0,0,0,3,1
+1911,52,Female,19.6,Sedentary,No,Hypertension,255,73,96,4283,64,13.5,0,0,0,2,1
+1912,55,Male,26.5,Sedentary,No,Obesity,173,110,73,5011,70,11.6,0,1,0,2,3
+1913,32,Male,19.1,Smoker,No,Obesity,153,103,89,3845,106,6.0,1,1,0,3,3
+1914,63,Male,19.5,Active,No,Hypertension,257,111,55,4991,60,12.0,0,1,0,0,1
+1915,50,Female,33.5,Sedentary,No,Obesity,168,50,64,3520,114,17.3,0,0,0,2,3
+1916,58,Female,20.8,Sedentary,No,Diabetes,303,98,51,7466,61,14.2,0,0,0,2,0
+1917,78,Male,27.3,Moderate Exercise,No,Obesity,352,74,46,8538,83,17.5,0,1,0,1,3
+1918,78,Female,25.3,Moderate Exercise,Yes,Obesity,189,59,78,7196,101,12.4,0,0,1,1,3
+1919,27,Male,24.2,Active,Yes,Obesity,199,65,56,7756,88,6.8,0,1,1,0,3
+1920,74,Male,33.3,Smoker,Yes,Hypertension,320,107,84,8777,70,5.2,1,1,1,3,1
+1921,36,Female,18.9,Active,Yes,Diabetes,224,78,50,3242,95,9.5,0,0,1,0,0
+1922,25,Male,29.5,Smoker,Yes,None,386,55,45,5800,83,15.5,0,1,1,3,2
+1923,78,Female,34.4,Sedentary,Yes,None,344,65,62,7607,69,16.9,1,0,1,2,2
+1924,68,Male,27.7,Moderate Exercise,No,Diabetes,161,69,66,5896,57,9.4,0,1,0,1,0
+1925,29,Female,34.0,Active,No,Diabetes,344,92,85,5602,66,12.4,0,0,0,0,0
+1926,54,Female,19.4,Active,Yes,Diabetes,383,75,45,5273,94,11.3,0,0,1,0,0
+1927,54,Female,25.4,Smoker,Yes,Hypertension,176,82,77,4541,103,11.2,0,0,1,3,1
+1928,41,Male,22.8,Smoker,No,None,262,75,41,5765,84,8.5,1,1,0,3,2
+1929,72,Male,30.6,Active,No,Diabetes,331,94,61,5114,33,7.0,0,1,0,0,0
+1930,71,Female,34.7,Smoker,No,Hypertension,343,112,59,7491,39,8.0,0,0,0,3,1
+1931,47,Female,22.7,Active,Yes,None,198,116,64,7707,76,5.8,0,0,1,0,2
+1932,39,Male,29.3,Active,No,Obesity,293,101,54,6083,104,8.0,0,1,0,0,3
+1933,61,Male,21.8,Active,Yes,Hypertension,279,117,99,8356,43,5.1,0,1,1,0,1
+1934,45,Male,27.8,Sedentary,Yes,None,209,75,88,4857,67,14.4,0,1,1,2,2
+1935,38,Female,26.2,Smoker,No,Hypertension,331,51,68,3769,41,9.7,0,0,0,3,1
+1936,26,Male,34.5,Moderate Exercise,No,None,179,63,47,4422,74,19.6,0,1,0,1,2
+1937,35,Male,28.5,Moderate Exercise,Yes,None,233,79,76,3406,46,7.9,0,1,1,1,2
+1938,75,Female,24.3,Smoker,No,Obesity,315,98,88,5972,109,10.2,1,0,0,3,3
+1939,63,Male,20.4,Active,No,Hypertension,177,61,91,4872,64,10.4,0,1,0,0,1
+1940,62,Male,21.0,Moderate Exercise,Yes,Diabetes,174,93,72,8599,95,5.1,0,1,1,1,0
+1941,58,Male,22.2,Moderate Exercise,No,Obesity,245,82,61,5694,104,17.6,0,1,0,1,3
+1942,62,Female,22.6,Smoker,Yes,Obesity,274,62,89,5269,70,5.5,0,0,1,3,3
+1943,74,Female,32.5,Moderate Exercise,Yes,None,159,75,86,8275,96,19.1,1,0,1,1,2
+1944,58,Female,27.8,Active,No,Diabetes,337,70,44,7749,58,18.4,0,0,0,0,0
+1945,42,Female,27.1,Smoker,Yes,Hypertension,191,77,78,4181,47,13.0,0,0,1,3,1
+1946,54,Female,20.4,Active,Yes,Diabetes,189,97,57,8072,49,13.2,0,0,1,0,0
+1947,39,Female,32.7,Moderate Exercise,No,Diabetes,374,89,77,4439,43,14.8,0,0,0,1,0
+1948,51,Female,30.4,Moderate Exercise,No,Diabetes,226,115,93,6053,63,10.8,0,0,0,1,0
+1949,75,Male,19.6,Active,No,Diabetes,397,72,92,8463,78,14.7,0,1,0,0,0
+1950,58,Male,30.2,Sedentary,Yes,Diabetes,254,97,76,6333,83,5.7,1,1,1,2,0
+1951,76,Female,27.5,Moderate Exercise,Yes,None,267,51,69,5897,60,5.8,0,0,1,1,2
+1952,62,Male,19.8,Sedentary,No,None,191,69,90,5903,87,11.9,0,1,0,2,2
+1953,57,Male,26.1,Moderate Exercise,Yes,Obesity,196,108,70,3228,71,13.2,0,1,1,1,3
+1954,48,Female,26.5,Sedentary,No,None,314,95,49,6959,87,18.3,0,0,0,2,2
+1955,39,Male,21.2,Sedentary,No,Obesity,395,52,54,4893,111,6.6,0,1,0,2,3
+1956,54,Male,34.1,Sedentary,Yes,Obesity,357,104,81,4313,59,17.3,1,1,1,2,3
+1957,79,Male,32.5,Active,No,Hypertension,386,61,98,4070,54,8.2,0,1,0,0,1
+1958,66,Male,29.5,Sedentary,Yes,Diabetes,171,89,87,3974,92,10.9,0,1,1,2,0
+1959,75,Male,26.1,Sedentary,Yes,None,334,115,83,4738,48,9.7,0,1,1,2,2
+1960,41,Female,25.3,Sedentary,No,Hypertension,361,65,57,6285,101,11.0,0,0,0,2,1
+1961,29,Female,29.2,Moderate Exercise,Yes,None,391,83,62,3757,37,7.3,0,0,1,1,2
+1962,53,Female,27.5,Sedentary,No,Obesity,256,93,72,6095,32,12.6,0,0,0,2,3
+1963,28,Male,19.5,Moderate Exercise,Yes,None,176,55,55,3320,96,17.0,0,1,1,1,2
+1964,34,Female,27.0,Sedentary,Yes,Diabetes,190,113,93,5321,115,11.6,0,0,1,2,0
+1965,41,Male,31.8,Sedentary,Yes,Obesity,229,71,77,3555,110,12.4,0,1,1,2,3
+1966,34,Male,26.1,Active,No,Obesity,311,67,74,7939,46,17.7,0,1,0,0,3
+1967,41,Male,19.4,Moderate Exercise,Yes,Hypertension,309,61,73,8432,43,15.6,0,1,1,1,1
+1968,44,Male,31.5,Sedentary,No,Diabetes,367,101,67,4386,38,12.4,0,1,0,2,0
+1969,48,Female,21.8,Moderate Exercise,Yes,Obesity,238,100,41,7763,91,8.9,0,0,1,1,3
+1970,29,Female,22.8,Moderate Exercise,Yes,Diabetes,215,97,69,6047,50,18.3,0,0,1,1,0
+1971,58,Male,21.2,Smoker,No,None,161,68,52,5427,105,13.7,0,1,0,3,2
+1972,30,Female,23.9,Active,No,Diabetes,317,55,80,5004,66,8.3,0,0,0,0,0
+1973,77,Male,31.0,Active,No,Obesity,222,76,55,4930,40,9.0,0,1,0,0,3
+1974,26,Female,27.1,Active,No,Hypertension,225,102,98,7841,49,17.0,0,0,0,0,1
+1975,37,Female,21.9,Smoker,No,Obesity,239,97,44,7770,64,5.7,1,0,0,3,3
+1976,67,Male,33.0,Smoker,Yes,Diabetes,350,56,94,5163,82,19.9,1,1,1,3,0
+1977,67,Female,33.0,Active,Yes,Diabetes,159,108,67,8161,76,7.0,1,0,1,0,0
+1978,72,Male,32.9,Smoker,No,Obesity,245,118,92,6867,104,16.9,0,1,0,3,3
+1979,35,Female,22.4,Smoker,Yes,Diabetes,398,60,78,5426,81,10.9,1,0,1,3,0
+1980,75,Male,25.9,Smoker,Yes,None,375,64,84,6793,37,12.4,1,1,1,3,2
+1981,71,Male,34.8,Active,Yes,Obesity,325,113,59,5513,33,18.2,1,1,1,0,3
+1982,47,Female,31.2,Active,No,Hypertension,169,52,63,6803,56,11.2,0,0,0,0,1
+1983,79,Female,18.9,Active,Yes,Obesity,188,118,66,5327,73,13.1,0,0,1,0,3
+1984,40,Male,19.6,Smoker,Yes,None,209,72,69,3617,69,5.7,0,1,1,3,2
+1985,55,Female,26.2,Active,Yes,None,215,102,97,5165,76,5.0,0,0,1,0,2
+1986,35,Female,33.5,Smoker,No,None,214,86,84,6308,73,8.7,1,0,0,3,2
+1987,78,Male,27.4,Sedentary,Yes,None,328,58,66,3992,77,15.2,0,1,1,2,2
+1988,40,Male,26.7,Smoker,Yes,None,273,64,65,8424,114,6.8,0,1,1,3,2
+1989,32,Female,20.2,Moderate Exercise,No,Hypertension,313,52,46,4377,81,6.7,0,0,0,1,1
+1990,28,Male,29.3,Active,No,Diabetes,301,119,81,7381,113,11.2,0,1,0,0,0
+1991,64,Male,32.1,Active,Yes,None,395,66,86,6174,97,14.7,1,1,1,0,2
+1992,28,Male,24.8,Moderate Exercise,Yes,None,304,75,92,7782,40,15.7,0,1,1,1,2
+1993,49,Female,31.3,Smoker,No,Obesity,279,70,98,4305,106,7.7,0,0,0,3,3
+1994,27,Female,34.4,Sedentary,No,Hypertension,308,70,77,8560,102,6.2,0,0,0,2,1
+1995,56,Male,21.9,Moderate Exercise,No,Hypertension,206,60,44,7833,33,19.1,0,1,0,1,1
+1996,27,Female,27.1,Moderate Exercise,No,Diabetes,227,87,62,6078,105,8.9,0,0,0,1,0
+1997,51,Male,23.2,Smoker,No,Hypertension,343,84,67,5686,102,17.8,1,1,0,3,1
+1998,53,Female,31.6,Active,No,Obesity,178,63,73,5983,106,18.0,0,0,0,0,3
+1999,56,Male,28.0,Smoker,No,Obesity,164,63,92,8990,77,16.6,1,1,0,3,3
